@@ -116,7 +116,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '支援我方或对手的行动，使其紧接着此招式之后行动。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['clefable', 'vileplume', 'ampharos', 'lopunny', 'watchog', 'audino', 'aegislash-shield', 'aromatisse', 'slurpuff', 'oranguru', 'mimikyu-disguised', 'hatterene', 'mr-rime', 'indeedee-female', 'indeedee-male'],
+    learnableByPokemonIds: ['clefable', 'vileplume', 'ampharos', 'lopunny', 'watchog', 'audino', 'aegislash-shield', 'aromatisse', 'slurpuff', 'oranguru', 'mimikyu-disguised', 'hatterene', 'mr-rime', 'indeedee-female', 'indeedee-male', 'maushold-family-of-four'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -182,7 +182,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '用天使般的歌声攻击对手。会让此回合内能力有提高的宝可梦陷入混乱状态。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['pikachu', 'raichu', 'raichu-alola', 'clefable', 'wigglytuff', 'vaporeon', 'jolteon', 'flareon', 'azumarill', 'espeon', 'umbreon', 'gardevoir', 'altaria', 'milotic', 'leafeon', 'glaceon', 'gallade', 'floette', 'florges', 'meowstic-female', 'meowstic-male', 'aromatisse', 'sylveon', 'primarina', 'alcremie', 'skeledirge', 'arboliva'],
+    learnableByPokemonIds: ['pikachu', 'raichu', 'raichu-alola', 'clefable', 'wigglytuff', 'vaporeon', 'jolteon', 'flareon', 'azumarill', 'espeon', 'umbreon', 'gardevoir', 'altaria', 'milotic', 'leafeon', 'glaceon', 'gallade', 'floette', 'florges', 'meowstic-female', 'meowstic-male', 'aromatisse', 'sylveon', 'primarina', 'alcremie', 'skeledirge', 'arboliva', 'indeedee-female'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -588,7 +588,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: false,
     effectSummary: '和后备宝可梦进行替换。换上的宝可梦能直接继承其能力的变化。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['beedrill', 'clefable', 'ninetales', 'ninetales-alola', 'wigglytuff', 'farfetchd', 'mr-mime', 'vaporeon', 'jolteon', 'flareon', 'ariados', 'espeon', 'umbreon', 'scizor', 'blaziken', 'mawile', 'medicham', 'chimecho', 'absol', 'lopunny', 'toxicroak', 'weavile', 'leafeon', 'glaceon', 'gliscor', 'watchog', 'liepard', 'scolipede', 'emolga', 'floette', 'florges', 'meowstic-female', 'meowstic-male', 'malamar', 'sylveon', 'hawlucha', 'decidueye', 'decidueye-hisui', 'incineroar', 'passimian', 'cinderace', 'inteleon', 'thievul', 'polteageist', 'hatterene', 'perrserker', 'mr-rime', 'morpeko-full-belly', 'dragapult', 'kleavor', 'quaquaval', 'pawmot', 'espathra', 'farigiraf'],
+    learnableByPokemonIds: ['beedrill', 'clefable', 'ninetales', 'ninetales-alola', 'wigglytuff', 'farfetchd', 'mr-mime', 'vaporeon', 'jolteon', 'flareon', 'ariados', 'espeon', 'umbreon', 'scizor', 'blaziken', 'mawile', 'medicham', 'chimecho', 'absol', 'lopunny', 'toxicroak', 'weavile', 'leafeon', 'glaceon', 'gliscor', 'watchog', 'liepard', 'scolipede', 'emolga', 'floette', 'florges', 'meowstic-female', 'meowstic-male', 'malamar', 'sylveon', 'hawlucha', 'decidueye', 'decidueye-hisui', 'incineroar', 'passimian', 'cinderace', 'inteleon', 'thievul', 'polteageist', 'hatterene', 'perrserker', 'mr-rime', 'morpeko-full-belly', 'dragapult', 'kleavor', 'quaquaval', 'pawmot', 'espathra', 'farigiraf', 'indeedee-female', 'maushold-family-of-four'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -621,7 +621,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '我方全员进行攻击。同行的宝可梦越多，招式的攻击次数越多。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['charizard', 'arbok', 'kangaskhan', 'houndoom', 'weavile', 'whimsicott', 'krookodile', 'scrafty', 'vanilluxe', 'hydreigon', 'pangoro', 'barbaracle', 'salazzle', 'passimian', 'mimikyu-disguised', 'thievul', 'falinks', 'dragapult', 'maushold-family-of-four', 'annihilape', 'farigiraf'],
+    learnableByPokemonIds: ['charizard', 'arbok', 'kangaskhan', 'houndoom', 'weavile', 'whimsicott', 'krookodile', 'scrafty', 'vanilluxe', 'hydreigon', 'pangoro', 'barbaracle', 'salazzle', 'passimian', 'mimikyu-disguised', 'thievul', 'falinks', 'dragapult', 'maushold-family-of-four', 'annihilape', 'farigiraf', 'persian-alola'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -687,7 +687,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '用尖锐的牙咬住对手进行攻击。有时会使对手畏缩。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['charizard', 'blastoise', 'arbok', 'persian', 'persian-alola', 'arcanine', 'arcanine-hisui', 'kangaskhan', 'gyarados', 'vaporeon', 'jolteon', 'flareon', 'aerodactyl', 'snorlax', 'feraligatr', 'espeon', 'umbreon', 'houndoom', 'tyranitar', 'swampert', 'mawile', 'manectric', 'sharpedo', 'absol', 'glalie', 'salamence', 'torterra', 'luxray', 'garchomp', 'lucario', 'hippowdon', 'weavile', 'leafeon', 'glaceon', 'mamoswine', 'froslass', 'watchog', 'liepard', 'simisage', 'simisear', 'simipour', 'scolipede', 'krookodile', 'hydreigon', 'chesnaught', 'furfrou', 'tyrantrum', 'sylveon', 'avalugg', 'avalugg-hisui', 'noivern', 'incineroar', 'lycanroc-dusk', 'lycanroc-midday', 'lycanroc-midnight', 'toxapex', 'araquanid', 'grimmsnarl', 'perrserker', 'morpeko-full-belly', 'dragapult', 'wyrdeer', 'basculegion-female', 'basculegion-male', 'overqwil', 'meowscarada', 'skeledirge', 'pawmot', 'mabosstiff', 'scovillain', 'houndstone', 'baxcalibur'],
+    learnableByPokemonIds: ['charizard', 'blastoise', 'arbok', 'persian', 'persian-alola', 'arcanine', 'arcanine-hisui', 'kangaskhan', 'gyarados', 'vaporeon', 'jolteon', 'flareon', 'aerodactyl', 'snorlax', 'feraligatr', 'espeon', 'umbreon', 'houndoom', 'tyranitar', 'swampert', 'mawile', 'manectric', 'sharpedo', 'absol', 'glalie', 'salamence', 'torterra', 'luxray', 'garchomp', 'lucario', 'hippowdon', 'weavile', 'leafeon', 'glaceon', 'mamoswine', 'froslass', 'watchog', 'liepard', 'simisage', 'simisear', 'simipour', 'scolipede', 'krookodile', 'hydreigon', 'chesnaught', 'furfrou', 'tyrantrum', 'sylveon', 'avalugg', 'avalugg-hisui', 'noivern', 'incineroar', 'lycanroc-dusk', 'lycanroc-midday', 'lycanroc-midnight', 'toxapex', 'araquanid', 'grimmsnarl', 'perrserker', 'morpeko-full-belly', 'dragapult', 'wyrdeer', 'basculegion-female', 'basculegion-male', 'overqwil', 'meowscarada', 'skeledirge', 'pawmot', 'mabosstiff', 'scovillain', 'houndstone', 'baxcalibur', 'maushold-family-of-four'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -855,7 +855,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '通过震耳欲聋的爆炸声产生的破坏力，攻击自己周围所有的宝可梦。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['chimecho', 'noivern', 'toucannon', 'kommo-o', 'rillaboom', 'toxtricity-amped', 'toxtricity-low-key'],
+    learnableByPokemonIds: ['chimecho', 'noivern', 'toucannon', 'kommo-o', 'rillaboom', 'toxtricity-amped', 'toxtricity-low-key', 'palafin-zero'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -872,7 +872,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '弹跳到高高的空中，第２回合攻击对手。有时会让对手陷入麻痹状态。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['clefable', 'wigglytuff', 'gyarados', 'ariados', 'azumarill', 'politoed', 'blaziken', 'sharpedo', 'absol', 'lopunny', 'toxicroak', 'zoroark', 'zoroark-hisui', 'eelektross', 'stunfisk', 'stunfisk-galar', 'greninja', 'diggersby', 'clawitzer', 'hawlucha', 'tsareena', 'cinderace', 'inteleon'],
+    learnableByPokemonIds: ['clefable', 'wigglytuff', 'gyarados', 'ariados', 'azumarill', 'politoed', 'blaziken', 'sharpedo', 'absol', 'lopunny', 'toxicroak', 'zoroark', 'zoroark-hisui', 'eelektross', 'stunfisk', 'stunfisk-galar', 'greninja', 'diggersby', 'clawitzer', 'hawlucha', 'tsareena', 'cinderace', 'inteleon', 'palafin-zero'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -1074,7 +1074,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '用嫉妒的能量攻击对手。会让在该回合内能力有所提高的宝可梦陷入灼伤状态。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['ninetales', 'flareon', 'typhlosion', 'typhlosion-hisui', 'houndoom', 'camerupt', 'torkoal', 'banette', 'infernape', 'spiritomb', 'liepard', 'simisear', 'zoroark', 'zoroark-hisui', 'chandelure', 'delphox', 'pyroar', 'trevenant', 'incineroar', 'salazzle', 'mimikyu-disguised', 'cinderace', 'thievul', 'grimmsnarl', 'scovillain'],
+    learnableByPokemonIds: ['ninetales', 'flareon', 'typhlosion', 'typhlosion-hisui', 'houndoom', 'camerupt', 'torkoal', 'banette', 'infernape', 'spiritomb', 'liepard', 'simisear', 'zoroark', 'zoroark-hisui', 'chandelure', 'delphox', 'pyroar', 'trevenant', 'incineroar', 'salazzle', 'mimikyu-disguised', 'cinderace', 'thievul', 'grimmsnarl', 'scovillain', 'persian-alola'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -1154,7 +1154,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '可爱地凝视，诱使对手疏忽大意，从而大幅降低对手的攻击。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['venusaur', 'pikachu', 'raichu', 'raichu-alola', 'clefable', 'ninetales', 'ninetales-alola', 'wigglytuff', 'vileplume', 'persian', 'persian-alola', 'arcanine', 'mr-mime', 'vaporeon', 'jolteon', 'flareon', 'snorlax', 'meganium', 'azumarill', 'espeon', 'umbreon', 'gardevoir', 'mawile', 'camerupt', 'chimecho', 'empoleon', 'roserade', 'lopunny', 'leafeon', 'glaceon', 'mamoswine', 'gallade', 'froslass', 'liepard', 'musharna', 'whimsicott', 'reuniclus', 'emolga', 'beartic', 'delphox', 'floette', 'florges', 'furfrou', 'meowstic-female', 'meowstic-male', 'aromatisse', 'slurpuff', 'tyrantrum', 'sylveon', 'dedenne', 'goodra', 'goodra-hisui', 'primarina', 'lycanroc-dusk', 'lycanroc-midday', 'lycanroc-midnight', 'tsareena', 'mimikyu-disguised', 'toxtricity-amped', 'toxtricity-low-key', 'hatterene', 'perrserker', 'mr-rime', 'alcremie', 'meowscarada', 'pawmot', 'maushold-family-of-four', 'arboliva', 'palafin-zero', 'houndstone'],
+    learnableByPokemonIds: ['venusaur', 'pikachu', 'raichu', 'raichu-alola', 'clefable', 'ninetales', 'ninetales-alola', 'wigglytuff', 'vileplume', 'persian', 'persian-alola', 'arcanine', 'mr-mime', 'vaporeon', 'jolteon', 'flareon', 'snorlax', 'meganium', 'azumarill', 'espeon', 'umbreon', 'gardevoir', 'mawile', 'camerupt', 'chimecho', 'empoleon', 'roserade', 'lopunny', 'leafeon', 'glaceon', 'mamoswine', 'gallade', 'froslass', 'liepard', 'musharna', 'whimsicott', 'reuniclus', 'emolga', 'beartic', 'delphox', 'floette', 'florges', 'furfrou', 'meowstic-female', 'meowstic-male', 'aromatisse', 'slurpuff', 'tyrantrum', 'sylveon', 'dedenne', 'goodra', 'goodra-hisui', 'primarina', 'lycanroc-dusk', 'lycanroc-midday', 'lycanroc-midnight', 'tsareena', 'mimikyu-disguised', 'toxtricity-amped', 'toxtricity-low-key', 'hatterene', 'perrserker', 'mr-rime', 'alcremie', 'meowscarada', 'pawmot', 'maushold-family-of-four', 'arboliva', 'palafin-zero', 'houndstone', 'indeedee-female'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -1230,7 +1230,6 @@ export const championsMoves: Move[] = [
     englishName: 'Clangorous Soul',
     type: 'Dragon',
     category: 'Status',
-    accuracy: 100,
     pp: 5,
     targetScope: '自身',
     makesContact: false,
@@ -1348,7 +1347,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '显示奇怪的光，扰乱对手。使对手混乱。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['ninetales', 'ninetales-alola', 'gengar', 'starmie', 'mr-mime', 'typhlosion', 'typhlosion-hisui', 'ampharos', 'espeon', 'umbreon', 'gardevoir', 'sableye', 'milotic', 'banette', 'absol', 'luxray', 'spiritomb', 'gallade', 'froslass', 'rotom', 'rotom-fan', 'rotom-frost', 'rotom-heat', 'rotom-mow', 'rotom-wash', 'watchog', 'cofagrigus', 'zoroark', 'zoroark-hisui', 'reuniclus', 'eelektross', 'chandelure', 'golurk', 'delphox', 'vivillon', 'trevenant', 'gourgeist-average', 'gourgeist-large', 'gourgeist-small', 'gourgeist-super', 'decidueye', 'decidueye-hisui', 'mimikyu-disguised', 'polteageist', 'mr-rime', 'runerigus', 'dragapult', 'wyrdeer', 'basculegion-female', 'basculegion-male', 'armarouge', 'ceruledge', 'bellibolt', 'espathra', 'glimmora', 'houndstone', 'farigiraf', 'gholdengo'],
+    learnableByPokemonIds: ['ninetales', 'ninetales-alola', 'gengar', 'starmie', 'mr-mime', 'typhlosion', 'typhlosion-hisui', 'ampharos', 'espeon', 'umbreon', 'gardevoir', 'sableye', 'milotic', 'banette', 'absol', 'luxray', 'spiritomb', 'gallade', 'froslass', 'rotom', 'rotom-fan', 'rotom-frost', 'rotom-heat', 'rotom-mow', 'rotom-wash', 'watchog', 'cofagrigus', 'zoroark', 'zoroark-hisui', 'reuniclus', 'eelektross', 'chandelure', 'golurk', 'delphox', 'vivillon', 'trevenant', 'gourgeist-average', 'gourgeist-large', 'gourgeist-small', 'gourgeist-super', 'decidueye', 'decidueye-hisui', 'mimikyu-disguised', 'polteageist', 'mr-rime', 'runerigus', 'dragapult', 'wyrdeer', 'basculegion-female', 'basculegion-male', 'armarouge', 'ceruledge', 'bellibolt', 'espathra', 'glimmora', 'houndstone', 'farigiraf', 'gholdengo', 'persian-alola'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -1441,7 +1440,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: false,
     effectSummary: '从对手那里受到物理攻击的伤害将以２倍返还给同一个对手。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['charizard', 'machamp', 'kangaskhan', 'snorlax', 'meganium', 'feraligatr', 'forretress', 'scizor', 'heracross', 'houndoom', 'blaziken', 'swampert', 'medicham', 'infernape', 'bastiodon', 'lucario', 'toxicroak', 'weavile', 'rhyperior', 'gliscor', 'conkeldurr', 'krookodile', 'scrafty', 'zoroark', 'stunfisk', 'stunfisk-galar', 'greninja', 'goodra', 'goodra-hisui', 'lycanroc-dusk', 'lycanroc-midnight', 'mudsdale', 'passimian', 'kommo-o', 'cinderace', 'sirfetchd', 'falinks', 'kleavor', 'sneasler', 'quaquaval', 'annihilape'],
+    learnableByPokemonIds: ['charizard', 'machamp', 'kangaskhan', 'snorlax', 'meganium', 'feraligatr', 'forretress', 'scizor', 'heracross', 'houndoom', 'blaziken', 'swampert', 'medicham', 'infernape', 'bastiodon', 'lucario', 'toxicroak', 'weavile', 'rhyperior', 'gliscor', 'conkeldurr', 'krookodile', 'scrafty', 'zoroark', 'stunfisk', 'stunfisk-galar', 'greninja', 'goodra', 'goodra-hisui', 'lycanroc-dusk', 'lycanroc-midnight', 'mudsdale', 'passimian', 'kommo-o', 'cinderace', 'sirfetchd', 'falinks', 'kleavor', 'sneasler', 'quaquaval', 'annihilape', 'palafin-zero'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -1484,7 +1483,7 @@ export const championsMoves: Move[] = [
     type: 'Water',
     category: 'Physical',
     power: 100,
-    accuracy: 90,
+    accuracy: 95,
     pp: 10,
     targetScope: '单体',
     makesContact: true,
@@ -1574,7 +1573,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: false,
     effectSummary: '使用该招式的宝可梦，其属性是幽灵属性或其他属性时，效果会不一样。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['venusaur', 'arcanine', 'slowbro', 'slowbro-galar', 'farfetchd', 'gengar', 'tauros', 'tauros-paldea-aqua-breed', 'tauros-paldea-blaze-breed', 'tauros-paldea-combat-breed', 'vaporeon', 'jolteon', 'flareon', 'aerodactyl', 'snorlax', 'meganium', 'typhlosion', 'typhlosion-hisui', 'feraligatr', 'espeon', 'umbreon', 'slowking', 'slowking-galar', 'forretress', 'steelix', 'qwilfish', 'scizor', 'heracross', 'skarmory', 'tyranitar', 'blaziken', 'swampert', 'aggron', 'manectric', 'swalot', 'camerupt', 'torkoal', 'banette', 'chimecho', 'absol', 'torterra', 'rampardos', 'bastiodon', 'spiritomb', 'hippowdon', 'abomasnow', 'rhyperior', 'leafeon', 'glaceon', 'mamoswine', 'froslass', 'emboar', 'musharna', 'excadrill', 'conkeldurr', 'krookodile', 'scrafty', 'cofagrigus', 'garbodor', 'zoroark', 'zoroark-hisui', 'chandelure', 'beartic', 'stunfisk', 'stunfisk-galar', 'golurk', 'chesnaught', 'tyrantrum', 'sylveon', 'goodra', 'goodra-hisui', 'trevenant', 'avalugg', 'avalugg-hisui', 'decidueye', 'mudsdale', 'passimian', 'mimikyu-disguised', 'corviknight', 'appletun', 'polteageist', 'perrserker', 'sirfetchd', 'runerigus', 'pincurchin', 'dragapult', 'wyrdeer', 'overqwil', 'skeledirge', 'garganacl', 'ceruledge', 'mabosstiff', 'orthworm', 'annihilape', 'farigiraf', 'sinistcha', 'hydrapple'],
+    learnableByPokemonIds: ['venusaur', 'arcanine', 'slowbro', 'slowbro-galar', 'farfetchd', 'gengar', 'tauros', 'tauros-paldea-aqua-breed', 'tauros-paldea-blaze-breed', 'tauros-paldea-combat-breed', 'vaporeon', 'jolteon', 'flareon', 'aerodactyl', 'snorlax', 'meganium', 'typhlosion', 'typhlosion-hisui', 'feraligatr', 'espeon', 'umbreon', 'slowking', 'slowking-galar', 'forretress', 'steelix', 'qwilfish', 'scizor', 'heracross', 'skarmory', 'tyranitar', 'blaziken', 'swampert', 'aggron', 'manectric', 'swalot', 'camerupt', 'torkoal', 'banette', 'chimecho', 'absol', 'torterra', 'rampardos', 'bastiodon', 'spiritomb', 'hippowdon', 'abomasnow', 'rhyperior', 'leafeon', 'glaceon', 'mamoswine', 'froslass', 'emboar', 'musharna', 'excadrill', 'conkeldurr', 'krookodile', 'scrafty', 'cofagrigus', 'garbodor', 'zoroark', 'zoroark-hisui', 'chandelure', 'beartic', 'stunfisk', 'stunfisk-galar', 'golurk', 'chesnaught', 'tyrantrum', 'sylveon', 'goodra', 'goodra-hisui', 'trevenant', 'avalugg', 'avalugg-hisui', 'decidueye', 'mudsdale', 'passimian', 'mimikyu-disguised', 'corviknight', 'appletun', 'polteageist', 'perrserker', 'sirfetchd', 'runerigus', 'pincurchin', 'dragapult', 'wyrdeer', 'overqwil', 'skeledirge', 'garganacl', 'ceruledge', 'mabosstiff', 'orthworm', 'annihilape', 'farigiraf', 'sinistcha', 'hydrapple', 'persian-alola', 'gourgeist-average', 'gourgeist-small', 'gourgeist-large', 'gourgeist-super'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -1687,7 +1686,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: false,
     effectSummary: '使出招式后，当受到对手攻击陷入昏厥时，对手也会一同昏厥。连续使出则会失败。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['gengar', 'qwilfish', 'houndoom', 'gardevoir', 'swalot', 'sharpedo', 'banette', 'spiritomb', 'gallade', 'froslass', 'cofagrigus', 'malamar', 'trevenant', 'mimikyu-disguised', 'runerigus', 'overqwil', 'armarouge', 'ceruledge', 'mabosstiff', 'houndstone'],
+    learnableByPokemonIds: ['gengar', 'qwilfish', 'houndoom', 'gardevoir', 'swalot', 'sharpedo', 'banette', 'spiritomb', 'gallade', 'froslass', 'cofagrigus', 'malamar', 'trevenant', 'mimikyu-disguised', 'runerigus', 'overqwil', 'armarouge', 'ceruledge', 'mabosstiff', 'houndstone', 'aegislash-shield', 'gourgeist-average', 'gourgeist-small', 'gourgeist-large', 'gourgeist-super'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -1752,7 +1751,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '阻碍对手行动，之前使出的招式将在４回合内无法使用。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['ninetales', 'ninetales-alola', 'wigglytuff', 'alakazam', 'slowbro', 'slowbro-galar', 'gengar', 'kangaskhan', 'ariados', 'slowking', 'slowking-galar', 'gardevoir', 'sableye', 'banette', 'chimecho', 'glalie', 'spiritomb', 'gallade', 'froslass', 'cofagrigus', 'aromatisse', 'malamar', 'trevenant', 'salazzle', 'runerigus', 'dragapult', 'wyrdeer', 'armarouge', 'ceruledge', 'houndstone'],
+    learnableByPokemonIds: ['ninetales', 'ninetales-alola', 'wigglytuff', 'alakazam', 'slowbro', 'slowbro-galar', 'gengar', 'kangaskhan', 'ariados', 'slowking', 'slowking-galar', 'gardevoir', 'sableye', 'banette', 'chimecho', 'glalie', 'spiritomb', 'gallade', 'froslass', 'cofagrigus', 'aromatisse', 'malamar', 'trevenant', 'salazzle', 'runerigus', 'dragapult', 'wyrdeer', 'armarouge', 'ceruledge', 'houndstone', 'gourgeist-average', 'gourgeist-small', 'gourgeist-large', 'gourgeist-super'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -1836,7 +1835,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '使用尾巴等拍打对手进行攻击。连续２次给予伤害。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['beedrill', 'kangaskhan', 'pinsir', 'scizor', 'lopunny', 'weavile', 'mamoswine', 'scolipede', 'hydreigon', 'malamar', 'barbaracle', 'golisopod', 'rillaboom', 'falinks', 'dragapult', 'kleavor', 'sneasler', 'quaquaval', 'maushold-family-of-four', 'scovillain', 'palafin-zero', 'farigiraf', 'hydrapple'],
+    learnableByPokemonIds: ['beedrill', 'kangaskhan', 'pinsir', 'scizor', 'lopunny', 'weavile', 'mamoswine', 'scolipede', 'hydreigon', 'malamar', 'barbaracle', 'golisopod', 'rillaboom', 'falinks', 'dragapult', 'kleavor', 'sneasler', 'quaquaval', 'maushold-family-of-four', 'scovillain', 'palafin-zero', 'farigiraf', 'hydrapple', 'aegislash-shield'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -2532,7 +2531,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '进行先制攻击，使对手畏缩。要在出场后立刻使出才能成功。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['blastoise', 'pikachu', 'raichu', 'raichu-alola', 'persian', 'persian-alola', 'kangaskhan', 'mr-mime', 'sableye', 'medicham', 'infernape', 'lopunny', 'toxicroak', 'weavile', 'liepard', 'simisage', 'simisear', 'simipour', 'scrafty', 'meowstic-female', 'meowstic-male', 'incineroar', 'salazzle', 'rillaboom', 'grimmsnarl', 'perrserker', 'mr-rime', 'indeedee-female', 'indeedee-male', 'morpeko-full-belly', 'sneasler', 'tinkaton'],
+    learnableByPokemonIds: ['blastoise', 'pikachu', 'raichu', 'raichu-alola', 'persian', 'persian-alola', 'kangaskhan', 'mr-mime', 'sableye', 'medicham', 'infernape', 'lopunny', 'toxicroak', 'weavile', 'liepard', 'simisage', 'simisear', 'simipour', 'scrafty', 'meowstic-female', 'meowstic-male', 'incineroar', 'salazzle', 'rillaboom', 'grimmsnarl', 'perrserker', 'mr-rime', 'indeedee-female', 'indeedee-male', 'morpeko-full-belly', 'sneasler', 'tinkaton', 'pawmot'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -2598,7 +2597,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '能够攻击正在使用守住或看穿等招式的对手。解除其守护效果。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['pikachu', 'raichu', 'raichu-alola', 'persian', 'persian-alola', 'farfetchd', 'pinsir', 'scizor', 'heracross', 'skarmory', 'houndoom', 'blaziken', 'sableye', 'medicham', 'absol', 'infernape', 'lucario', 'toxicroak', 'weavile', 'gliscor', 'gallade', 'chesnaught', 'talonflame', 'hawlucha', 'goodra', 'goodra-hisui', 'passimian', 'cinderace', 'grapploct', 'sirfetchd', 'kleavor', 'sneasler', 'tinkaton'],
+    learnableByPokemonIds: ['pikachu', 'raichu', 'raichu-alola', 'persian', 'persian-alola', 'farfetchd', 'pinsir', 'scizor', 'heracross', 'skarmory', 'houndoom', 'blaziken', 'sableye', 'medicham', 'absol', 'infernape', 'lucario', 'toxicroak', 'weavile', 'gliscor', 'gallade', 'chesnaught', 'talonflame', 'hawlucha', 'goodra', 'goodra-hisui', 'passimian', 'cinderace', 'grapploct', 'sirfetchd', 'kleavor', 'sneasler', 'tinkaton', 'maushold-family-of-four'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -2915,7 +2914,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '吹捧对手，使其混乱。同时还会提高对手的特攻。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['feraligatr', 'ampharos', 'sableye', 'lopunny', 'toxicroak', 'grimmsnarl', 'morpeko-full-belly', 'squawkabilly-green-plumage', 'squawkabilly-yellow-plumage', 'tinkaton'],
+    learnableByPokemonIds: ['feraligatr', 'ampharos', 'sableye', 'lopunny', 'toxicroak', 'grimmsnarl', 'morpeko-full-belly', 'squawkabilly-green-plumage', 'squawkabilly-yellow-plumage', 'tinkaton', 'persian-alola'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -3062,7 +3061,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: false,
     effectSummary: '引起对手的注意，将对手的攻击全部转移到自己身上。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['clefable', 'maushold-family-of-four'],
+    learnableByPokemonIds: ['clefable', 'maushold-family-of-four', 'indeedee-female'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -3345,7 +3344,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: false,
     effectSummary: '在５回合内变成青草场地。地面上的宝可梦每回合都能回复。草属性的招式威力还会提高。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['venusaur', 'vileplume', 'meganium', 'sceptile', 'torterra', 'roserade', 'serperior', 'whimsicott', 'chesnaught', 'floette', 'florges', 'gogoat', 'trevenant', 'decidueye', 'decidueye-hisui', 'tsareena', 'rillaboom', 'flapple', 'appletun', 'meowscarada', 'arboliva', 'scovillain', 'sinistcha', 'hydrapple'],
+    learnableByPokemonIds: ['venusaur', 'vileplume', 'meganium', 'sceptile', 'torterra', 'roserade', 'serperior', 'whimsicott', 'chesnaught', 'floette', 'florges', 'gogoat', 'trevenant', 'decidueye', 'decidueye-hisui', 'tsareena', 'rillaboom', 'flapple', 'appletun', 'meowscarada', 'arboliva', 'scovillain', 'sinistcha', 'hydrapple', 'victreebel'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -3438,7 +3437,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '利用超能力将自己和对手的防御和特防相加，再进行平分。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['alakazam', 'bastiodon', 'rhyperior', 'cofagrigus', 'runerigus'],
+    learnableByPokemonIds: ['alakazam', 'bastiodon', 'rhyperior', 'cofagrigus', 'runerigus', 'indeedee-female'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -3453,7 +3452,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '利用超能力互换自己和对手的防御以及特防的能力变化。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['alakazam', 'mr-mime', 'umbreon', 'gardevoir', 'mawile', 'medicham', 'castform', 'musharna', 'cofagrigus', 'reuniclus', 'malamar', 'hatterene', 'mr-rime', 'runerigus', 'farigiraf'],
+    learnableByPokemonIds: ['alakazam', 'mr-mime', 'umbreon', 'gardevoir', 'mawile', 'medicham', 'castform', 'musharna', 'cofagrigus', 'reuniclus', 'malamar', 'hatterene', 'mr-rime', 'runerigus', 'farigiraf', 'indeedee-female'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -3615,7 +3614,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '放出治愈波动，从而回复对手最大ＨＰ的一半。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['clefable', 'wigglytuff', 'slowbro', 'slowbro-galar', 'meganium', 'slowking', 'slowking-galar', 'gardevoir', 'chimecho', 'lucario', 'gallade', 'audino', 'aromatisse', 'clawitzer', 'hatterene'],
+    learnableByPokemonIds: ['clefable', 'wigglytuff', 'slowbro', 'slowbro-galar', 'meganium', 'slowking', 'slowking-galar', 'gardevoir', 'chimecho', 'lucario', 'gallade', 'audino', 'aromatisse', 'clawitzer', 'hatterene', 'indeedee-female'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -3926,7 +3925,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '施以诱导睡意的暗示，让对手陷入睡眠状态。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['ninetales', 'ninetales-alola', 'persian', 'persian-alola', 'gengar', 'mr-mime', 'politoed', 'gardevoir', 'milotic', 'chimecho', 'spiritomb', 'gallade', 'watchog', 'musharna', 'delphox', 'aromatisse', 'malamar', 'mr-rime', 'wyrdeer', 'espathra'],
+    learnableByPokemonIds: ['ninetales', 'ninetales-alola', 'persian', 'persian-alola', 'gengar', 'mr-mime', 'politoed', 'gardevoir', 'milotic', 'chimecho', 'spiritomb', 'gallade', 'watchog', 'musharna', 'delphox', 'aromatisse', 'malamar', 'mr-rime', 'wyrdeer', 'espathra', 'gourgeist-average', 'gourgeist-small', 'gourgeist-large', 'gourgeist-super'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -3960,7 +3959,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '用藏有冷气的牙齿咬住对手。有时会使对手畏缩或陷入冰冻状态。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['arbok', 'slowbro', 'gyarados', 'aerodactyl', 'feraligatr', 'steelix', 'tyranitar', 'mawile', 'manectric', 'sharpedo', 'glalie', 'luxray', 'hippowdon', 'rhyperior', 'glaceon', 'gliscor', 'mamoswine', 'froslass', 'liepard', 'beartic', 'stunfisk', 'stunfisk-galar', 'hydreigon', 'furfrou', 'tyrantrum', 'avalugg', 'avalugg-hisui', 'thievul', 'morpeko-full-belly', 'basculegion-female', 'basculegion-male', 'mabosstiff', 'houndstone', 'baxcalibur'],
+    learnableByPokemonIds: ['arbok', 'slowbro', 'gyarados', 'aerodactyl', 'feraligatr', 'steelix', 'tyranitar', 'mawile', 'manectric', 'sharpedo', 'glalie', 'luxray', 'hippowdon', 'rhyperior', 'glaceon', 'gliscor', 'mamoswine', 'froslass', 'liepard', 'beartic', 'stunfisk', 'stunfisk-galar', 'hydreigon', 'furfrou', 'tyrantrum', 'avalugg', 'avalugg-hisui', 'thievul', 'morpeko-full-belly', 'basculegion-female', 'basculegion-male', 'mabosstiff', 'houndstone', 'baxcalibur', 'slowbro-galar'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -4536,7 +4535,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: false,
     effectSummary: '利用神奇的墙壁，在５回合内减弱从对手那里受到的特殊攻击的伤害。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['venusaur', 'pikachu', 'raichu', 'raichu-alola', 'clefable', 'wigglytuff', 'alakazam', 'machamp', 'slowbro', 'slowbro-galar', 'starmie', 'mr-mime', 'jolteon', 'dragonite', 'meganium', 'ampharos', 'azumarill', 'espeon', 'umbreon', 'slowking', 'slowking-galar', 'forretress', 'scizor', 'gardevoir', 'sableye', 'medicham', 'manectric', 'milotic', 'chimecho', 'glalie', 'metagross', 'torterra', 'luxray', 'gallade', 'froslass', 'rotom', 'rotom-fan', 'rotom-frost', 'rotom-heat', 'rotom-mow', 'rotom-wash', 'serperior', 'watchog', 'musharna', 'audino', 'whimsicott', 'reuniclus', 'vanilluxe', 'emolga', 'eelektross', 'volcarona', 'delphox', 'vivillon', 'floette', 'florges', 'meowstic-female', 'meowstic-male', 'aromatisse', 'slurpuff', 'malamar', 'heliolisk', 'aurorus', 'sylveon', 'dedenne', 'klefki', 'gourgeist-average', 'gourgeist-large', 'gourgeist-small', 'gourgeist-super', 'decidueye', 'decidueye-hisui', 'primarina', 'toxapex', 'tsareena', 'oranguru', 'mimikyu-disguised', 'drampa', 'inteleon', 'corviknight', 'appletun', 'polteageist', 'hatterene', 'grimmsnarl', 'mr-rime', 'alcremie', 'dragapult', 'wyrdeer', 'kleavor', 'arboliva', 'armarouge', 'ceruledge', 'bellibolt', 'espathra', 'tinkaton', 'glimmora', 'farigiraf', 'gholdengo', 'archaludon'],
+    learnableByPokemonIds: ['venusaur', 'pikachu', 'raichu', 'raichu-alola', 'clefable', 'wigglytuff', 'alakazam', 'machamp', 'slowbro', 'slowbro-galar', 'starmie', 'mr-mime', 'jolteon', 'dragonite', 'meganium', 'ampharos', 'azumarill', 'espeon', 'umbreon', 'slowking', 'slowking-galar', 'forretress', 'scizor', 'gardevoir', 'sableye', 'medicham', 'manectric', 'milotic', 'chimecho', 'glalie', 'metagross', 'torterra', 'luxray', 'gallade', 'froslass', 'rotom', 'rotom-fan', 'rotom-frost', 'rotom-heat', 'rotom-mow', 'rotom-wash', 'serperior', 'watchog', 'musharna', 'audino', 'whimsicott', 'reuniclus', 'vanilluxe', 'emolga', 'eelektross', 'volcarona', 'delphox', 'vivillon', 'floette', 'florges', 'meowstic-female', 'meowstic-male', 'aromatisse', 'slurpuff', 'malamar', 'heliolisk', 'aurorus', 'sylveon', 'dedenne', 'klefki', 'gourgeist-average', 'gourgeist-large', 'gourgeist-small', 'gourgeist-super', 'decidueye', 'decidueye-hisui', 'primarina', 'toxapex', 'tsareena', 'oranguru', 'mimikyu-disguised', 'drampa', 'inteleon', 'corviknight', 'appletun', 'polteageist', 'hatterene', 'grimmsnarl', 'mr-rime', 'alcremie', 'dragapult', 'wyrdeer', 'kleavor', 'arboliva', 'armarouge', 'ceruledge', 'bellibolt', 'espathra', 'tinkaton', 'glimmora', 'farigiraf', 'gholdengo', 'archaludon', 'indeedee-female'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -4635,7 +4634,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '全力猛扑对手进行攻击。从而降低对手的攻击。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['beedrill', 'victreebel', 'pinsir', 'ariados', 'forretress', 'scizor', 'heracross', 'gliscor', 'eelektross', 'volcarona', 'malamar', 'hawlucha', 'toxapex', 'araquanid', 'falinks', 'wyrdeer', 'kleavor'],
+    learnableByPokemonIds: ['beedrill', 'victreebel', 'pinsir', 'ariados', 'forretress', 'scizor', 'heracross', 'gliscor', 'eelektross', 'volcarona', 'malamar', 'hawlucha', 'toxapex', 'araquanid', 'falinks', 'wyrdeer', 'kleavor', 'squawkabilly-green-plumage', 'squawkabilly-yellow-plumage'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -4652,7 +4651,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '以迅雷不及掩耳之势出拳。必定能够先制攻击。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['infernape', 'lopunny', 'conkeldurr', 'crabominable', 'grapploct'],
+    learnableByPokemonIds: ['infernape', 'lopunny', 'conkeldurr', 'crabominable', 'grapploct', 'pawmot'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -4728,7 +4727,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: false,
     effectSummary: '通过操控磁场，会提高特性为正电和负电的宝可梦的防御和特防。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['ampharos'],
+    learnableByPokemonIds: ['ampharos', 'toxtricity-low-key'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -4738,7 +4737,7 @@ export const championsMoves: Move[] = [
     type: 'Steel',
     category: 'Special',
     power: 120,
-    accuracy: 100,
+    accuracy: 95,
     pp: 5,
     targetScope: '对手全体',
     makesContact: false,
@@ -4885,7 +4884,7 @@ export const championsMoves: Move[] = [
     englishName: 'Meteor Assault',
     type: 'Fighting',
     category: 'Physical',
-    power: 150,
+    power: 170,
     accuracy: 100,
     pp: 5,
     targetScope: '单体',
@@ -5295,7 +5294,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '抓住瞬间的空隙切斩对手。容易击中要害。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['farfetchd', 'ariados', 'scizor', 'heracross', 'skarmory', 'sceptile', 'blaziken', 'sableye', 'sharpedo', 'absol', 'luxray', 'weavile', 'gliscor', 'gallade', 'samurott', 'samurott-hisui', 'liepard', 'zoroark', 'beartic', 'greninja', 'pangoro', 'aegislash-shield', 'malamar', 'barbaracle', 'golisopod', 'thievul', 'perrserker', 'sirfetchd', 'kleavor', 'sneasler', 'meowscarada', 'ceruledge', 'annihilape', 'kingambit', 'archaludon'],
+    learnableByPokemonIds: ['farfetchd', 'ariados', 'scizor', 'heracross', 'skarmory', 'sceptile', 'blaziken', 'sableye', 'sharpedo', 'absol', 'luxray', 'weavile', 'gliscor', 'gallade', 'samurott', 'samurott-hisui', 'liepard', 'zoroark', 'beartic', 'greninja', 'pangoro', 'aegislash-shield', 'malamar', 'barbaracle', 'golisopod', 'thievul', 'perrserker', 'sirfetchd', 'kleavor', 'sneasler', 'meowscarada', 'ceruledge', 'annihilape', 'kingambit', 'archaludon', 'persian-alola', 'mimikyu-disguised'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -5475,7 +5474,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '给周围全体宝可梦造成伤害。可以回复给予伤害的一半HP。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['ampharos', 'heliolisk', 'dedenne', 'bellibolt'],
+    learnableByPokemonIds: ['ampharos', 'heliolisk', 'dedenne', 'bellibolt', 'toxtricity-low-key'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -5491,7 +5490,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '抛下狠话威吓对手，降低攻击和特攻后，和后备宝可梦进行替换。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['pangoro', 'incineroar', 'thievul', 'grimmsnarl', 'morpeko-full-belly', 'squawkabilly-green-plumage', 'squawkabilly-yellow-plumage'],
+    learnableByPokemonIds: ['pangoro', 'incineroar', 'thievul', 'grimmsnarl', 'morpeko-full-belly', 'squawkabilly-green-plumage', 'squawkabilly-yellow-plumage', 'persian-alola'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -5903,7 +5902,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '向自己施以自我暗示，将能力变化的状态变得和对手一样。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['clefable', 'ninetales', 'ninetales-alola', 'wigglytuff', 'persian', 'persian-alola', 'slowbro', 'gengar', 'politoed', 'espeon', 'umbreon', 'slowking', 'slowking-galar', 'gardevoir', 'sableye', 'medicham', 'milotic', 'banette', 'chimecho', 'metagross', 'infernape', 'empoleon', 'lucario', 'gallade', 'froslass', 'rotom-fan', 'rotom-frost', 'rotom-heat', 'rotom-mow', 'rotom-wash', 'watchog', 'zoroark', 'zoroark-hisui', 'reuniclus', 'chandelure', 'golurk', 'hydreigon', 'delphox', 'meowstic-female', 'meowstic-male', 'aromatisse', 'malamar', 'sylveon', 'klefki', 'trevenant', 'primarina', 'toucannon', 'oranguru', 'mimikyu-disguised', 'inteleon', 'hatterene', 'alcremie', 'falinks', 'indeedee-female', 'indeedee-male', 'wyrdeer', 'meowscarada', 'quaquaval', 'arboliva', 'armarouge', 'ceruledge', 'espathra', 'palafin-zero', 'farigiraf', 'sinistcha'],
+    learnableByPokemonIds: ['clefable', 'ninetales', 'ninetales-alola', 'wigglytuff', 'persian', 'persian-alola', 'slowbro', 'gengar', 'politoed', 'espeon', 'umbreon', 'slowking', 'slowking-galar', 'gardevoir', 'sableye', 'medicham', 'milotic', 'banette', 'chimecho', 'metagross', 'infernape', 'empoleon', 'lucario', 'gallade', 'froslass', 'rotom-fan', 'rotom-frost', 'rotom-heat', 'rotom-mow', 'rotom-wash', 'watchog', 'zoroark', 'zoroark-hisui', 'reuniclus', 'chandelure', 'golurk', 'hydreigon', 'delphox', 'meowstic-female', 'meowstic-male', 'aromatisse', 'malamar', 'sylveon', 'klefki', 'trevenant', 'primarina', 'toucannon', 'oranguru', 'mimikyu-disguised', 'inteleon', 'hatterene', 'alcremie', 'falinks', 'indeedee-female', 'indeedee-male', 'wyrdeer', 'meowscarada', 'quaquaval', 'arboliva', 'armarouge', 'ceruledge', 'espathra', 'palafin-zero', 'farigiraf', 'sinistcha', 'slowbro-galar'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -5920,7 +5919,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '向对手发送强大的念力进行攻击。有时会降低对手的特防。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['raichu-alola', 'clefable', 'wigglytuff', 'alakazam', 'slowbro', 'slowbro-galar', 'gengar', 'starmie', 'mr-mime', 'politoed', 'espeon', 'umbreon', 'slowking', 'slowking-galar', 'gardevoir', 'sableye', 'medicham', 'banette', 'chimecho', 'metagross', 'spiritomb', 'lucario', 'gallade', 'froslass', 'musharna', 'audino', 'whimsicott', 'cofagrigus', 'garbodor', 'zoroark', 'zoroark-hisui', 'reuniclus', 'chandelure', 'golurk', 'volcarona', 'delphox', 'vivillon', 'floette', 'florges', 'meowstic-female', 'meowstic-male', 'aromatisse', 'slurpuff', 'malamar', 'aurorus', 'sylveon', 'klefki', 'trevenant', 'gourgeist-average', 'gourgeist-large', 'gourgeist-small', 'gourgeist-super', 'noivern', 'primarina', 'oranguru', 'mimikyu-disguised', 'thievul', 'polteageist', 'hatterene', 'mr-rime', 'runerigus', 'alcremie', 'indeedee-female', 'indeedee-male', 'wyrdeer', 'armarouge', 'espathra', 'farigiraf', 'gholdengo'],
+    learnableByPokemonIds: ['raichu-alola', 'clefable', 'wigglytuff', 'alakazam', 'slowbro', 'slowbro-galar', 'gengar', 'starmie', 'mr-mime', 'politoed', 'espeon', 'umbreon', 'slowking', 'slowking-galar', 'gardevoir', 'sableye', 'medicham', 'banette', 'chimecho', 'metagross', 'spiritomb', 'lucario', 'gallade', 'froslass', 'musharna', 'audino', 'whimsicott', 'cofagrigus', 'garbodor', 'zoroark', 'zoroark-hisui', 'reuniclus', 'chandelure', 'golurk', 'volcarona', 'delphox', 'vivillon', 'floette', 'florges', 'meowstic-female', 'meowstic-male', 'aromatisse', 'slurpuff', 'malamar', 'aurorus', 'sylveon', 'klefki', 'trevenant', 'gourgeist-average', 'gourgeist-large', 'gourgeist-small', 'gourgeist-super', 'noivern', 'primarina', 'oranguru', 'mimikyu-disguised', 'thievul', 'polteageist', 'hatterene', 'mr-rime', 'runerigus', 'alcremie', 'indeedee-female', 'indeedee-male', 'wyrdeer', 'armarouge', 'espathra', 'farigiraf', 'gholdengo', 'ariados'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -5969,7 +5968,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: false,
     effectSummary: '在５回合内，地面上的宝可梦不会受到先制招式的攻击。超能力属性的招式威力会提高。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['alakazam', 'slowbro', 'slowbro-galar', 'mr-mime', 'espeon', 'slowking', 'slowking-galar', 'gardevoir', 'medicham', 'gallade', 'musharna', 'reuniclus', 'delphox', 'meowstic-female', 'meowstic-male', 'oranguru', 'hatterene', 'mr-rime', 'indeedee-female', 'indeedee-male', 'armarouge', 'espathra', 'farigiraf'],
+    learnableByPokemonIds: ['alakazam', 'slowbro', 'slowbro-galar', 'mr-mime', 'espeon', 'slowking', 'slowking-galar', 'gardevoir', 'medicham', 'gallade', 'musharna', 'reuniclus', 'delphox', 'meowstic-female', 'meowstic-male', 'oranguru', 'hatterene', 'mr-rime', 'indeedee-female', 'indeedee-male', 'armarouge', 'espathra', 'farigiraf', 'raichu-alola'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -6070,7 +6069,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '压制对手，从而将其行动顺序放到最后。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['sableye', 'pangoro', 'oranguru', 'hatterene', 'morpeko-full-belly', 'tinkaton'],
+    learnableByPokemonIds: ['sableye', 'pangoro', 'oranguru', 'hatterene', 'morpeko-full-belly', 'tinkaton', 'persian-alola'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -6294,7 +6293,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: false,
     effectSummary: '利用神奇的墙壁，在５回合内减弱从对手那里受到的物理攻击的伤害。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['pikachu', 'raichu', 'raichu-alola', 'clefable', 'wigglytuff', 'alakazam', 'victreebel', 'starmie', 'mr-mime', 'meganium', 'ampharos', 'espeon', 'umbreon', 'slowking', 'forretress', 'gardevoir', 'sableye', 'medicham', 'chimecho', 'metagross', 'torterra', 'bastiodon', 'weavile', 'mamoswine', 'gallade', 'froslass', 'rotom', 'rotom-fan', 'rotom-frost', 'rotom-heat', 'rotom-mow', 'rotom-wash', 'serperior', 'musharna', 'audino', 'reuniclus', 'golurk', 'hydreigon', 'chesnaught', 'delphox', 'meowstic-female', 'meowstic-male', 'aegislash-shield', 'aromatisse', 'malamar', 'aurorus', 'sylveon', 'klefki', 'trevenant', 'primarina', 'araquanid', 'tsareena', 'oranguru', 'inteleon', 'corviknight', 'appletun', 'polteageist', 'hatterene', 'grimmsnarl', 'mr-rime', 'dragapult', 'wyrdeer', 'arboliva', 'armarouge', 'ceruledge', 'bellibolt', 'espathra', 'tinkaton', 'glimmora', 'farigiraf', 'gholdengo', 'sinistcha', 'archaludon', 'hydrapple'],
+    learnableByPokemonIds: ['pikachu', 'raichu', 'raichu-alola', 'clefable', 'wigglytuff', 'alakazam', 'victreebel', 'starmie', 'mr-mime', 'meganium', 'ampharos', 'espeon', 'umbreon', 'slowking', 'forretress', 'gardevoir', 'sableye', 'medicham', 'chimecho', 'metagross', 'torterra', 'bastiodon', 'weavile', 'mamoswine', 'gallade', 'froslass', 'rotom', 'rotom-fan', 'rotom-frost', 'rotom-heat', 'rotom-mow', 'rotom-wash', 'serperior', 'musharna', 'audino', 'reuniclus', 'golurk', 'hydreigon', 'chesnaught', 'delphox', 'meowstic-female', 'meowstic-male', 'aegislash-shield', 'aromatisse', 'malamar', 'aurorus', 'sylveon', 'klefki', 'trevenant', 'primarina', 'araquanid', 'tsareena', 'oranguru', 'inteleon', 'corviknight', 'appletun', 'polteageist', 'hatterene', 'grimmsnarl', 'mr-rime', 'dragapult', 'wyrdeer', 'arboliva', 'armarouge', 'ceruledge', 'bellibolt', 'espathra', 'tinkaton', 'glimmora', 'farigiraf', 'gholdengo', 'sinistcha', 'archaludon', 'hydrapple', 'indeedee-female'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -6617,7 +6616,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: false,
     effectSummary: '在５回合内被神奇的力量守护，从而不会陷入异常状态。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['clefable', 'ninetales', 'ninetales-alola', 'wigglytuff', 'alakazam', 'slowbro', 'slowbro-galar', 'kangaskhan', 'starmie', 'mr-mime', 'dragonite', 'meganium', 'ampharos', 'espeon', 'slowking', 'slowking-galar', 'gardevoir', 'sableye', 'altaria', 'milotic', 'chimecho', 'gallade', 'froslass', 'musharna', 'audino', 'whimsicott', 'cofagrigus', 'reuniclus', 'chandelure', 'volcarona', 'delphox', 'vivillon', 'floette', 'florges', 'meowstic-female', 'meowstic-male', 'slurpuff', 'barbaracle', 'aurorus', 'sylveon', 'klefki', 'trevenant', 'gourgeist-average', 'gourgeist-large', 'gourgeist-small', 'gourgeist-super', 'oranguru', 'mimikyu-disguised', 'drampa', 'hatterene', 'mr-rime', 'runerigus', 'alcremie', 'arboliva'],
+    learnableByPokemonIds: ['clefable', 'ninetales', 'ninetales-alola', 'wigglytuff', 'alakazam', 'slowbro', 'slowbro-galar', 'kangaskhan', 'starmie', 'mr-mime', 'dragonite', 'meganium', 'ampharos', 'espeon', 'slowking', 'slowking-galar', 'gardevoir', 'sableye', 'altaria', 'milotic', 'chimecho', 'gallade', 'froslass', 'musharna', 'audino', 'whimsicott', 'cofagrigus', 'reuniclus', 'chandelure', 'volcarona', 'delphox', 'vivillon', 'floette', 'florges', 'meowstic-female', 'meowstic-male', 'slurpuff', 'barbaracle', 'aurorus', 'sylveon', 'klefki', 'trevenant', 'gourgeist-average', 'gourgeist-large', 'gourgeist-small', 'gourgeist-super', 'oranguru', 'mimikyu-disguised', 'drampa', 'hatterene', 'mr-rime', 'runerigus', 'alcremie', 'arboliva', 'indeedee-female'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -6800,7 +6799,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '将外壳坚硬的大种子，从上方砸下攻击对手。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['venusaur', 'arbok', 'vileplume', 'persian', 'persian-alola', 'victreebel', 'snorlax', 'meganium', 'forretress', 'sceptile', 'pelipper', 'swalot', 'torterra', 'roserade', 'abomasnow', 'leafeon', 'serperior', 'watchog', 'liepard', 'simisage', 'whimsicott', 'garbodor', 'chesnaught', 'floette', 'florges', 'gogoat', 'dedenne', 'trevenant', 'gourgeist-average', 'gourgeist-large', 'gourgeist-small', 'gourgeist-super', 'decidueye', 'decidueye-hisui', 'toucannon', 'tsareena', 'passimian', 'rillaboom', 'flapple', 'appletun', 'perrserker', 'falinks', 'morpeko-full-belly', 'meowscarada', 'skeledirge', 'pawmot', 'maushold-family-of-four', 'arboliva', 'scovillain', 'espathra', 'annihilape', 'hydrapple'],
+    learnableByPokemonIds: ['venusaur', 'arbok', 'vileplume', 'persian', 'persian-alola', 'victreebel', 'snorlax', 'meganium', 'forretress', 'sceptile', 'pelipper', 'swalot', 'torterra', 'roserade', 'abomasnow', 'leafeon', 'serperior', 'watchog', 'liepard', 'simisage', 'whimsicott', 'garbodor', 'chesnaught', 'floette', 'florges', 'gogoat', 'dedenne', 'trevenant', 'gourgeist-average', 'gourgeist-large', 'gourgeist-small', 'gourgeist-super', 'decidueye', 'decidueye-hisui', 'toucannon', 'tsareena', 'passimian', 'rillaboom', 'flapple', 'appletun', 'perrserker', 'falinks', 'morpeko-full-belly', 'meowscarada', 'skeledirge', 'pawmot', 'maushold-family-of-four', 'arboliva', 'scovillain', 'espathra', 'annihilape', 'hydrapple', 'squawkabilly-green-plumage', 'squawkabilly-yellow-plumage'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -6833,7 +6832,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '引发爆炸，攻击自己周围所有的宝可梦。使用后陷入昏厥。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['wigglytuff', 'gengar', 'starmie', 'snorlax', 'forretress', 'steelix', 'qwilfish', 'swalot', 'camerupt', 'torkoal', 'chimecho', 'glalie', 'metagross', 'cofagrigus', 'garbodor', 'vanilluxe', 'golurk', 'polteageist', 'runerigus', 'pincurchin', 'overqwil', 'glimmora'],
+    learnableByPokemonIds: ['wigglytuff', 'gengar', 'starmie', 'snorlax', 'forretress', 'steelix', 'qwilfish', 'swalot', 'camerupt', 'torkoal', 'chimecho', 'glalie', 'metagross', 'cofagrigus', 'garbodor', 'vanilluxe', 'golurk', 'polteageist', 'runerigus', 'pincurchin', 'overqwil', 'glimmora', 'gourgeist-average', 'gourgeist-small', 'gourgeist-large', 'gourgeist-super'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -7060,7 +7059,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '让对手听舒适、美妙的歌声，从而陷入睡眠状态。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['clefable', 'wigglytuff', 'azumarill', 'altaria', 'primarina', 'skeledirge'],
+    learnableByPokemonIds: ['clefable', 'wigglytuff', 'azumarill', 'altaria', 'primarina', 'skeledirge', 'indeedee-female'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -7150,7 +7149,7 @@ export const championsMoves: Move[] = [
     englishName: 'Slash',
     type: 'Normal',
     category: 'Physical',
-    power: 70,
+    power: 80,
     accuracy: 100,
     pp: 20,
     targetScope: '单体',
@@ -7158,7 +7157,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '用爪子或镰刀等劈开对手进行攻击。容易击中要害。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['persian', 'persian-alola', 'farfetchd', 'absol', 'salamence', 'garchomp', 'aegislash-shield', 'golisopod', 'mimikyu-disguised', 'perrserker', 'sirfetchd'],
+    learnableByPokemonIds: ['persian', 'persian-alola', 'farfetchd', 'absol', 'salamence', 'garchomp', 'aegislash-shield', 'golisopod', 'mimikyu-disguised', 'perrserker', 'sirfetchd', 'sceptile', 'blaziken', 'malamar', 'barbaracle', 'kingambit', 'archaludon', 'kleavor', 'sneasler', 'meowscarada', 'samurott', 'liepard', 'excadrill', 'beartic', 'pangoro', 'sharpedo', 'banette', 'weavile', 'gliscor', 'gallade', 'pinsir', 'feraligatr', 'scizor', 'skarmory', 'samurott-hisui', 'charizard'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -7240,7 +7239,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '扔石头或炮弹，攻击飞行的对手。对手会被击落，掉到地面。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['blastoise', 'arcanine', 'arcanine-hisui', 'slowbro', 'slowbro-galar', 'snorlax', 'steelix', 'heracross', 'tyranitar', 'swampert', 'camerupt', 'torterra', 'infernape', 'rampardos', 'bastiodon', 'rhyperior', 'mamoswine', 'emboar', 'conkeldurr', 'krookodile', 'scrafty', 'golurk', 'chesnaught', 'greninja', 'clawitzer', 'decidueye', 'decidueye-hisui', 'toucannon', 'toxapex', 'mudsdale', 'passimian', 'cinderace', 'inteleon', 'kleavor', 'garganacl', 'tinkaton', 'orthworm', 'glimmora', 'annihilape', 'archaludon'],
+    learnableByPokemonIds: ['blastoise', 'arcanine', 'arcanine-hisui', 'slowbro', 'slowbro-galar', 'snorlax', 'steelix', 'heracross', 'tyranitar', 'swampert', 'camerupt', 'torterra', 'infernape', 'rampardos', 'bastiodon', 'rhyperior', 'mamoswine', 'emboar', 'conkeldurr', 'krookodile', 'scrafty', 'golurk', 'chesnaught', 'greninja', 'clawitzer', 'decidueye', 'decidueye-hisui', 'toucannon', 'toxapex', 'mudsdale', 'passimian', 'cinderace', 'inteleon', 'kleavor', 'garganacl', 'tinkaton', 'orthworm', 'glimmora', 'annihilape', 'archaludon', 'persian-alola'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -7314,7 +7313,7 @@ export const championsMoves: Move[] = [
     englishName: 'Snipe Shot',
     type: 'Water',
     category: 'Special',
-    power: 80,
+    power: 85,
     accuracy: 100,
     pp: 15,
     targetScope: '单体',
@@ -7857,7 +7856,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: false,
     effectSummary: '削减少许自己的ＨＰ，制造分身。分身将成为自己的替身。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['venusaur', 'charizard', 'blastoise', 'beedrill', 'pidgeot', 'arbok', 'pikachu', 'raichu', 'raichu-alola', 'clefable', 'ninetales', 'ninetales-alola', 'wigglytuff', 'vileplume', 'persian', 'persian-alola', 'arcanine', 'arcanine-hisui', 'alakazam', 'machamp', 'victreebel', 'slowbro', 'slowbro-galar', 'farfetchd', 'gengar', 'kangaskhan', 'starmie', 'mr-mime', 'pinsir', 'tauros', 'tauros-paldea-aqua-breed', 'tauros-paldea-blaze-breed', 'tauros-paldea-combat-breed', 'gyarados', 'vaporeon', 'jolteon', 'flareon', 'aerodactyl', 'snorlax', 'dragonite', 'meganium', 'typhlosion', 'typhlosion-hisui', 'feraligatr', 'ariados', 'ampharos', 'azumarill', 'politoed', 'espeon', 'umbreon', 'slowking', 'slowking-galar', 'forretress', 'steelix', 'qwilfish', 'scizor', 'heracross', 'skarmory', 'houndoom', 'tyranitar', 'sceptile', 'blaziken', 'swampert', 'pelipper', 'gardevoir', 'sableye', 'mawile', 'aggron', 'medicham', 'manectric', 'swalot', 'sharpedo', 'camerupt', 'torkoal', 'altaria', 'milotic', 'castform', 'banette', 'chimecho', 'absol', 'glalie', 'salamence', 'metagross', 'torterra', 'infernape', 'empoleon', 'staraptor', 'luxray', 'roserade', 'rampardos', 'bastiodon', 'lopunny', 'spiritomb', 'garchomp', 'lucario', 'hippowdon', 'toxicroak', 'abomasnow', 'weavile', 'rhyperior', 'leafeon', 'glaceon', 'gliscor', 'mamoswine', 'gallade', 'froslass', 'rotom', 'rotom-fan', 'rotom-frost', 'rotom-heat', 'rotom-mow', 'rotom-wash', 'serperior', 'emboar', 'samurott', 'samurott-hisui', 'watchog', 'liepard', 'simisage', 'simisear', 'simipour', 'musharna', 'excadrill', 'audino', 'conkeldurr', 'scolipede', 'whimsicott', 'krookodile', 'scrafty', 'cofagrigus', 'garbodor', 'zoroark', 'zoroark-hisui', 'reuniclus', 'vanilluxe', 'emolga', 'eelektross', 'chandelure', 'beartic', 'stunfisk', 'stunfisk-galar', 'golurk', 'hydreigon', 'volcarona', 'chesnaught', 'delphox', 'greninja', 'diggersby', 'talonflame', 'vivillon', 'pyroar', 'floette', 'florges', 'gogoat', 'pangoro', 'furfrou', 'meowstic-female', 'meowstic-male', 'aegislash-shield', 'aromatisse', 'slurpuff', 'malamar', 'barbaracle', 'dragalge', 'clawitzer', 'heliolisk', 'tyrantrum', 'aurorus', 'sylveon', 'hawlucha', 'dedenne', 'goodra', 'goodra-hisui', 'klefki', 'trevenant', 'gourgeist-average', 'gourgeist-large', 'gourgeist-small', 'gourgeist-super', 'avalugg', 'avalugg-hisui', 'noivern', 'decidueye', 'decidueye-hisui', 'incineroar', 'primarina', 'toucannon', 'crabominable', 'lycanroc-midday', 'lycanroc-midnight', 'toxapex', 'mudsdale', 'araquanid', 'salazzle', 'tsareena', 'oranguru', 'passimian', 'golisopod', 'mimikyu-disguised', 'drampa', 'kommo-o', 'rillaboom', 'cinderace', 'inteleon', 'corviknight', 'thievul', 'flapple', 'appletun', 'sandaconda', 'toxtricity-amped', 'toxtricity-low-key', 'grapploct', 'polteageist', 'hatterene', 'grimmsnarl', 'perrserker', 'sirfetchd', 'mr-rime', 'runerigus', 'alcremie', 'falinks', 'pincurchin', 'indeedee-female', 'indeedee-male', 'morpeko-full-belly', 'dragapult', 'wyrdeer', 'kleavor', 'basculegion-female', 'basculegion-male', 'sneasler', 'overqwil', 'meowscarada', 'skeledirge', 'quaquaval', 'pawmot', 'maushold-family-of-four', 'arboliva', 'squawkabilly-green-plumage', 'squawkabilly-yellow-plumage', 'garganacl', 'armarouge', 'ceruledge', 'bellibolt', 'mabosstiff', 'scovillain', 'espathra', 'tinkaton', 'palafin-zero', 'orthworm', 'glimmora', 'houndstone', 'annihilape', 'farigiraf', 'kingambit', 'baxcalibur', 'gholdengo', 'sinistcha', 'archaludon', 'hydrapple'],
+    learnableByPokemonIds: ['venusaur', 'charizard', 'blastoise', 'beedrill', 'pidgeot', 'arbok', 'pikachu', 'raichu', 'raichu-alola', 'clefable', 'ninetales', 'ninetales-alola', 'wigglytuff', 'vileplume', 'persian', 'persian-alola', 'arcanine', 'arcanine-hisui', 'alakazam', 'machamp', 'victreebel', 'slowbro', 'slowbro-galar', 'farfetchd', 'gengar', 'kangaskhan', 'starmie', 'mr-mime', 'pinsir', 'tauros', 'tauros-paldea-aqua-breed', 'tauros-paldea-blaze-breed', 'tauros-paldea-combat-breed', 'gyarados', 'vaporeon', 'jolteon', 'flareon', 'aerodactyl', 'snorlax', 'dragonite', 'meganium', 'typhlosion', 'typhlosion-hisui', 'feraligatr', 'ariados', 'ampharos', 'azumarill', 'politoed', 'espeon', 'umbreon', 'slowking', 'slowking-galar', 'forretress', 'steelix', 'qwilfish', 'scizor', 'heracross', 'skarmory', 'houndoom', 'tyranitar', 'sceptile', 'blaziken', 'swampert', 'pelipper', 'gardevoir', 'sableye', 'mawile', 'aggron', 'medicham', 'manectric', 'swalot', 'sharpedo', 'camerupt', 'torkoal', 'altaria', 'milotic', 'castform', 'banette', 'chimecho', 'absol', 'glalie', 'salamence', 'metagross', 'torterra', 'infernape', 'empoleon', 'staraptor', 'luxray', 'roserade', 'rampardos', 'bastiodon', 'lopunny', 'spiritomb', 'garchomp', 'lucario', 'hippowdon', 'toxicroak', 'abomasnow', 'weavile', 'rhyperior', 'leafeon', 'glaceon', 'gliscor', 'mamoswine', 'gallade', 'froslass', 'rotom', 'rotom-fan', 'rotom-frost', 'rotom-heat', 'rotom-mow', 'rotom-wash', 'serperior', 'emboar', 'samurott', 'samurott-hisui', 'watchog', 'liepard', 'simisage', 'simisear', 'simipour', 'musharna', 'excadrill', 'audino', 'conkeldurr', 'scolipede', 'whimsicott', 'krookodile', 'scrafty', 'cofagrigus', 'garbodor', 'zoroark', 'zoroark-hisui', 'reuniclus', 'vanilluxe', 'emolga', 'eelektross', 'chandelure', 'beartic', 'stunfisk', 'stunfisk-galar', 'golurk', 'hydreigon', 'volcarona', 'chesnaught', 'delphox', 'greninja', 'diggersby', 'talonflame', 'vivillon', 'pyroar', 'floette', 'florges', 'gogoat', 'pangoro', 'furfrou', 'meowstic-female', 'meowstic-male', 'aegislash-shield', 'aromatisse', 'slurpuff', 'malamar', 'barbaracle', 'dragalge', 'clawitzer', 'heliolisk', 'tyrantrum', 'aurorus', 'sylveon', 'hawlucha', 'dedenne', 'goodra', 'goodra-hisui', 'klefki', 'trevenant', 'gourgeist-average', 'gourgeist-large', 'gourgeist-small', 'gourgeist-super', 'avalugg', 'avalugg-hisui', 'noivern', 'decidueye', 'decidueye-hisui', 'incineroar', 'primarina', 'toucannon', 'crabominable', 'lycanroc-midday', 'lycanroc-midnight', 'toxapex', 'mudsdale', 'araquanid', 'salazzle', 'tsareena', 'oranguru', 'passimian', 'golisopod', 'mimikyu-disguised', 'drampa', 'kommo-o', 'rillaboom', 'cinderace', 'inteleon', 'corviknight', 'thievul', 'flapple', 'appletun', 'sandaconda', 'toxtricity-amped', 'toxtricity-low-key', 'grapploct', 'polteageist', 'hatterene', 'grimmsnarl', 'perrserker', 'sirfetchd', 'mr-rime', 'runerigus', 'alcremie', 'falinks', 'pincurchin', 'indeedee-female', 'indeedee-male', 'morpeko-full-belly', 'dragapult', 'wyrdeer', 'kleavor', 'basculegion-female', 'basculegion-male', 'sneasler', 'overqwil', 'meowscarada', 'skeledirge', 'quaquaval', 'pawmot', 'maushold-family-of-four', 'arboliva', 'squawkabilly-green-plumage', 'squawkabilly-yellow-plumage', 'garganacl', 'armarouge', 'ceruledge', 'bellibolt', 'mabosstiff', 'scovillain', 'espathra', 'tinkaton', 'palafin-zero', 'orthworm', 'glimmora', 'houndstone', 'annihilape', 'farigiraf', 'kingambit', 'baxcalibur', 'gholdengo', 'sinistcha', 'archaludon', 'hydrapple', 'lycanroc-dusk'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -8019,7 +8018,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '像天使般可爱地亲吻对手，从而使对手混乱。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['pikachu', 'raichu', 'raichu-alola', 'clefable', 'wigglytuff', 'lopunny', 'audino', 'aromatisse', 'alcremie', 'tinkaton'],
+    learnableByPokemonIds: ['pikachu', 'raichu', 'raichu-alola', 'clefable', 'wigglytuff', 'lopunny', 'audino', 'aromatisse', 'alcremie', 'tinkaton', 'pawmot'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -8067,7 +8066,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '用一闪而过的速度交换自己和对手的持有物。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['arbok', 'persian', 'persian-alola', 'manectric', 'glalie', 'infernape', 'lopunny', 'froslass', 'whimsicott', 'delphox', 'greninja', 'malamar', 'barbaracle', 'klefki', 'noivern', 'sneasler'],
+    learnableByPokemonIds: ['arbok', 'persian', 'persian-alola', 'manectric', 'glalie', 'infernape', 'lopunny', 'froslass', 'whimsicott', 'delphox', 'greninja', 'malamar', 'barbaracle', 'klefki', 'noivern', 'sneasler', 'maushold-family-of-four'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -8107,7 +8106,7 @@ export const championsMoves: Move[] = [
     type: 'Grass',
     category: 'Special',
     power: 60,
-    accuracy: 85,
+    accuracy: 90,
     pp: 10,
     targetScope: '单体',
     makesContact: false,
@@ -8492,7 +8491,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '给对手挠痒，使其发笑，从而降低对手的攻击和防御。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['pikachu', 'raichu', 'raichu-alola', 'clefable', 'vileplume', 'machamp', 'victreebel', 'mr-mime', 'vaporeon', 'jolteon', 'flareon', 'azumarill', 'espeon', 'umbreon', 'mawile', 'milotic', 'torterra', 'leafeon', 'glaceon', 'whimsicott', 'emolga', 'meowstic-female', 'meowstic-male', 'sylveon', 'drampa', 'mr-rime', 'morpeko-full-belly'],
+    learnableByPokemonIds: ['pikachu', 'raichu', 'raichu-alola', 'clefable', 'vileplume', 'machamp', 'victreebel', 'mr-mime', 'vaporeon', 'jolteon', 'flareon', 'azumarill', 'espeon', 'umbreon', 'mawile', 'milotic', 'torterra', 'leafeon', 'glaceon', 'whimsicott', 'emolga', 'meowstic-female', 'meowstic-male', 'sylveon', 'drampa', 'mr-rime', 'morpeko-full-belly', 'palafin-zero', 'maushold-family-of-four'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -9052,7 +9051,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: false,
     effectSummary: '在１回合内防住击打我方全员的攻击。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['machamp', 'mr-mime', 'aerodactyl', 'steelix', 'swampert', 'pelipper', 'torterra', 'bastiodon', 'conkeldurr', 'chesnaught', 'avalugg', 'avalugg-hisui', 'crabominable', 'toxapex', 'araquanid', 'golisopod', 'garganacl', 'armarouge'],
+    learnableByPokemonIds: ['machamp', 'mr-mime', 'aerodactyl', 'steelix', 'swampert', 'pelipper', 'torterra', 'bastiodon', 'conkeldurr', 'chesnaught', 'avalugg', 'avalugg-hisui', 'crabominable', 'toxapex', 'araquanid', 'golisopod', 'garganacl', 'armarouge', 'aegislash-shield', 'gallade'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -9085,7 +9084,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '放出怪异的火焰，从而让对手陷入灼伤状态。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['charizard', 'ninetales', 'arcanine', 'arcanine-hisui', 'gengar', 'tauros', 'tauros-paldea-blaze-breed', 'flareon', 'typhlosion', 'typhlosion-hisui', 'houndoom', 'blaziken', 'gardevoir', 'sableye', 'camerupt', 'torkoal', 'altaria', 'banette', 'absol', 'infernape', 'spiritomb', 'froslass', 'rotom', 'rotom-fan', 'rotom-frost', 'rotom-heat', 'rotom-mow', 'rotom-wash', 'emboar', 'simisear', 'cofagrigus', 'zoroark', 'zoroark-hisui', 'chandelure', 'volcarona', 'delphox', 'talonflame', 'pyroar', 'trevenant', 'gourgeist-average', 'gourgeist-large', 'gourgeist-small', 'gourgeist-super', 'incineroar', 'salazzle', 'mimikyu-disguised', 'cinderace', 'polteageist', 'runerigus', 'dragapult', 'skeledirge', 'armarouge', 'ceruledge', 'scovillain', 'houndstone'],
+    learnableByPokemonIds: ['charizard', 'ninetales', 'arcanine', 'arcanine-hisui', 'gengar', 'tauros', 'tauros-paldea-blaze-breed', 'flareon', 'typhlosion', 'typhlosion-hisui', 'houndoom', 'blaziken', 'gardevoir', 'sableye', 'camerupt', 'torkoal', 'altaria', 'banette', 'absol', 'infernape', 'spiritomb', 'froslass', 'rotom', 'rotom-fan', 'rotom-frost', 'rotom-heat', 'rotom-mow', 'rotom-wash', 'emboar', 'simisear', 'cofagrigus', 'zoroark', 'zoroark-hisui', 'chandelure', 'volcarona', 'delphox', 'talonflame', 'pyroar', 'trevenant', 'gourgeist-average', 'gourgeist-large', 'gourgeist-small', 'gourgeist-super', 'incineroar', 'salazzle', 'mimikyu-disguised', 'cinderace', 'polteageist', 'runerigus', 'dragapult', 'skeledirge', 'armarouge', 'ceruledge', 'scovillain', 'houndstone', 'gallade'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -9100,7 +9099,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: false,
     effectSummary: '在下一回合回复自己或是替换出场的宝可梦最大ＨＰ的一半。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['pikachu', 'raichu', 'raichu-alola', 'clefable', 'wigglytuff', 'vaporeon', 'jolteon', 'flareon', 'espeon', 'umbreon', 'gardevoir', 'chimecho', 'leafeon', 'glaceon', 'audino', 'delphox', 'floette', 'florges', 'meowstic-male', 'aromatisse', 'slurpuff', 'sylveon', 'indeedee-female', 'indeedee-male', 'farigiraf'],
+    learnableByPokemonIds: ['pikachu', 'raichu', 'raichu-alola', 'clefable', 'wigglytuff', 'vaporeon', 'jolteon', 'flareon', 'espeon', 'umbreon', 'gardevoir', 'chimecho', 'leafeon', 'glaceon', 'audino', 'delphox', 'floette', 'florges', 'meowstic-male', 'aromatisse', 'slurpuff', 'sylveon', 'indeedee-female', 'indeedee-male', 'farigiraf', 'pawmot'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -9115,7 +9114,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: false,
     effectSummary: '制造出离奇的空间。在５回合内互换所有宝可梦的防御和特防。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['clefable', 'ninetales', 'ninetales-alola', 'alakazam', 'slowbro', 'slowbro-galar', 'gengar', 'starmie', 'mr-mime', 'slowking', 'slowking-galar', 'gardevoir', 'sableye', 'altaria', 'spiritomb', 'musharna', 'cofagrigus', 'reuniclus', 'delphox', 'meowstic-female', 'meowstic-male', 'primarina', 'araquanid', 'oranguru', 'polteageist', 'hatterene', 'grimmsnarl', 'mr-rime', 'runerigus', 'alcremie', 'indeedee-female', 'indeedee-male'],
+    learnableByPokemonIds: ['clefable', 'ninetales', 'ninetales-alola', 'alakazam', 'slowbro', 'slowbro-galar', 'gengar', 'starmie', 'mr-mime', 'slowking', 'slowking-galar', 'gardevoir', 'sableye', 'altaria', 'spiritomb', 'musharna', 'cofagrigus', 'reuniclus', 'delphox', 'meowstic-female', 'meowstic-male', 'primarina', 'araquanid', 'oranguru', 'polteageist', 'hatterene', 'grimmsnarl', 'mr-rime', 'runerigus', 'alcremie', 'indeedee-female', 'indeedee-male', 'gallade'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -9197,7 +9196,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '将镰刀或爪子像剪刀般地交叉，顺势劈开对手。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['beedrill', 'pinsir', 'ariados', 'scizor', 'skarmory', 'sceptile', 'sableye', 'absol', 'toxicroak', 'weavile', 'leafeon', 'gliscor', 'samurott', 'samurott-hisui', 'excadrill', 'scolipede', 'beartic', 'pangoro', 'barbaracle', 'hawlucha', 'trevenant', 'noivern', 'araquanid', 'golisopod', 'mimikyu-disguised', 'kommo-o', 'perrserker', 'kleavor', 'sneasler', 'ceruledge', 'kingambit'],
+    learnableByPokemonIds: ['beedrill', 'pinsir', 'ariados', 'scizor', 'skarmory', 'sceptile', 'sableye', 'absol', 'toxicroak', 'weavile', 'leafeon', 'gliscor', 'samurott', 'samurott-hisui', 'excadrill', 'scolipede', 'beartic', 'pangoro', 'barbaracle', 'hawlucha', 'trevenant', 'noivern', 'araquanid', 'golisopod', 'mimikyu-disguised', 'kommo-o', 'perrserker', 'kleavor', 'sneasler', 'ceruledge', 'kingambit', 'gallade'],
     sourceRefs: moveSourceRefs,
   },
   {
@@ -9246,7 +9245,7 @@ export const championsMoves: Move[] = [
     affectedByProtect: true,
     effectSummary: '将思念的力量集中在前额进行攻击。有时会使对手畏缩。',
     legalInCurrentRule: true,
-    learnableByPokemonIds: ['blastoise', 'clefable', 'ninetales', 'ninetales-alola', 'wigglytuff', 'alakazam', 'slowbro', 'slowbro-galar', 'starmie', 'mr-mime', 'tauros', 'tauros-paldea-aqua-breed', 'tauros-paldea-blaze-breed', 'tauros-paldea-combat-breed', 'snorlax', 'meganium', 'typhlosion', 'typhlosion-hisui', 'espeon', 'slowking', 'slowking-galar', 'gardevoir', 'sableye', 'medicham', 'swalot', 'sharpedo', 'camerupt', 'torkoal', 'banette', 'chimecho', 'absol', 'salamence', 'metagross', 'torterra', 'infernape', 'rampardos', 'lucario', 'emboar', 'watchog', 'musharna', 'audino', 'scrafty', 'cofagrigus', 'reuniclus', 'eelektross', 'golurk', 'hydreigon', 'volcarona', 'chesnaught', 'delphox', 'gogoat', 'pangoro', 'furfrou', 'meowstic-female', 'meowstic-male', 'malamar', 'tyrantrum', 'aurorus', 'hawlucha', 'crabominable', 'lycanroc-dusk', 'lycanroc-midday', 'lycanroc-midnight', 'tsareena', 'oranguru', 'cinderace', 'appletun', 'sandaconda', 'mr-rime', 'runerigus', 'falinks', 'indeedee-female', 'indeedee-male', 'wyrdeer', 'basculegion-female', 'basculegion-male', 'skeledirge', 'garganacl', 'scovillain', 'espathra', 'palafin-zero', 'houndstone', 'farigiraf', 'kingambit', 'baxcalibur'],
+    learnableByPokemonIds: ['blastoise', 'clefable', 'ninetales', 'ninetales-alola', 'wigglytuff', 'alakazam', 'slowbro', 'slowbro-galar', 'starmie', 'mr-mime', 'tauros', 'tauros-paldea-aqua-breed', 'tauros-paldea-blaze-breed', 'tauros-paldea-combat-breed', 'snorlax', 'meganium', 'typhlosion', 'typhlosion-hisui', 'espeon', 'slowking', 'slowking-galar', 'gardevoir', 'sableye', 'medicham', 'swalot', 'sharpedo', 'camerupt', 'torkoal', 'banette', 'chimecho', 'absol', 'salamence', 'metagross', 'torterra', 'infernape', 'rampardos', 'lucario', 'emboar', 'watchog', 'musharna', 'audino', 'scrafty', 'cofagrigus', 'reuniclus', 'eelektross', 'golurk', 'hydreigon', 'volcarona', 'chesnaught', 'delphox', 'gogoat', 'pangoro', 'furfrou', 'meowstic-female', 'meowstic-male', 'malamar', 'tyrantrum', 'aurorus', 'hawlucha', 'crabominable', 'lycanroc-dusk', 'lycanroc-midday', 'lycanroc-midnight', 'tsareena', 'oranguru', 'cinderace', 'appletun', 'sandaconda', 'mr-rime', 'runerigus', 'falinks', 'indeedee-female', 'indeedee-male', 'wyrdeer', 'basculegion-female', 'basculegion-male', 'skeledirge', 'garganacl', 'scovillain', 'espathra', 'palafin-zero', 'houndstone', 'farigiraf', 'kingambit', 'baxcalibur', 'aegislash-shield', 'gallade'],
     sourceRefs: moveSourceRefs,
   },
   {

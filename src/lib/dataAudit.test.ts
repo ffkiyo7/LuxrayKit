@@ -546,7 +546,8 @@ describe('seed data audit', () => {
     expect(nameMap['ceaseless-edge']).toBe('秘剑・千重涛');
     expect(nameMap['chilling-water']).toBe('泼冷水');
     expect(nameMap['syrup-bomb']).toBe('糖浆炸弹');
-    expect(moves.find((move) => move.id === 'syrup-bomb')?.accuracy).toBe(85);
+    // Champions raised Syrup Bomb to 90 accuracy (mainline 85); Showdown champions mod and Serebii agree.
+    expect(moves.find((move) => move.id === 'syrup-bomb')?.accuracy).toBe(90);
   });
 
   it('keeps the generated move id list identical to the move catalog', () => {
