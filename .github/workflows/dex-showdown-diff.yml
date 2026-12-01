@@ -5,8 +5,9 @@ name: Dex diff against Showdown champions mod
 # automation/dex-showdown-diff when there are unlocked differences.
 #
 # - The PR carries the Chinese diff report (docs/data-review/showdown-diff.md) and the
-#   safe auto-fixes from `--apply` (move power / accuracy / type / category and learnset
-#   additions on move-catalog.ts). Everything else is report-only.
+#   fixes from `--prune` on move-catalog.ts: move power / accuracy / type / category,
+#   learnset additions and removals, and retiring moves Champions does not have. PP, new
+#   Pokémon / moves / items and effect changes stay report-only. Locked values never change.
 # - It is labelled `hold` and this branch is NOT in daily-auto-merge's whitelist: a person
 #   reviews and merges it. Values confirmed by hand go into scripts/dex-manual-locks.json.
 # - An unchanged diff (same fingerprint as the open PR) does not push again.
@@ -60,7 +61,7 @@ jobs:
         id: diff
         run: |
           set -euo pipefail
-          node scripts/showdown-champions-diff.mjs --ref="$SHOWDOWN_REF" --apply \
+          node scripts/showdown-champions-diff.mjs --ref="$SHOWDOWN_REF" --prune \
             --report="$REPORT_PATH" --json=tmp/dex-diff.json
           echo "actionable=$(jq -r .actionable tmp/dex-diff.json)" >> "$GITHUB_OUTPUT"
           echo "fingerprint=$(jq -r .fingerprint tmp/dex-diff.json)" >> "$GITHUB_OUTPUT"
@@ -107,7 +108,7 @@ jobs:
           title="data: 图鉴差异待复核（Showdown ${SD_SHA:0:12}，${ACTIONABLE} 项）"
           body=$(printf '%s\n\n%s\n\n%s\n\n%s\n' \
             "自动比对本地图鉴与 Pokémon Showdown champions mod 的结果，**需要人工复核后再合并**（已打 \`hold\`，不会自动合并）。" \
-            "- 需要处理：${ACTIONABLE} 项；已自动写回：${APPLIED} 处（招式威力 / 命中 / 属性 / 分类、新增可学）。其余只在报告中列出。" \
+            "- 需要处理：${ACTIONABLE} 项；已自动写回：${APPLIED} 处（招式威力 / 命中 / 属性 / 分类、可学增删、Champions 不存在的招式改为不可用）。PP、新增宝可梦 / 招式 / 道具、效果改动只在报告中列出。" \
             "完整报告见 \`${REPORT_PATH}\`。确认要保留本地值的字段写进 \`scripts/dex-manual-locks.json\`。" \
             "<!-- dex-diff-fingerprint: ${FINGERPRINT} -->")
 

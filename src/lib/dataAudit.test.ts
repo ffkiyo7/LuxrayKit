@@ -517,7 +517,9 @@ describe('seed data audit', () => {
     // snipe-shot, court-change, overdrive, octolock, zing-zap, double-shock, revival-blessing,
     // meteor-assault, shift-gear, jaw-lock, arm-thrust, fury-attack, growl, metal-claw, metronome,
     // milk-drink, peck, slam). No move was removed.
-    expect(moves).toHaveLength(566);
+    // 567: forests-curse (Trevenant) added from the first Showdown dex diff (2026-12-01). Moves
+    // Champions does not have stay as rows with legalInCurrentRule false, so the count only grows.
+    expect(moves).toHaveLength(567);
 
     const garchompMoves = currentRuleMovesForPokemon('garchomp').map((move) => move.id);
     expect(garchompMoves).toEqual(expect.arrayContaining(['protect', 'dragon-claw', 'earthquake']));

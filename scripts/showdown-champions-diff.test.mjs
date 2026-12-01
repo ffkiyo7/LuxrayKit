@@ -121,4 +121,17 @@ describe('applyMovePatches', () => {
     expect(text).not.toContain('pp: 5');
     expect(applied.map((entry) => entry.field ?? entry.kind)).toEqual(['accuracy', 'accuracy', 'learnset-add']);
   });
+
+  it('only removes learners and retires moves with prune', () => {
+    const source = ['export const championsMoves = [', moveRow('rock-slide', { power: 75, accuracy: 90, learners: ['garchomp', 'ninetales'] }), moveRow('tera-blast', { power: 80, learners: ['garchomp'] }), '];', ''].join('\n');
+    const result = {
+      moves: { fields: [], notInShowdown: [{ kind: 'move', id: 'tera-blast', field: 'legalInCurrentRule' }] },
+      learnsets: [{ kind: 'learnset', id: 'ninetales', added: [], removed: ['rock-slide'] }],
+    };
+    expect(applyMovePatches(source, result).text).toBe(source);
+    const { text, applied } = applyMovePatches(source, result, { prune: true });
+    expect(text).toContain("learnableByPokemonIds: ['garchomp'],\n    sourceRefs: moveSourceRefs,\n  },\n  {\n    id: 'tera-blast',");
+    expect(text).toContain("legalInCurrentRule: false,\n    learnableByPokemonIds: [],");
+    expect(applied.map((entry) => entry.kind)).toEqual(['learnset-remove', 'move-retire']);
+  });
 });

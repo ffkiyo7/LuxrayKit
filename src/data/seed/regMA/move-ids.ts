@@ -191,6 +191,7 @@ export const moveIds: string[] = [
   'focus-energy',
   'focus-punch',
   'follow-me',
+  'forests-curse',
   'foul-play',
   'freeze-dry',
   'frenzy-plant',

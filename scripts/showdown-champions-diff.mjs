@@ -12,7 +12,11 @@
  *   --apply              把「未锁定」的招式威力 / 命中 / 属性 / 分类差异和「新增可学」写回
  *                        move-catalog.ts。PP、删除可学、新增宝可梦 / 道具 / 招式、特性效果
  *                        一律只报告，需人工处理。
- *   --offline            只用 .npm-cache/showdown/<sha>/ 里已缓存的文件（必须同时给 40 位 --ref）
+ *   --prune              在 --apply 基础上再执行删除：把 Showdown 没有的可学关系从
+ *                        learnableByPokemonIds 移除；Champions 不存在的招式改为
+ *                        legalInCurrentRule: false 并清空可学（行保留，旧队伍与环境审计仍能解析 id）。
+ *                        锁定的字段 / 宝可梦（kind: 'learnset'）不动。定时工作流不加这个参数。
+ *   --offline           只用 .npm-cache/showdown/<sha>/ 里已缓存的文件（必须同时给 40 位 --ref）
  *
  * 人工复核过的值写进 scripts/dex-manual-locks.json：锁定字段即使与主源不同也不会被 --apply
  * 改写，只在报告「已锁定」一节列出；本地值被别的脚本改掉（与锁定值不一致）时报告会单独标红。
@@ -79,7 +83,8 @@ const options = {
   ref: option('ref') ?? 'master',
   report: option('report'),
   json: option('json'),
-  apply: flag('apply'),
+  apply: flag('apply') || flag('prune'),
+  prune: flag('prune'),
   offline: flag('offline'),
 };
 
@@ -346,7 +351,10 @@ export function compareDex({ local, showdown, locks, idAliases }) {
     }
     localMovesBySd.set(sdId, move);
     if (move.legalInCurrentRule && sdMove.isNonstandard) {
-      result.moves.notInShowdown.push({ id: move.id, name: sdMove.name, learners: (move.learnableByPokemonIds ?? []).length });
+      const entry = { kind: 'move', id: move.id, field: 'legalInCurrentRule', local: true, showdown: false, name: sdMove.name, learners: (move.learnableByPokemonIds ?? []).length };
+      const lock = lockFor('move', move.id, 'legalInCurrentRule');
+      if (lock) result.locks.held.push({ ...entry, lock });
+      else result.moves.notInShowdown.push(entry);
     }
     const sdValues = {
       power: showdownMovePower(sdMove),
@@ -465,7 +473,7 @@ export function countActionable(result) {
 
 const tsLiteral = (value) => (typeof value === 'string' ? `'${value}'` : String(value));
 
-export function applyMovePatches(source, result) {
+export function applyMovePatches(source, result, { prune = false } = {}) {
   let text = source;
   const applied = [];
   const rowRange = (id) => {
@@ -518,6 +526,38 @@ export function applyMovePatches(source, result) {
       }),
     );
     if (ok) applied.push({ kind: 'learnset-add', id: moveId, pokemonIds });
+  }
+
+  if (prune) {
+    const removalsByMove = new Map();
+    for (const entry of result.learnsets) {
+      for (const moveId of entry.removed) {
+        if (!removalsByMove.has(moveId)) removalsByMove.set(moveId, []);
+        removalsByMove.get(moveId).push(entry.id);
+      }
+    }
+    for (const [moveId, pokemonIds] of removalsByMove) {
+      const ok = patchRow(moveId, (row) =>
+        row.replace(/\n    learnableByPokemonIds: \[([^\]]*)\],/, (whole, inner) => {
+          const kept = inner
+            .split(',')
+            .map((value) => value.trim().replace(/^'|'$/g, ''))
+            .filter((id) => id && !pokemonIds.includes(id));
+          return `\n    learnableByPokemonIds: [${kept.map((id) => `'${id}'`).join(', ')}],`;
+        }),
+      );
+      if (ok) applied.push({ kind: 'learnset-remove', id: moveId, pokemonIds });
+    }
+    // Moves Champions does not have: keep the row (environment audit and saved teams still
+    // resolve the id) but take it out of the current rule and every learnset.
+    for (const entry of result.moves.notInShowdown) {
+      const ok = patchRow(entry.id, (row) =>
+        row
+          .replace(/\n    legalInCurrentRule: true,/, '\n    legalInCurrentRule: false,')
+          .replace(/\n    learnableByPokemonIds: \[[^\]]*\],/, '\n    learnableByPokemonIds: [],'),
+      );
+      if (ok) applied.push({ kind: 'move-retire', id: entry.id });
+    }
   }
   return { text, applied };
 }
@@ -575,7 +615,7 @@ export function renderReport({ result, sha, ruleSet, dataVersion, fingerprint, a
     ),
   );
   if (appliedLearnsets.length) lines.push(`✅ 已把新增可学写回 ${appliedLearnsets.length} 个招式的 \`learnableByPokemonIds\`。`, '');
-  lines.push('### 本地标为可用、Showdown 标为 Champions 中不存在的招式（只报告）', '');
+  lines.push('### 本地标为可用、Showdown 标为 Champions 中不存在的招式（`--prune` 会改为不可用）', '');
   lines.push(table(['招式', 'Showdown 名称', '本地可学数'], result.moves.notInShowdown.map((entry) => [entry.id, entry.name, entry.learners])));
   lines.push('### 本地招式表没有、但已有宝可梦可学的招式（需补中文后新增）', '');
   lines.push(table(['招式', '可学的本地宝可梦'], result.moves.missingLocally.map((entry) => [entry.name, entry.learnedBy.join(', ')])));
@@ -628,7 +668,7 @@ async function main() {
   let applied = [];
   if (options.apply) {
     const source = await readFile(MOVE_CATALOG_PATH, 'utf8');
-    const patched = applyMovePatches(source, result);
+    const patched = applyMovePatches(source, result, { prune: options.prune });
     applied = patched.applied;
     if (patched.text !== source) await writeFile(MOVE_CATALOG_PATH, patched.text);
   }
