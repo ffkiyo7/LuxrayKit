@@ -1,5 +1,11 @@
 import { describe, expect, it } from 'vitest';
-import { applyMovePatches, compareDex, isCode, parseShowdownTable, resolveModTable } from './showdown-champions-diff.mjs';
+import { applyMovePatches, championsPp, compareDex, isCode, parseShowdownTable, resolveModTable } from './showdown-champions-diff.mjs';
+
+describe('championsPp', () => {
+  it('maps Showdown PP onto the Champions PP table', () => {
+    expect([5, 10, 15, 20, 30, 35, 40].map(championsPp)).toEqual([8, 12, 16, 20, 20, 20, 20]);
+  });
+});
 
 const moveRow = (id, fields) => `  {
     id: '${id}',
@@ -71,16 +77,17 @@ describe('Showdown literal parser', () => {
 
 describe('compareDex', () => {
   const moves = [
-    { id: 'rock-slide', type: 'Rock', category: 'Physical', power: 75, accuracy: 90, pp: 10, legalInCurrentRule: true, learnableByPokemonIds: [] },
+    // PP is compared on the Champions table: Showdown 10 → 12, 5 → 8, 35 → 20.
+    { id: 'rock-slide', type: 'Rock', category: 'Physical', power: 75, accuracy: 90, pp: 12, legalInCurrentRule: true, learnableByPokemonIds: [] },
     { id: 'protect', type: 'Normal', category: 'Status', power: 0, pp: 10, legalInCurrentRule: true, learnableByPokemonIds: ['garchomp'] },
-    { id: 'tackle', type: 'Normal', category: 'Physical', power: 40, accuracy: 100, pp: 35, legalInCurrentRule: true, learnableByPokemonIds: ['garchomp'] },
+    { id: 'tackle', type: 'Normal', category: 'Physical', power: 40, accuracy: 100, pp: 20, legalInCurrentRule: true, learnableByPokemonIds: ['garchomp'] },
   ];
 
   it('reports field, learnset and availability differences', () => {
     const result = compareDex({ local: fakeLocal(moves), showdown: fakeShowdown(), locks: [], idAliases: {} });
     expect(result.moves.fields).toEqual([
       { kind: 'move', id: 'rock-slide', field: 'accuracy', local: 90, showdown: 95 },
-      { kind: 'move', id: 'protect', field: 'pp', local: 10, showdown: 5 },
+      { kind: 'move', id: 'protect', field: 'pp', local: 10, showdown: 8 },
     ]);
     expect(result.learnsets).toEqual([{ kind: 'learnset', id: 'garchomp', added: ['rock-slide'], removed: [] }]);
     expect(result.moves.notInShowdown.map((entry) => entry.id)).toEqual(['tackle']);
@@ -91,7 +98,7 @@ describe('compareDex', () => {
   it('keeps locked fields out of the actionable list and flags drift', () => {
     const locks = [
       { kind: 'move', id: 'rock-slide', field: 'accuracy', value: 90, reason: '官方公告' },
-      { kind: 'move', id: 'protect', field: 'pp', value: 8, reason: '实机确认' },
+      { kind: 'move', id: 'protect', field: 'pp', value: 6, reason: '实机确认' },
     ];
     const result = compareDex({ local: fakeLocal(moves), showdown: fakeShowdown(), locks, idAliases: {} });
     expect(result.moves.fields).toEqual([]);
@@ -107,19 +114,17 @@ describe('applyMovePatches', () => {
       moves: {
         fields: [
           { kind: 'move', id: 'rock-slide', field: 'accuracy', local: 90, showdown: 95 },
-          { kind: 'move', id: 'rock-slide', field: 'pp', local: 10, showdown: 5 },
+          { kind: 'move', id: 'rock-slide', field: 'pp', local: 10, showdown: 12 },
           { kind: 'move', id: 'swift', field: 'accuracy', local: undefined, showdown: 100 },
         ],
       },
       learnsets: [{ kind: 'learnset', id: 'garchomp', added: ['rock-slide'], removed: [] }],
     };
     const { text, applied } = applyMovePatches(source, result);
-    expect(text).toContain("id: 'rock-slide',\n    chineseName: '测试',\n    englishName: 'Test',\n    type: 'Normal',\n    category: 'Physical',\n    power: 75,\n    accuracy: 95,\n    pp: 10,");
+    expect(text).toContain("id: 'rock-slide',\n    chineseName: '测试',\n    englishName: 'Test',\n    type: 'Normal',\n    category: 'Physical',\n    power: 75,\n    accuracy: 95,\n    pp: 12,");
     expect(text).toContain("    power: 60,\n    accuracy: 100,\n    pp: 10,");
     expect(text).toContain("learnableByPokemonIds: ['garchomp'],");
-    // PP is report-only.
-    expect(text).not.toContain('pp: 5');
-    expect(applied.map((entry) => entry.field ?? entry.kind)).toEqual(['accuracy', 'accuracy', 'learnset-add']);
+    expect(applied.map((entry) => entry.field ?? entry.kind)).toEqual(['accuracy', 'pp', 'accuracy', 'learnset-add']);
   });
 
   it('only removes learners and retires moves with prune', () => {

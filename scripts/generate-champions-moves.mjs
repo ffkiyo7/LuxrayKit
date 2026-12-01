@@ -3,6 +3,7 @@ import { existsSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { Generations, toID } from '@smogon/calc';
+import { applyLockedFields, loadDexLocks } from './dex-locks.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
@@ -472,7 +473,11 @@ const lines = [
   'export const championsMoves: Move[] = [',
 ];
 
-for (const move of enrichedMoves) {
+// Hand-reviewed Champions values (scripts/dex-manual-locks.json) win over the scrape. Re-run
+// `npm run data:dex:diff:prune` afterwards: this scrape writes mainline PP and PokéBase numbers.
+const { locks: dexLocks } = await loadDexLocks();
+for (const unlockedMove of enrichedMoves) {
+  const move = applyLockedFields(unlockedMove, 'move', dexLocks);
   lines.push('  {');
   lines.push(`    id: ${tsString(move.id)},`);
   lines.push(`    chineseName: ${tsString(move.chineseName)},`);

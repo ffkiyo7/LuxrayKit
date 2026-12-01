@@ -10,7 +10,7 @@
  *   --report=<path>      中文 Markdown 报告输出路径（默认打印到 stdout）
  *   --json=<path>        机器可读的差异 JSON（含 fingerprint，工作流用来判断是否需要开 / 更新 PR）
  *   --apply              把「未锁定」的招式威力 / 命中 / 属性 / 分类差异和「新增可学」写回
- *                        move-catalog.ts。PP、删除可学、新增宝可梦 / 道具 / 招式、特性效果
+ *                        move-catalog.ts（PP 按 Champions 换算表，见 championsPp）。删除可学、新增宝可梦 / 道具 / 招式、特性效果
  *                        一律只报告，需人工处理。
  *   --prune              在 --apply 基础上再执行删除：把 Showdown 没有的可学关系从
  *                        learnableByPokemonIds 移除；Champions 不存在的招式改为
@@ -36,6 +36,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { promisify } from 'node:util';
 import * as esbuild from 'esbuild';
 import ts from 'typescript';
+import { loadDexLocks } from './dex-locks.mjs';
 
 const execFileAsync = promisify(execFile);
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -56,7 +57,6 @@ const SHOWDOWN_FILES = {
 };
 
 const MOVE_CATALOG_PATH = resolve(ROOT, 'src/data/seed/regMA/move-catalog.ts');
-const LOCKS_PATH = resolve(ROOT, 'scripts/dex-manual-locks.json');
 const BUNDLE_PATH = resolve(ROOT, '.npm-cache/showdown-diff-local-data.mjs');
 const REPORT_ROW_LIMIT = 150;
 
@@ -70,8 +70,22 @@ const STAT_KEYS = {
 };
 const STAT_LABELS = { hp: 'HP', attack: '攻击', defense: '防御', specialAttack: '特攻', specialDefense: '特防', speed: '速度' };
 const MOVE_FIELD_LABELS = { power: '威力', accuracy: '命中', type: '属性', category: '分类', pp: 'PP' };
-// PP 在 Champions 有独立体系，各来源互相对不上（2026-12 评估），只报告不自动写回。
-const APPLYABLE_MOVE_FIELDS = new Set(['power', 'accuracy', 'type', 'category']);
+const APPLYABLE_MOVE_FIELDS = new Set(['power', 'accuracy', 'type', 'category', 'pp']);
+
+/**
+ * In-game Champions PP from Showdown's stored PP. Champions shows a fixed table instead of the
+ * main-series PP: 5 → 8, 10 → 12, 15 → 16, anything else → 20. Showdown's champions mod keeps
+ * the pre-table value and encodes Champions-only changes there (Protect 10 → 5, so it shows 8).
+ * Checked 2026-12-01 against Protect 8 (Bulbapedia) and Serebii's Champions column for Crabhammer
+ * 12, Make It Rain 8, Snipe Shot 16, Syrup Bomb 12, Beak Blast 8, Slash 20.
+ */
+export function championsPp(showdownPp) {
+  if (typeof showdownPp !== 'number') return undefined;
+  if (showdownPp <= 5) return 8;
+  if (showdownPp <= 10) return 12;
+  if (showdownPp <= 15) return 16;
+  return 20;
+}
 
 // ---------------------------------------------------------------------------
 // CLI
@@ -236,10 +250,7 @@ async function loadLocal() {
   return import(`${pathToFileURL(BUNDLE_PATH).href}?t=${Date.now()}`);
 }
 
-async function loadLocks() {
-  const parsed = JSON.parse(await readFile(LOCKS_PATH, 'utf8'));
-  return { locks: parsed.locks ?? [], idAliases: parsed.idAliases ?? {} };
-}
+const loadLocks = loadDexLocks;
 
 // ---------------------------------------------------------------------------
 // Comparison
@@ -277,7 +288,17 @@ export function compareDex({ local, showdown, locks, idAliases }) {
     learnsets: [],
     items: { missingLocally: [], notInShowdown: [], effectChanged: [] },
     abilities: { effectChanged: [] },
-    locks: { held: [], drifted: [] },
+    locks: { held: [], drifted: [], reviewedEffects: [] },
+  };
+
+  // A Champions effect change counts as handled once its Chinese effectSummary is locked
+  // (reviewed against the change) and the local text still matches that lock.
+  const recordEffectChange = (bucket, kind, localRow, sdRow) => {
+    const entry = { kind, id: localRow.id, name: sdRow.name, shortDesc: typeof sdRow.shortDesc === 'string' ? sdRow.shortDesc : '' };
+    const lock = lockFor(kind, localRow.id, 'effectSummary');
+    if (!lock) bucket.push(entry);
+    else if (lock.value === localRow.effectSummary) result.locks.reviewedEffects.push({ ...entry, lock });
+    else result.locks.drifted.push({ ...entry, field: 'effectSummary', local: localRow.effectSummary, showdown: entry.shortDesc, lock });
   };
 
   const recordFieldDiff = (bucket, entry) => {
@@ -361,7 +382,7 @@ export function compareDex({ local, showdown, locks, idAliases }) {
       accuracy: showdownMoveAccuracy(sdMove),
       type: sdMove.type,
       category: sdMove.category,
-      pp: sdMove.pp,
+      pp: championsPp(sdMove.pp),
     };
     const localValues = { ...move, power: localNumber(move.power), accuracy: localNumber(move.accuracy) };
     // A damaging move with basePower 0 upstream has variable power (computed in code): skip it.
@@ -373,7 +394,7 @@ export function compareDex({ local, showdown, locks, idAliases }) {
       }
     }
     if (showdown.moveEffectChanged.includes(sdId)) {
-      result.moves.effectChanged.push({ id: move.id, name: sdMove.name, shortDesc: typeof sdMove.shortDesc === 'string' ? sdMove.shortDesc : '' });
+      recordEffectChange(result.moves.effectChanged, 'move', move, sdMove);
     }
   }
 
@@ -429,7 +450,7 @@ export function compareDex({ local, showdown, locks, idAliases }) {
     if (item.legalInCurrentRule && !sdAvailable) result.items.notInShowdown.push({ id: item.id, name: sdItem.name });
     if (!item.legalInCurrentRule && sdAvailable) result.items.missingLocally.push({ showdownId: sdId, name: sdItem.name, localId: item.id });
     if (showdown.itemEffectChanged.includes(sdId)) {
-      result.items.effectChanged.push({ id: item.id, name: sdItem.name, shortDesc: typeof sdItem.shortDesc === 'string' ? sdItem.shortDesc : '' });
+      recordEffectChange(result.items.effectChanged, 'item', item, sdItem);
     }
   }
   for (const [sdId, sdItem] of Object.entries(showdown.items)) {
@@ -444,7 +465,7 @@ export function compareDex({ local, showdown, locks, idAliases }) {
     const ability = localAbilityIds.get(sdId);
     if (!ability) continue;
     const sdAbility = showdown.abilities[sdId];
-    result.abilities.effectChanged.push({ id: ability.id, name: sdAbility?.name ?? sdId, shortDesc: typeof sdAbility?.shortDesc === 'string' ? sdAbility.shortDesc : '' });
+    recordEffectChange(result.abilities.effectChanged, 'ability', ability, sdAbility ?? { name: sdId });
   }
 
   return result;
@@ -462,6 +483,9 @@ export function countActionable(result) {
     result.moves.fields.length +
     result.moves.missingLocally.length +
     result.moves.notInShowdown.length +
+    result.moves.effectChanged.length +
+    result.items.effectChanged.length +
+    result.abilities.effectChanged.length +
     result.learnsets.length +
     result.items.notInShowdown.length +
     result.locks.drifted.length
@@ -597,14 +621,11 @@ export function renderReport({ result, sha, ruleSet, dataVersion, fingerprint, a
   lines.push(
     table(
       ['招式', '字段', '本地', 'Showdown', ''],
-      result.moves.fields
-        .filter((diff) => diff.field !== 'pp')
-        .map((diff) => [diff.id, MOVE_FIELD_LABELS[diff.field], show(diff.local), show(diff.showdown), appliedKeys.has(`${diff.id}:${diff.field}`) ? '✅ 已写回' : '']),
+      result.moves.fields.map((diff) => [diff.id, MOVE_FIELD_LABELS[diff.field], show(diff.local), show(diff.showdown), appliedKeys.has(`${diff.id}:${diff.field}`) ? '✅ 已写回' : '']),
     ),
   );
-  lines.push('### PP（仅供参考，不自动写回）', '');
-  lines.push(table(['招式', '本地', 'Showdown'], result.moves.fields.filter((diff) => diff.field === 'pp').map((diff) => [diff.id, show(diff.local), show(diff.showdown)])));
-  lines.push('### 效果在 Champions 有改动的招式（核对中文说明与计算器）', '');
+  lines.push('> PP 按 Champions 换算表（5→8、10→12、15→16、其余→20）从 Showdown 值换算。', '');
+  lines.push('### 效果在 Champions 有改动、中文说明尚未核对的招式（核对后把 effectSummary 写进锁定清单）', '');
   lines.push(table(['招式', 'Showdown 说明'], result.moves.effectChanged.map((entry) => [entry.id, entry.shortDesc || '（代码改动）'])));
 
   lines.push('## 2. 可学招式', '');
@@ -646,6 +667,8 @@ export function renderReport({ result, sha, ruleSet, dataVersion, fingerprint, a
   lines.push(table(['类型', 'id', '字段', '本地', '锁定值', 'Showdown'], result.locks.drifted.map((entry) => [entry.kind, entry.id, entry.field, show(entry.local), show(entry.lock.value), show(entry.showdown)])));
   lines.push('### 已锁定、与主源不同（保持本地值）', '');
   lines.push(table(['类型', 'id', '字段', '本地', 'Showdown', '锁定理由'], result.locks.held.map((entry) => [entry.kind, entry.id, entry.field, show(entry.local), show(entry.showdown), entry.lock.reason ?? ''])));
+  lines.push('### Champions 效果改动：中文说明已核对', '');
+  lines.push(table(['类型', 'id', '核对结论'], result.locks.reviewedEffects.map((entry) => [entry.kind, entry.id, entry.lock.reason ?? ''])));
 
   lines.push('## 7. 无法匹配的本地条目（需在锁定清单 idAliases 里补映射）', '');
   lines.push(

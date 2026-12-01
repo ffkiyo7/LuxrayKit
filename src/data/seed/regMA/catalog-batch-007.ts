@@ -73,7 +73,7 @@ export const abilitiesBatch007: Ability[] = [
     id: 'run-away',
     chineseName: '逃跑',
     englishName: 'Run Away',
-    effectSummary: '一定能从野生宝可梦那儿逃走。',
+    effectSummary: '不会被束缚类招式或特性困住，总能替换下场。',
     pokemonIds: ['thievul'],
     calculationImpact: 'pending',
     legalInCurrentRule: true,

@@ -1,5 +1,6 @@
 import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
+import { applyLockedFields, loadDexLocks } from './dex-locks.mjs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -419,12 +420,14 @@ async function main() {
   }
 
   const effectById = new Map();
+  const { locks: dexLocks } = await loadDexLocks();
   let index = 0;
   for (const row of rowsById.values()) {
     index++;
     const [effect, pokeApiChineseName] = await Promise.all([fetchAbilityText(row), fetchPokeApiChineseName(row.id)]);
     const chineseName = pokeApiChineseName || effect.chineseName || row.chineseName;
-    effectById.set(row.id, { ...effect, chineseName });
+    // Champions changed some abilities; their reviewed text lives in dex-manual-locks.json.
+    effectById.set(row.id, applyLockedFields({ id: row.id, ...effect, chineseName }, 'ability', dexLocks));
     console.log(`[${index}/${rowsById.size}] ${chineseName} ${row.id}`);
     if (index < rowsById.size) await new Promise((resolve) => setTimeout(resolve, 550));
   }
