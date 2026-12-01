@@ -1,0 +1,35 @@
+{
+  "$comment": "图鉴人工锁定清单，供 scripts/showdown-champions-diff.mjs 使用。locks 里的字段经人工复核：主源（Showdown champions mod）与之不同时只在报告中提示，--apply 永不改写。idAliases 把本地 id 映射到 Showdown id（本地 id 去掉非字母数字后对不上时才需要）。",
+  "locks": [],
+  "idAliases": {
+    "pokemon": {
+      "floette": "floetteeternal",
+      "mega-floette": "floettemega",
+      "toxtricity-amped": "toxtricity",
+      "indeedee-male": "indeedee",
+      "indeedee-female": "indeedeef",
+      "squawkabilly-green-plumage": "squawkabilly",
+      "squawkabilly-yellow-plumage": "squawkabillyyellow",
+      "palafin-zero": "palafin",
+      "mimikyu-disguised": "mimikyu",
+      "morpeko-full-belly": "morpeko",
+      "maushold-family-of-four": "maushold",
+      "aegislash-shield": "aegislash",
+      "tauros-paldea-combat-breed": "taurospaldeacombat",
+      "tauros-paldea-blaze-breed": "taurospaldeablaze",
+      "tauros-paldea-aqua-breed": "taurospaldeaaqua",
+      "meowstic-male": "meowstic",
+      "meowstic-female": "meowsticf",
+      "mega-meowstic": "meowsticmmega",
+      "gourgeist-average": "gourgeist",
+      "lycanroc-midday": "lycanroc",
+      "basculegion-male": "basculegion",
+      "basculegion-female": "basculegionf"
+    },
+    "move": {},
+    "item": {
+      "raichunite": "raichunitey"
+    },
+    "ability": {}
+  }
+}

@@ -301,6 +301,14 @@ npx wrangler kv key get "environment:refresh-job" --namespace-id 43aafe9bdd2c4d0
 - `seed/regMA/mega-catalog.ts`、`mega-catalog-mb.ts`、`mega-catalog-mc.ts`。
 - `external/pokedbItemNameMap.ts` / `pokedbResourceKeyMap.ts`：见 AGENTS.md §5。
 
+**图鉴主源比对（`data:dex:diff`）**：`scripts/showdown-champions-diff.mjs` 把本地 seed 与 Pokémon Showdown 的 `champions` mod（按 commit SHA 固定，缓存在 `.npm-cache/showdown/<sha>/`）对比，输出中文差异报告：招式数值、可学招式、种族值 / 属性 / 特性、道具可用性、Champions 改过效果的招式 / 道具 / 特性、锁定清单状态。上游 TS 数据只用 TypeScript AST 读字面量，**不执行**。
+
+- 只比对、不覆盖：默认不写任何数据文件；`--apply`（`data:dex:diff:apply`）只把**未锁定**的招式威力 / 命中 / 属性 / 分类和「新增可学」写回 `move-catalog.ts`。PP、删除可学、新增宝可梦 / 招式 / 道具、效果改动一律只报告。PP 各来源互相对不上，不自动写回。
+- **锁定清单 `scripts/dex-manual-locks.json`**：人工确认要保留的字段写 `{ kind, id, field, value, reason, source, lockedAt }`（`kind` 为 `move` / `pokemon` / `learnset`）；锁定字段不再进待处理清单，也不会被 `--apply` 改；本地值与锁定值不一致时报告单列 ⚠️。`idAliases` 放本地 id 与 Showdown id 对不上的映射（形态名、Mega 等）。
+- **合法性仍以官方为准**：「Showdown 可用但本地缺失」的宝可梦只是提示，参战名单照旧按官方 Eligible 页手工维护 `allowlist.ts`。
+- 定时任务 `.github/workflows/dex-showdown-diff.yml`（周三、周六 03:30 UTC）有差异时从最新 `main` 重建 `automation/dex-showdown-diff`，开 / 更新一个带 `hold` 标签的 PR（报告在 `docs/data-review/showdown-diff.md`）。该分支**不在** daily-auto-merge 白名单，必须人工复核合并；差异指纹不变时不重复推送。可选仓库 secret `DEX_DIFF_DISCORD_WEBHOOK` 用于 Discord 通知。
+- 注意：重跑 `data:regma:moves`（PokéBase 全量重爬）会把已写回的数值改回 PokéBase 版本；重跑后再跑一次 `data:dex:diff` 核对。
+
 **`scripts/archive/`**：一次性脚本（`update-mb-assets` / `update-mc-assets` / `generate-natures` / `generate-form-catalog` / `generate-mega-forms`），只作出处记录，**不要运行**（见[该目录 README](../scripts/archive/README.md)）。
 
 各脚本的坑：

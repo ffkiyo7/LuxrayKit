@@ -37,6 +37,8 @@
     "data:regma:moves": "node scripts/generate-champions-moves.mjs",
     "data:regma:move-ids": "node scripts/generate-move-ids.mjs",
     "data:regma:move-ids:check": "node scripts/generate-move-ids.mjs --check",
+    "data:dex:diff": "node scripts/showdown-champions-diff.mjs",
+    "data:dex:diff:apply": "node scripts/showdown-champions-diff.mjs --apply",
     "data:items:audit": "node scripts/audit-item-catalog.mjs",
     "data:items:refresh": "node scripts/audit-item-catalog.mjs --write",
     "data:items:icon-mapping": "node scripts/generate-item-icons.mjs --mapping-only",
