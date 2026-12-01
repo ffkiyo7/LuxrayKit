@@ -11,7 +11,8 @@ name: Weekly VGCPastes team-library refresh
 # "action_required"), and main's ruleset refused every such PR at merge time even with
 # green dispatched checks, so the library stalled from 2026-10-27 to 2026-12-01. An App
 # push starts ci.yml on the PR like any other push. The App's key does not expire.
-# Optional secret DISCORD_WEBHOOK_URL: a failed run posts there.
+# Optional secret DISCORD_WEBHOOK_URL: every run posts there (PR opened / updated, no change,
+# or failed), so a silent week means the pipeline itself is down.
 
 on:
   schedule:
@@ -33,7 +34,7 @@ jobs:
     steps:
       - name: Create GitHub App token
         id: app-token
-        uses: actions/create-github-app-token@v1
+        uses: actions/create-github-app-token@v3
         with:
           app-id: ${{ secrets.LUXRAY_BOT_APP_ID }}
           private-key: ${{ secrets.LUXRAY_BOT_PRIVATE_KEY }}
@@ -65,14 +66,29 @@ jobs:
       - name: Refresh team library and open / update PR
         env:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
-        run: npm run data:vgcpastes:pr
+        run: |
+          set -euo pipefail
+          before=$(git ls-remote origin "refs/heads/$REFRESH_BRANCH" | cut -f1)
+          npm run data:vgcpastes:pr
+          after=$(git ls-remote origin "refs/heads/$REFRESH_BRANCH" | cut -f1)
+          echo "pushed=$([ -n "$after" ] && [ "$after" != "$before" ] && echo true || echo false)" >> "$GITHUB_ENV"
 
-      - name: Notify Discord on failure
-        if: failure()
+      - name: Notify Discord
+        if: always()
         env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          JOB_STATUS: ${{ job.status }}
         run: |
           [ -n "$DISCORD_WEBHOOK_URL" ] || { echo "DISCORD_WEBHOOK_URL not set; skipping."; exit 0; }
-          jq -n --arg c "⚠️ LuxrayKit 队伍库每周刷新失败：$RUN_URL" '{content: $c}' \
+          if [ "$JOB_STATUS" != "success" ]; then
+            msg="⚠️ LuxrayKit 队伍库每周刷新失败：$RUN_URL"
+          elif [ "${pushed:-false}" = "true" ]; then
+            pr=$(gh api "repos/$GITHUB_REPOSITORY/pulls?state=open&base=main&head=${GITHUB_REPOSITORY_OWNER}:${REFRESH_BRANCH}" --jq '.[0].html_url // empty' || true)
+            msg="✅ LuxrayKit 队伍库每周刷新：有新数据，已更新 PR，下一个 04:00（北京时间）自动合并。${pr:-$RUN_URL}"
+          else
+            msg="✅ LuxrayKit 队伍库每周刷新：正常运行，本周数据无变化。$RUN_URL"
+          fi
+          jq -n --arg c "$msg" '{content: $c}' \
             | curl -fsS -H 'Content-Type: application/json' -d @- "$DISCORD_WEBHOOK_URL"
