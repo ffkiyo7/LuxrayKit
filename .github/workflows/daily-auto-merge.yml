@@ -15,6 +15,12 @@ name: Daily auto-merge to main
 # run), the file sets are disjoint and the PR is merged anyway. Otherwise the weekly
 # VGCPastes PR loses every night it shares with a PokeDB PR and waits a full week.
 #
+# Merges run as the repository's GitHub App (secrets LUXRAY_BOT_APP_ID /
+# LUXRAY_BOT_PRIVATE_KEY), which is a bypass actor on main's ruleset: GITHUB_TOKEN was
+# refused by the ruleset for every automation PR. The bypass is safe only because of the
+# checks below (whitelisted branch, generated files only, green CI, current with main).
+# Optional secret DISCORD_WEBHOOK_URL gets a summary whenever a PR is merged or skipped.
+#
 # Use the "hold" label for a durable manual pause. Draft PRs are skipped by this
 # workflow too, but the refresh script turns an existing automation PR back to ready
 # on its next run. Runs 04:00 Asia/Shanghai (20:00 UTC); also runnable manually.
@@ -25,9 +31,7 @@ on:
   workflow_dispatch: {}
 
 permissions:
-  contents: write
-  pull-requests: write
-  checks: read
+  contents: read
 
 concurrency:
   group: daily-auto-merge
@@ -37,9 +41,16 @@ jobs:
   auto-merge:
     runs-on: ubuntu-latest
     steps:
+      - name: Create GitHub App token
+        id: app-token
+        uses: actions/create-github-app-token@v1
+        with:
+          app-id: ${{ secrets.LUXRAY_BOT_APP_ID }}
+          private-key: ${{ secrets.LUXRAY_BOT_PRIVATE_KEY }}
+
       - name: Merge green, current, conflict-free PRs into main
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
           REPO: ${{ github.repository }}
           CHECK_NAME: 'Test, build, and validate Worker'
           AUTOMATION_BRANCHES: 'automation/pokedb-environment-refresh automation/vgcpastes-team-refresh'
@@ -60,6 +71,10 @@ jobs:
           }
 
           merged=0 skipped=0
+          summary="$RUNNER_TEMP/auto-merge-summary.txt"
+          : > "$summary"
+          # note "<line>": record a merge or skip for the Discord summary.
+          note() { printf '%s\n' "$1" >> "$summary"; }
           for AUTOMATION_BRANCH in $AUTOMATION_BRANCHES; do
             # Open, non-draft PRs to main from this whitelisted branch only, minus "hold".
             mapfile -t prs < <(
@@ -96,17 +111,18 @@ jobs:
               cross_repo=$(gh pr view "$num" --repo "$REPO" --json isCrossRepository --jq '.isCrossRepository' 2>/dev/null || echo "")
               if [ "$cross_repo" != "false" ]; then
                 echo "SKIP: PR comes from a fork (or its origin could not be read)."
-                skipped=$((skipped+1)); echo "::endgroup::"; continue
+                note "PR #$num 跳过：PR comes from a fork (or its origin could not be read)."; skipped=$((skipped+1)); echo "::endgroup::"; continue
               fi
 
               if ! files=$(gh api --paginate "repos/$REPO/pulls/$num/files" --jq '.[].filename' 2>/dev/null) || [ -z "$files" ]; then
                 echo "SKIP: could not list the PR's changed files."
-                skipped=$((skipped+1)); echo "::endgroup::"; continue
+                note "PR #$num 跳过：could not list the PR's changed files."; skipped=$((skipped+1)); echo "::endgroup::"; continue
               fi
               unexpected=$(printf '%s\n' "$files" | grep -v -E "$allowed" || true)
               if [ -n "$unexpected" ]; then
                 echo "SKIP: PR touches files outside its generated data set — merge it by hand after review:"
                 printf '  %s\n' $unexpected
+                note "PR #$num 跳过：改动了生成数据以外的文件，需要人工审核。"
                 skipped=$((skipped+1)); echo "::endgroup::"; continue
               fi
 
@@ -115,7 +131,7 @@ jobs:
 
               if [ "$conclusion" != "success" ]; then
                 echo "SKIP: CI for '$CHECK_NAME' is '${conclusion:-missing}' (not success)."
-                skipped=$((skipped+1)); echo "::endgroup::"; continue
+                note "PR #$num 跳过：CI for '$CHECK_NAME' is '${conclusion:-missing}' (not success)."; skipped=$((skipped+1)); echo "::endgroup::"; continue
               fi
 
               # CI may have passed before another PR advanced main. Require this head to
@@ -123,13 +139,13 @@ jobs:
               main_sha=$(gh api "repos/$REPO/git/ref/heads/main" --jq '.object.sha' 2>/dev/null || true)
               if [ -z "$main_sha" ]; then
                 echo "SKIP: could not resolve the current main SHA."
-                skipped=$((skipped+1)); echo "::endgroup::"; continue
+                note "PR #$num 跳过：could not resolve the current main SHA."; skipped=$((skipped+1)); echo "::endgroup::"; continue
               fi
 
               behind_by=$(gh api "repos/$REPO/compare/$main_sha...$sha" --jq '.behind_by' 2>/dev/null || true)
               if [ -z "$behind_by" ]; then
                 echo "SKIP: could not compare PR head with the current main branch."
-                skipped=$((skipped+1)); echo "::endgroup::"; continue
+                note "PR #$num 跳过：could not compare PR head with the current main branch."; skipped=$((skipped+1)); echo "::endgroup::"; continue
               fi
 
               if [ "$behind_by" -ne 0 ]; then
@@ -146,6 +162,7 @@ jobs:
                 if [ -z "$main_files" ] || [ -n "$foreign" ]; then
                   echo "SKIP: PR head is behind current main by $behind_by commit(s)."
                   echo "Wait for the source branch automation to rebuild from latest main and rerun CI."
+                  note "PR #$num 跳过：落后 main $behind_by 个提交，等下次刷新重建。"
                   skipped=$((skipped+1)); echo "::endgroup::"; continue
                 fi
                 echo "PR head is behind main by $behind_by commit(s), all touching only other automation data:"
@@ -154,9 +171,11 @@ jobs:
 
               if gh pr merge "$num" --repo "$REPO" --merge --match-head-commit "$sha"; then
                 echo "MERGED PR #$num."
+                note "PR #$num 已合并上线。"
                 merged=$((merged+1))
               else
                 echo "SKIP: merge failed (conflicts or branch protection)."
+                note "PR #$num 跳过：合并被拒（冲突或保护规则）。"
                 skipped=$((skipped+1))
               fi
               echo "::endgroup::"
@@ -164,3 +183,24 @@ jobs:
           done
 
           echo "Done. Merged: $merged, Skipped: $skipped."
+
+      - name: Notify Discord
+        if: always()
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          JOB_STATUS: ${{ job.status }}
+        run: |
+          [ -n "$DISCORD_WEBHOOK_URL" ] || { echo "DISCORD_WEBHOOK_URL not set; skipping."; exit 0; }
+          summary="$RUNNER_TEMP/auto-merge-summary.txt"
+          if [ "$JOB_STATUS" != "success" ]; then
+            msg="⚠️ LuxrayKit 每日自动合并运行失败：$RUN_URL"
+          elif [ -s "$summary" ]; then
+            msg="LuxrayKit 每日自动合并：
+          $(cat "$summary")
+          $RUN_URL"
+          else
+            echo "Nothing merged or skipped; no message."; exit 0
+          fi
+          jq -n --arg c "$msg" '{content: $c}' \
+            | curl -fsS -H 'Content-Type: application/json' -d @- "$DISCORD_WEBHOOK_URL"
