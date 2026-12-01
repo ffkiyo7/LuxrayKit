@@ -11,10 +11,14 @@ import { expect, test } from '@playwright/test';
  *   before this change:        404,548 bytes across 14 files
  *   after move catalog off:    351,690 bytes across 13 files
  *   after calc-engine off:     236,378 bytes across 13 files  → budget 260,000 (+10%)
+ * Re-measured 2026-12-01 on the weekly VGCPastes refresh: 262,439 bytes across 22 files. The
+ * growth is data, not code: the M-C team-sample chunk alone went from 75 KB to 81 KB as the
+ * regulation's library filled up, and every regulation's library grows the same way until it
+ * ends → budget 290,000 (+10%).
  * The dominant entries are index (81 KB), the two VGCPastes sample chunks (67 KB),
  * regma-pokemon-catalog (44 KB), EnvironmentPage (21 KB) and environment (18 KB).
  */
-const FIRST_PAINT_JS_BUDGET_BYTES = 260_000;
+const FIRST_PAINT_JS_BUDGET_BYTES = 290_000;
 
 /**
  * `move-catalog.ts` (362 KB raw / 55 KB gzip) reached the environment home through

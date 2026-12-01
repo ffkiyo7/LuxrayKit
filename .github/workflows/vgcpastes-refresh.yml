@@ -5,11 +5,13 @@ name: Weekly VGCPastes team-library refresh
 # takes it from there. Runs 00:30 Tuesday Asia/Shanghai (16:30 UTC Monday), the slot the
 # old VPS cron used; also runnable manually.
 #
-# Pushes made with GITHUB_TOKEN do not fire pull_request workflows, so after a push this
-# workflow dispatches ci.yml on the automation branch itself. Its check runs land on the
-# PR head commit under the same names, which is what the main ruleset and
-# daily-auto-merge look for. Opening the PR needs the repository setting
-# "Allow GitHub Actions to create and approve pull requests".
+# Pushes and the PR are made with a token for the repository's own GitHub App (secrets
+# LUXRAY_BOT_APP_ID / LUXRAY_BOT_PRIVATE_KEY), not GITHUB_TOKEN. Events caused by
+# GITHUB_TOKEN do not start pull_request workflows normally (the PR's CI sat in
+# "action_required"), and main's ruleset refused every such PR at merge time even with
+# green dispatched checks, so the library stalled from 2026-10-27 to 2026-12-01. An App
+# push starts ci.yml on the PR like any other push. The App's key does not expire.
+# Optional secret DISCORD_WEBHOOK_URL: a failed run posts there.
 
 on:
   schedule:
@@ -17,9 +19,7 @@ on:
   workflow_dispatch: {}
 
 permissions:
-  contents: write
-  pull-requests: write
-  actions: write
+  contents: read
 
 concurrency:
   group: vgcpastes-refresh
@@ -31,10 +31,18 @@ jobs:
     env:
       REFRESH_BRANCH: automation/vgcpastes-team-refresh
     steps:
+      - name: Create GitHub App token
+        id: app-token
+        uses: actions/create-github-app-token@v1
+        with:
+          app-id: ${{ secrets.LUXRAY_BOT_APP_ID }}
+          private-key: ${{ secrets.LUXRAY_BOT_PRIVATE_KEY }}
+
       - name: Check out repository
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          token: ${{ steps.app-token.outputs.token }}
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
@@ -46,25 +54,25 @@ jobs:
         run: npm ci
 
       - name: Configure git identity
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          APP_SLUG: ${{ steps.app-token.outputs.app-slug }}
         run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          user_id=$(gh api "users/${APP_SLUG}[bot]" --jq .id)
+          git config user.name "${APP_SLUG}[bot]"
+          git config user.email "${user_id}+${APP_SLUG}[bot]@users.noreply.github.com"
 
       - name: Refresh team library and open / update PR
-        id: refresh
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          set -euo pipefail
-          before=$(git ls-remote origin "refs/heads/$REFRESH_BRANCH" | cut -f1)
-          npm run data:vgcpastes:pr
-          after=$(git ls-remote origin "refs/heads/$REFRESH_BRANCH" | cut -f1)
-          if [ -n "$after" ] && [ "$after" != "$before" ]; then
-            echo "pushed=true" >> "$GITHUB_OUTPUT"
-          fi
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+        run: npm run data:vgcpastes:pr
 
-      - name: Run CI on the refreshed branch
-        if: steps.refresh.outputs.pushed == 'true'
+      - name: Notify Discord on failure
+        if: failure()
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh workflow run ci.yml --repo "$GITHUB_REPOSITORY" --ref "$REFRESH_BRANCH"
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          [ -n "$DISCORD_WEBHOOK_URL" ] || { echo "DISCORD_WEBHOOK_URL not set; skipping."; exit 0; }
+          jq -n --arg c "⚠️ LuxrayKit 队伍库每周刷新失败：$RUN_URL" '{content: $c}' \
+            | curl -fsS -H 'Content-Type: application/json' -d @- "$DISCORD_WEBHOOK_URL"
