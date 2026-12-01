@@ -33,7 +33,7 @@ export const abilitiesBatch003: Ability[] = [
     id: 'healer',
     chineseName: '治愈之心',
     englishName: 'Healer',
-    effectSummary: '有时会治愈异常状态的同伴。',
+    effectSummary: '每回合结束时，有50%的几率治愈相邻同伴的异常状态。',
     pokemonIds: ['audino', 'aromatisse'],
     calculationImpact: 'none',
     legalInCurrentRule: true,

@@ -1,0 +1,144 @@
+name: Dex diff against Showdown champions mod
+
+# Compares the local dex seed (src/data/seed/regMA/) with Pokémon Showdown's `champions`
+# mod via scripts/showdown-champions-diff.mjs, and opens / updates ONE review PR from
+# automation/dex-showdown-diff when there are unlocked differences.
+#
+# - The PR carries the Chinese diff report (docs/data-review/showdown-diff.md) and the
+#   fixes from `--prune` on move-catalog.ts: move power / accuracy / type / category / PP,
+#   learnset additions and removals, and retiring moves Champions does not have. New
+#   Pokémon / moves / items and effect changes (Chinese text) stay report-only. Locked values
+#   never change.
+# - It is labelled `hold` and this branch is NOT in daily-auto-merge's whitelist: a person
+#   reviews and merges it. Values confirmed by hand go into scripts/dex-manual-locks.json.
+# - An unchanged diff (same fingerprint as the open PR) does not push again.
+# - Runs Wednesday and Saturday 03:30 UTC (11:30 Asia/Shanghai). Regulation rollovers land on
+#   Wednesday 02:00 UTC; Showdown often catches up within days, so Saturday re-checks.
+# - Optional: set the repository secret DEX_DIFF_DISCORD_WEBHOOK to get a Discord ping
+#   whenever the PR is opened or updated.
+
+on:
+  schedule:
+    - cron: '30 3 * * 3,6'
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: 'Showdown branch or commit SHA'
+        required: false
+        default: master
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: dex-showdown-diff
+  cancel-in-progress: false
+
+jobs:
+  diff:
+    runs-on: ubuntu-latest
+    env:
+      DIFF_BRANCH: automation/dex-showdown-diff
+      REPORT_PATH: docs/data-review/showdown-diff.md
+      SHOWDOWN_REF: ${{ github.event.inputs.ref || 'master' }}
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Compare with Showdown
+        id: diff
+        run: |
+          set -euo pipefail
+          node scripts/showdown-champions-diff.mjs --ref="$SHOWDOWN_REF" --prune \
+            --report="$REPORT_PATH" --json=tmp/dex-diff.json
+          echo "actionable=$(jq -r .actionable tmp/dex-diff.json)" >> "$GITHUB_OUTPUT"
+          echo "fingerprint=$(jq -r .fingerprint tmp/dex-diff.json)" >> "$GITHUB_OUTPUT"
+          echo "applied=$(jq -r .applied tmp/dex-diff.json)" >> "$GITHUB_OUTPUT"
+          echo "sha=$(jq -r .showdownSha tmp/dex-diff.json)" >> "$GITHUB_OUTPUT"
+          cat "$REPORT_PATH" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Find the open review PR
+        id: pr
+        if: steps.diff.outputs.actionable != '0'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FINGERPRINT: ${{ steps.diff.outputs.fingerprint }}
+        run: |
+          set -euo pipefail
+          owner="${GITHUB_REPOSITORY%%/*}"
+          pr=$(gh api "repos/$GITHUB_REPOSITORY/pulls?state=open&head=$owner:$DIFF_BRANCH" --jq '.[0] // {}')
+          number=$(jq -r '.number // empty' <<<"$pr")
+          body=$(jq -r '.body // ""' <<<"$pr")
+          echo "number=$number" >> "$GITHUB_OUTPUT"
+          if [ -n "$number" ] && grep -q "dex-diff-fingerprint: $FINGERPRINT" <<<"$body"; then
+            echo "unchanged=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Push branch and open / update PR
+        id: publish
+        if: steps.diff.outputs.actionable != '0' && steps.pr.outputs.unchanged != 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NUMBER: ${{ steps.pr.outputs.number }}
+          ACTIONABLE: ${{ steps.diff.outputs.actionable }}
+          APPLIED: ${{ steps.diff.outputs.applied }}
+          FINGERPRINT: ${{ steps.diff.outputs.fingerprint }}
+          SD_SHA: ${{ steps.diff.outputs.sha }}
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git checkout -B "$DIFF_BRANCH"
+          git add "$REPORT_PATH" src/data/seed/regMA/move-catalog.ts
+          git commit -m "data: dex diff against Showdown champions ${SD_SHA:0:12}"
+          git push --force origin "$DIFF_BRANCH"
+
+          title="data: 图鉴差异待复核（Showdown ${SD_SHA:0:12}，${ACTIONABLE} 项）"
+          body=$(printf '%s\n\n%s\n\n%s\n\n%s\n' \
+            "自动比对本地图鉴与 Pokémon Showdown champions mod 的结果，**需要人工复核后再合并**（已打 \`hold\`，不会自动合并）。" \
+            "- 需要处理：${ACTIONABLE} 项；已自动写回：${APPLIED} 处（招式威力 / 命中 / 属性 / 分类 / PP、可学增删、Champions 不存在的招式改为不可用）。新增宝可梦 / 招式 / 道具、效果改动（中文说明）只在报告中列出。" \
+            "完整报告见 \`${REPORT_PATH}\`。确认要保留本地值的字段写进 \`scripts/dex-manual-locks.json\`。" \
+            "<!-- dex-diff-fingerprint: ${FINGERPRINT} -->")
+
+          if [ -n "$NUMBER" ]; then
+            gh api -X PATCH "repos/$GITHUB_REPOSITORY/pulls/$NUMBER" -f title="$title" -f body="$body" > /dev/null
+          else
+            NUMBER=$(gh api -X POST "repos/$GITHUB_REPOSITORY/pulls" -f title="$title" -f body="$body" \
+              -f head="$DIFF_BRANCH" -f base=main --jq .number)
+          fi
+          gh api "repos/$GITHUB_REPOSITORY/labels/hold" > /dev/null 2>&1 || \
+            gh api -X POST "repos/$GITHUB_REPOSITORY/labels" -f name=hold -f color=B60205 > /dev/null
+          gh api -X POST "repos/$GITHUB_REPOSITORY/issues/$NUMBER/labels" -f 'labels[]=hold' > /dev/null
+          gh api -X POST "repos/$GITHUB_REPOSITORY/issues/$NUMBER/assignees" -f "assignees[]=${GITHUB_REPOSITORY_OWNER}" > /dev/null || true
+          echo "url=https://github.com/$GITHUB_REPOSITORY/pull/$NUMBER" >> "$GITHUB_OUTPUT"
+
+      - name: Run CI on the review branch
+        if: steps.publish.outputs.url != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run ci.yml --repo "$GITHUB_REPOSITORY" --ref "$DIFF_BRANCH"
+
+      - name: Notify Discord
+        if: steps.publish.outputs.url != ''
+        env:
+          WEBHOOK: ${{ secrets.DEX_DIFF_DISCORD_WEBHOOK }}
+          URL: ${{ steps.publish.outputs.url }}
+          ACTIONABLE: ${{ steps.diff.outputs.actionable }}
+        run: |
+          if [ -z "$WEBHOOK" ]; then echo 'DEX_DIFF_DISCORD_WEBHOOK not set, skipping'; exit 0; fi
+          content="📘 LuxrayKit 图鉴与 Showdown 有 ${ACTIONABLE} 项差异待复核：${URL}"
+          jq -n --arg content "$content" '{content: $content}' | \
+            curl -fsS -H 'Content-Type: application/json' -d @- "$WEBHOOK"

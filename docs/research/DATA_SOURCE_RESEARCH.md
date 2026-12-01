@@ -13,6 +13,7 @@
 - PokeAPI 用于结构化宝可梦、招式、性格和部分中文字段。
 - PokéBase Champions 用于当前种族值 / 属性 / 特性 / learnset、道具图片和 Champions 新增 Mega 数据。
 - 社区中文资料用于部分说明文本。所有来源及许可风险记录在 `dataSourceManifest`。
+- 2026-12-01 起，**数值与可学招式的比对主源是 Pokémon Showdown `champions` mod**（MIT，按 commit 固定）：`data:dex:diff` 定期比对并开 `hold` 复核 PR，人工确认的值记入 `scripts/dex-manual-locks.json`，不被覆盖。首轮比对修正了 7 个招式数值（蟹钳锤、淘金潮、狙击、糖浆炸弹、劈开、流星突击、魂舞烈音爆），清理了混入地区形态 / 旧世代招式的 learnset，把 56 个 Champions 不存在的招式（如太晶爆发、报恩）改为当前规则不可用，补上森林诅咒。PokéBase 降为复核参照。详见开发指南 §7。
 
 ### 环境在线数据
 
