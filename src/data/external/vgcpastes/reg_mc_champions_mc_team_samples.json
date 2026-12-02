@@ -1,5 +1,2504 @@
 [
   {
+    "id": "vgcpastes-champions-mc-mc1035",
+    "dataKind": "external-snapshot",
+    "sourceId": "vgcpastes-champions-mc",
+    "sourceLabel": "VGCPastes Champions M-C",
+    "author": "Antoine Guyader",
+    "season": "reg-mc",
+    "score": 3,
+    "rank": 3,
+    "regulation": "M-C",
+    "title": "DarkGold's Stuttgart Regional 2027 Top 4 Team",
+    "battleType": "doubles",
+    "reportUrl": "https://x.com/AntoineDG26/status/2127458052433485851",
+    "tournament": "Stuttgart Regional 2027",
+    "eventRank": "3rd",
+    "dateShared": "2026-11-29",
+    "replicaCode": "93XG403UJ6",
+    "hasMoves": true,
+    "hasSpread": true,
+    "slots": [
+      {
+        "pokemonId": "floette",
+        "abilityId": "flower-veil",
+        "itemId": "floettite",
+        "nature": "内敛",
+        "statPoints": {
+          "hp": 22,
+          "defense": 17,
+          "specialAttack": 5,
+          "speed": 22
+        },
+        "moveIds": [
+          "protect",
+          "calm-mind",
+          "draining-kiss",
+          "dazzling-gleam"
+        ]
+      },
+      {
+        "pokemonId": "incineroar",
+        "abilityId": "intimidate",
+        "itemId": "sitrus-berry",
+        "nature": "慎重",
+        "statPoints": {
+          "hp": 31,
+          "defense": 6,
+          "specialDefense": 1,
+          "speed": 28
+        },
+        "moveIds": [
+          "fake-out",
+          "taunt",
+          "flare-blitz",
+          "parting-shot"
+        ]
+      },
+      {
+        "pokemonId": "basculegion-male",
+        "abilityId": "adaptability",
+        "itemId": "choice-scarf",
+        "nature": "爽朗",
+        "statPoints": {
+          "attack": 26,
+          "defense": 8,
+          "speed": 32
+        },
+        "moveIds": [
+          "wave-crash",
+          "last-respects",
+          "flip-turn",
+          "aqua-jet"
+        ]
+      },
+      {
+        "pokemonId": "sneasler",
+        "abilityId": "unburden",
+        "itemId": "white-herb",
+        "nature": "爽朗",
+        "statPoints": {
+          "hp": 22,
+          "attack": 17,
+          "specialDefense": 12,
+          "speed": 15
+        },
+        "moveIds": [
+          "close-combat",
+          "rock-tomb",
+          "gunk-shot",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "dragonite",
+        "abilityId": "multiscale",
+        "itemId": "dragoninite",
+        "nature": "内敛",
+        "statPoints": {
+          "hp": 13,
+          "specialAttack": 20,
+          "specialDefense": 1,
+          "speed": 32
+        },
+        "moveIds": [
+          "protect",
+          "heat-wave",
+          "dragon-pulse",
+          "tailwind"
+        ]
+      },
+      {
+        "pokemonId": "rillaboom",
+        "abilityId": "grassy-surge",
+        "itemId": "miracle-seed",
+        "nature": "固执",
+        "statPoints": {
+          "hp": 24,
+          "attack": 25,
+          "defense": 1,
+          "specialDefense": 15,
+          "speed": 1
+        },
+        "moveIds": [
+          "fake-out",
+          "wood-hammer",
+          "grassy-glide",
+          "high-horsepower"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vgcpastes-champions-mc-mc1034",
+    "dataKind": "external-snapshot",
+    "sourceId": "vgcpastes-champions-mc",
+    "sourceLabel": "VGCPastes Champions M-C",
+    "author": "Federico Camporesi",
+    "season": "reg-mc",
+    "score": 4,
+    "rank": 4,
+    "regulation": "M-C",
+    "title": "FedeCampoVGC's Stuttgart Regional 2027 Top 4 Team",
+    "battleType": "doubles",
+    "reportUrl": "https://x.com/FedeCampoVGC/status/2127148694537420969",
+    "tournament": "Stuttgart Regional 2027",
+    "eventRank": "4th",
+    "dateShared": "2026-11-29",
+    "hasMoves": true,
+    "hasSpread": false,
+    "slots": [
+      {
+        "pokemonId": "salamence",
+        "abilityId": "intimidate",
+        "itemId": "salamencite",
+        "nature": "胆小",
+        "statPoints": {},
+        "moveIds": [
+          "draco-meteor",
+          "hyper-voice",
+          "tailwind",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "froslass",
+        "abilityId": "cursed-body",
+        "itemId": "froslassite",
+        "nature": "内敛",
+        "statPoints": {},
+        "moveIds": [
+          "blizzard",
+          "shadow-ball",
+          "aurora-veil",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "basculegion-male",
+        "abilityId": "adaptability",
+        "itemId": "mystic-water",
+        "nature": "固执",
+        "statPoints": {},
+        "moveIds": [
+          "wave-crash",
+          "aqua-jet",
+          "last-respects",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "sneasler",
+        "abilityId": "unburden",
+        "itemId": "white-herb",
+        "nature": "固执",
+        "statPoints": {},
+        "moveIds": [
+          "close-combat",
+          "dire-claw",
+          "fake-out",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "rillaboom",
+        "abilityId": "grassy-surge",
+        "itemId": "life-orb",
+        "nature": "固执",
+        "statPoints": {},
+        "moveIds": [
+          "wood-hammer",
+          "grassy-glide",
+          "high-horsepower",
+          "fake-out"
+        ]
+      },
+      {
+        "pokemonId": "kingambit",
+        "abilityId": "defiant",
+        "itemId": "black-glasses",
+        "nature": "固执",
+        "statPoints": {},
+        "moveIds": [
+          "kowtow-cleave",
+          "sucker-punch",
+          "swords-dance",
+          "protect"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vgcpastes-champions-mc-mc1033",
+    "dataKind": "external-snapshot",
+    "sourceId": "vgcpastes-champions-mc",
+    "sourceLabel": "VGCPastes Champions M-C",
+    "author": "Luca Ceribelli",
+    "season": "reg-mc",
+    "score": 5,
+    "rank": 5,
+    "regulation": "M-C",
+    "title": "Ceree's Stuttgart Regional 2027 Top 8 Team",
+    "battleType": "doubles",
+    "reportUrl": "https://x.com/cereevgc/status/2127058477159797075?s=46",
+    "tournament": "Stuttgart Regional 2027",
+    "eventRank": "5th",
+    "dateShared": "2026-11-29",
+    "replicaCode": "E04L04HXNR",
+    "hasMoves": true,
+    "hasSpread": true,
+    "slots": [
+      {
+        "pokemonId": "charizard",
+        "abilityId": "blaze",
+        "itemId": "charizardite-y",
+        "nature": "胆小",
+        "statPoints": {
+          "hp": 10,
+          "defense": 1,
+          "specialAttack": 23,
+          "speed": 32
+        },
+        "moveIds": [
+          "heat-wave",
+          "weather-ball",
+          "ancient-power",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "venusaur",
+        "abilityId": "chlorophyll",
+        "itemId": "focus-sash",
+        "nature": "内敛",
+        "statPoints": {
+          "hp": 2,
+          "specialAttack": 32,
+          "speed": 32
+        },
+        "moveIds": [
+          "leaf-storm",
+          "sludge-bomb",
+          "sleep-powder",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "farigiraf",
+        "abilityId": "armor-tail",
+        "itemId": "sitrus-berry",
+        "nature": "温和",
+        "statPoints": {
+          "hp": 29,
+          "defense": 17,
+          "specialDefense": 20
+        },
+        "moveIds": [
+          "psychic",
+          "helping-hand",
+          "trick-room",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "sylveon",
+        "abilityId": "pixilate",
+        "itemId": "fairy-feather",
+        "nature": "冷静",
+        "statPoints": {
+          "hp": 19,
+          "defense": 27,
+          "specialAttack": 20
+        },
+        "moveIds": [
+          "hyper-voice",
+          "yawn",
+          "moonblast",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "incineroar",
+        "abilityId": "intimidate",
+        "itemId": "chople-berry",
+        "nature": "固执",
+        "statPoints": {
+          "hp": 31,
+          "attack": 15,
+          "defense": 7,
+          "specialDefense": 5,
+          "speed": 8
+        },
+        "moveIds": [
+          "flare-blitz",
+          "darkest-lariat",
+          "fake-out",
+          "parting-shot"
+        ]
+      },
+      {
+        "pokemonId": "rhyperior",
+        "abilityId": "solid-rock",
+        "itemId": "life-orb",
+        "nature": "勇敢",
+        "statPoints": {
+          "hp": 29,
+          "attack": 32,
+          "specialDefense": 5
+        },
+        "moveIds": [
+          "high-horsepower",
+          "rock-slide",
+          "rock-wrecker",
+          "protect"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vgcpastes-champions-mc-mc1032",
+    "dataKind": "external-snapshot",
+    "sourceId": "vgcpastes-champions-mc",
+    "sourceLabel": "VGCPastes Champions M-C",
+    "author": "Matteo Ghisini",
+    "season": "reg-mc",
+    "score": 6,
+    "rank": 6,
+    "regulation": "M-C",
+    "title": "Ghiso's Stuttgart Regional 2027 Top 8 Team",
+    "battleType": "doubles",
+    "reportUrl": "https://x.com/Ghiso__/status/2127063209815269776",
+    "tournament": "Stuttgart Regional 2027",
+    "eventRank": "6th",
+    "dateShared": "2026-11-29",
+    "hasMoves": true,
+    "hasSpread": false,
+    "slots": [
+      {
+        "pokemonId": "volcarona",
+        "abilityId": "flame-body",
+        "itemId": "focus-sash",
+        "nature": "胆小",
+        "statPoints": {},
+        "moveIds": [
+          "overheat",
+          "struggle-bug",
+          "rage-powder",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "kingambit",
+        "abilityId": "defiant",
+        "itemId": "black-glasses",
+        "nature": "固执",
+        "statPoints": {},
+        "moveIds": [
+          "kowtow-cleave",
+          "sucker-punch",
+          "swords-dance",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "staraptor",
+        "abilityId": "intimidate",
+        "itemId": "staraptite",
+        "nature": "爽朗",
+        "statPoints": {},
+        "moveIds": [
+          "brave-bird",
+          "close-combat",
+          "tailwind",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "glimmora",
+        "abilityId": "toxic-debris",
+        "itemId": "glimmoranite",
+        "nature": "内敛",
+        "statPoints": {},
+        "moveIds": [
+          "sludge-bomb",
+          "power-gem",
+          "earth-power",
+          "spiky-shield"
+        ]
+      },
+      {
+        "pokemonId": "rillaboom",
+        "abilityId": "grassy-surge",
+        "itemId": "miracle-seed",
+        "nature": "固执",
+        "statPoints": {},
+        "moveIds": [
+          "wood-hammer",
+          "grassy-glide",
+          "high-horsepower",
+          "fake-out"
+        ]
+      },
+      {
+        "pokemonId": "dragapult",
+        "abilityId": "clear-body",
+        "itemId": "life-orb",
+        "nature": "内敛",
+        "statPoints": {},
+        "moveIds": [
+          "draco-meteor",
+          "shadow-ball",
+          "will-o-wisp",
+          "light-screen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vgcpastes-champions-mc-mc1031",
+    "dataKind": "external-snapshot",
+    "sourceId": "vgcpastes-champions-mc",
+    "sourceLabel": "VGCPastes Champions M-C",
+    "author": "SuperPawmi",
+    "season": "reg-mc",
+    "score": 7,
+    "rank": 7,
+    "regulation": "M-C",
+    "title": "SuperPawmi's Stuttgart Regional 2027 Top 8 Team",
+    "battleType": "doubles",
+    "reportUrl": "https://x.com/SuperPawmi",
+    "tournament": "Stuttgart Regional 2027",
+    "eventRank": "7th",
+    "dateShared": "2026-11-29",
+    "hasMoves": true,
+    "hasSpread": false,
+    "slots": [
+      {
+        "pokemonId": "froslass",
+        "abilityId": "cursed-body",
+        "itemId": "froslassite",
+        "nature": "胆小",
+        "statPoints": {},
+        "moveIds": [
+          "blizzard",
+          "shadow-ball",
+          "aurora-veil",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "toxapex",
+        "abilityId": "regenerator",
+        "itemId": "leftovers",
+        "nature": "悠闲",
+        "statPoints": {},
+        "moveIds": [
+          "infestation",
+          "toxic",
+          "wide-guard",
+          "baneful-bunker"
+        ]
+      },
+      {
+        "pokemonId": "sneasler",
+        "abilityId": "unburden",
+        "itemId": "white-herb",
+        "nature": "爽朗",
+        "statPoints": {},
+        "moveIds": [
+          "dire-claw",
+          "close-combat",
+          "fake-out",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "kingambit",
+        "abilityId": "defiant",
+        "itemId": "life-orb",
+        "nature": "固执",
+        "statPoints": {},
+        "moveIds": [
+          "kowtow-cleave",
+          "sucker-punch",
+          "swords-dance",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "rillaboom",
+        "abilityId": "grassy-surge",
+        "itemId": "miracle-seed",
+        "nature": "固执",
+        "statPoints": {},
+        "moveIds": [
+          "wood-hammer",
+          "grassy-glide",
+          "high-horsepower",
+          "fake-out"
+        ]
+      },
+      {
+        "pokemonId": "garchomp",
+        "abilityId": "rough-skin",
+        "itemId": "garchompite-z",
+        "nature": "内敛",
+        "statPoints": {},
+        "moveIds": [
+          "draco-meteor",
+          "power-gem",
+          "earth-power",
+          "protect"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vgcpastes-champions-mc-mc1030",
+    "dataKind": "external-snapshot",
+    "sourceId": "vgcpastes-champions-mc",
+    "sourceLabel": "VGCPastes Champions M-C",
+    "author": "Calculus",
+    "season": "reg-mc",
+    "score": 8,
+    "rank": 8,
+    "regulation": "M-C",
+    "title": "Calculus' Stuttgart Regional 2027 Top 8 Team",
+    "battleType": "doubles",
+    "reportUrl": "https://x.com/CalcVGC/status/2127360061504946485",
+    "tournament": "Stuttgart Regional 2027",
+    "eventRank": "8th",
+    "dateShared": "2026-11-29",
+    "hasMoves": true,
+    "hasSpread": false,
+    "slots": [
+      {
+        "pokemonId": "charizard",
+        "abilityId": "blaze",
+        "itemId": "charizardite-y",
+        "nature": "胆小",
+        "statPoints": {},
+        "moveIds": [
+          "heat-wave",
+          "weather-ball",
+          "solar-beam",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "mudsdale",
+        "abilityId": "inner-focus",
+        "itemId": "life-orb",
+        "nature": "固执",
+        "statPoints": {},
+        "moveIds": [
+          "high-horsepower",
+          "heavy-slam",
+          "rock-slide",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "sneasler",
+        "abilityId": "poison-touch",
+        "itemId": "focus-sash",
+        "nature": "爽朗",
+        "statPoints": {},
+        "moveIds": [
+          "fake-out",
+          "dire-claw",
+          "close-combat",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "basculegion-male",
+        "abilityId": "adaptability",
+        "itemId": "choice-scarf",
+        "nature": "爽朗",
+        "statPoints": {},
+        "moveIds": [
+          "wave-crash",
+          "last-respects",
+          "flip-turn",
+          "aqua-jet"
+        ]
+      },
+      {
+        "pokemonId": "salamence",
+        "abilityId": "intimidate",
+        "itemId": "salamencite",
+        "nature": "胆小",
+        "statPoints": {},
+        "moveIds": [
+          "hyper-voice",
+          "draco-meteor",
+          "tailwind",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "farigiraf",
+        "abilityId": "armor-tail",
+        "itemId": "sitrus-berry",
+        "nature": "温和",
+        "statPoints": {},
+        "moveIds": [
+          "psychic",
+          "thunderbolt",
+          "helping-hand",
+          "trick-room"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vgcpastes-champions-mc-mc1029",
+    "dataKind": "external-snapshot",
+    "sourceId": "vgcpastes-champions-mc",
+    "sourceLabel": "VGCPastes Champions M-C",
+    "author": "Anton Glagow",
+    "season": "reg-mc",
+    "score": 9,
+    "rank": 9,
+    "regulation": "M-C",
+    "title": "Anton Glagow's Stuttgart Regional 2027 Top 16 Team",
+    "battleType": "doubles",
+    "reportUrl": "https://pokepast.es/6864addb3ff0ac4b",
+    "tournament": "Stuttgart Regional 2027",
+    "eventRank": "9th",
+    "dateShared": "2026-11-29",
+    "hasMoves": true,
+    "hasSpread": false,
+    "slots": [
+      {
+        "pokemonId": "charizard",
+        "abilityId": "blaze",
+        "itemId": "charizardite-y",
+        "nature": "内敛",
+        "statPoints": {},
+        "moveIds": [
+          "heat-wave",
+          "weather-ball",
+          "solar-beam",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "farigiraf",
+        "abilityId": "armor-tail",
+        "itemId": "sitrus-berry",
+        "nature": "大胆",
+        "statPoints": {},
+        "moveIds": [
+          "twin-beam",
+          "thunderbolt",
+          "helping-hand",
+          "trick-room"
+        ]
+      },
+      {
+        "pokemonId": "garchomp",
+        "abilityId": "rough-skin",
+        "itemId": "life-orb",
+        "nature": "爽朗",
+        "statPoints": {},
+        "moveIds": [
+          "earthquake",
+          "dragon-claw",
+          "stomping-tantrum",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "aerodactyl",
+        "abilityId": "unnerve",
+        "itemId": "aerodactylite",
+        "nature": "爽朗",
+        "statPoints": {},
+        "moveIds": [
+          "dual-wingbeat",
+          "rock-slide",
+          "ice-fang",
+          "tailwind"
+        ]
+      },
+      {
+        "pokemonId": "sylveon",
+        "abilityId": "pixilate",
+        "itemId": "fairy-feather",
+        "nature": "内敛",
+        "statPoints": {},
+        "moveIds": [
+          "hyper-voice",
+          "hyper-beam",
+          "quick-attack",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "kingambit",
+        "abilityId": "defiant",
+        "itemId": "focus-sash",
+        "nature": "固执",
+        "statPoints": {},
+        "moveIds": [
+          "iron-head",
+          "kowtow-cleave",
+          "low-kick",
+          "sucker-punch"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vgcpastes-champions-mc-mc1028",
+    "dataKind": "external-snapshot",
+    "sourceId": "vgcpastes-champions-mc",
+    "sourceLabel": "VGCPastes Champions M-C",
+    "author": "AlessioVGC",
+    "season": "reg-mc",
+    "score": 10,
+    "rank": 10,
+    "regulation": "M-C",
+    "title": "AlessioVGC's Stuttgart Regional 2027 Top 16 Team",
+    "battleType": "doubles",
+    "reportUrl": "https://x.com/AlessioVGC/status/2127022484943777879",
+    "tournament": "Stuttgart Regional 2027",
+    "eventRank": "10th",
+    "dateShared": "2026-11-29",
+    "hasMoves": true,
+    "hasSpread": false,
+    "slots": [
+      {
+        "pokemonId": "floette",
+        "abilityId": "flower-veil",
+        "itemId": "floettite",
+        "nature": "内敛",
+        "statPoints": {},
+        "moveIds": [
+          "moonblast",
+          "draining-kiss",
+          "calm-mind",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "incineroar",
+        "abilityId": "intimidate",
+        "itemId": "sitrus-berry",
+        "nature": "慎重",
+        "statPoints": {},
+        "moveIds": [
+          "flare-blitz",
+          "fake-out",
+          "parting-shot",
+          "helping-hand"
+        ]
+      },
+      {
+        "pokemonId": "salamence",
+        "abilityId": "intimidate",
+        "itemId": "salamencite",
+        "nature": "胆小",
+        "statPoints": {},
+        "moveIds": [
+          "draco-meteor",
+          "hyper-voice",
+          "tailwind",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "rillaboom",
+        "abilityId": "grassy-surge",
+        "itemId": "miracle-seed",
+        "nature": "固执",
+        "statPoints": {},
+        "moveIds": [
+          "wood-hammer",
+          "high-horsepower",
+          "grassy-glide",
+          "fake-out"
+        ]
+      },
+      {
+        "pokemonId": "kingambit",
+        "abilityId": "defiant",
+        "itemId": "life-orb",
+        "nature": "固执",
+        "statPoints": {},
+        "moveIds": [
+          "kowtow-cleave",
+          "sucker-punch",
+          "swords-dance",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "sneasler",
+        "abilityId": "unburden",
+        "itemId": "white-herb",
+        "nature": "固执",
+        "statPoints": {},
+        "moveIds": [
+          "close-combat",
+          "dire-claw",
+          "fake-out",
+          "protect"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vgcpastes-champions-mc-mc1027",
+    "dataKind": "external-snapshot",
+    "sourceId": "vgcpastes-champions-mc",
+    "sourceLabel": "VGCPastes Champions M-C",
+    "author": "Adam Cherfaoui",
+    "season": "reg-mc",
+    "score": 11,
+    "rank": 11,
+    "regulation": "M-C",
+    "title": "Shao's Stuttgart Regional 2027 Top 16 Team",
+    "battleType": "doubles",
+    "reportUrl": "https://x.com/Shao_VG/status/2127395458922529241",
+    "tournament": "Stuttgart Regional 2027",
+    "eventRank": "11th",
+    "dateShared": "2026-11-29",
+    "hasMoves": true,
+    "hasSpread": false,
+    "slots": [
+      {
+        "pokemonId": "gholdengo",
+        "abilityId": "good-as-gold",
+        "itemId": "life-orb",
+        "nature": "内敛",
+        "statPoints": {},
+        "moveIds": [
+          "make-it-rain",
+          "shadow-ball",
+          "nasty-plot",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "arcanine-hisui",
+        "abilityId": "rock-head",
+        "itemId": "focus-sash",
+        "nature": "固执",
+        "statPoints": {},
+        "moveIds": [
+          "flare-blitz",
+          "head-smash",
+          "extreme-speed",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "rillaboom",
+        "abilityId": "grassy-surge",
+        "itemId": "miracle-seed",
+        "nature": "固执",
+        "statPoints": {},
+        "moveIds": [
+          "wood-hammer",
+          "grassy-glide",
+          "high-horsepower",
+          "fake-out"
+        ]
+      },
+      {
+        "pokemonId": "raichu",
+        "abilityId": "lightning-rod",
+        "itemId": "raichunite",
+        "nature": "胆小",
+        "statPoints": {},
+        "moveIds": [
+          "zap-cannon",
+          "focus-blast",
+          "fake-out",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "staraptor",
+        "abilityId": "intimidate",
+        "itemId": "staraptite",
+        "nature": "爽朗",
+        "statPoints": {},
+        "moveIds": [
+          "close-combat",
+          "brave-bird",
+          "tailwind",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "milotic",
+        "abilityId": "competitive",
+        "itemId": "leftovers",
+        "nature": "温和",
+        "statPoints": {},
+        "moveIds": [
+          "muddy-water",
+          "coil",
+          "hypnosis",
+          "protect"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vgcpastes-champions-mc-mc1026",
+    "dataKind": "external-snapshot",
+    "sourceId": "vgcpastes-champions-mc",
+    "sourceLabel": "VGCPastes Champions M-C",
+    "author": "Nikolaj Høj Nielsen",
+    "season": "reg-mc",
+    "score": 12,
+    "rank": 12,
+    "regulation": "M-C",
+    "title": "NikolajHoej's Stuttgart Regional 2027 Top 16 Team",
+    "battleType": "doubles",
+    "reportUrl": "https://x.com/NikolajHoej/status/2127001733893403007",
+    "tournament": "Stuttgart Regional 2027",
+    "eventRank": "12th",
+    "dateShared": "2026-11-30",
+    "replicaCode": "YCGFDA1FLX",
+    "hasMoves": true,
+    "hasSpread": true,
+    "slots": [
+      {
+        "pokemonId": "farigiraf",
+        "abilityId": "armor-tail",
+        "itemId": "sitrus-berry",
+        "nature": "大胆",
+        "statPoints": {
+          "hp": 29,
+          "defense": 20,
+          "specialDefense": 17
+        },
+        "moveIds": [
+          "psychic",
+          "thunderbolt",
+          "trick-room",
+          "beat-up"
+        ]
+      },
+      {
+        "pokemonId": "venusaur",
+        "abilityId": "chlorophyll",
+        "itemId": "focus-sash",
+        "nature": "内敛",
+        "statPoints": {
+          "hp": 2,
+          "specialAttack": 32,
+          "speed": 32
+        },
+        "moveIds": [
+          "sleep-powder",
+          "leaf-storm",
+          "sludge-bomb",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "charizard",
+        "abilityId": "blaze",
+        "itemId": "charizardite-y",
+        "nature": "内敛",
+        "statPoints": {
+          "hp": 30,
+          "defense": 25,
+          "specialAttack": 1,
+          "specialDefense": 10
+        },
+        "moveIds": [
+          "heat-wave",
+          "ancient-power",
+          "weather-ball",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "annihilape",
+        "abilityId": "defiant",
+        "itemId": "spell-tag",
+        "nature": "勇敢",
+        "statPoints": {
+          "hp": 32,
+          "attack": 5,
+          "specialDefense": 29
+        },
+        "moveIds": [
+          "rage-fist",
+          "drain-punch",
+          "bulk-up",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "incineroar",
+        "abilityId": "intimidate",
+        "itemId": "chople-berry",
+        "nature": "自大",
+        "statPoints": {
+          "hp": 32,
+          "defense": 14,
+          "specialDefense": 20
+        },
+        "moveIds": [
+          "flare-blitz",
+          "snarl",
+          "parting-shot",
+          "fake-out"
+        ]
+      },
+      {
+        "pokemonId": "primarina",
+        "abilityId": "liquid-voice",
+        "itemId": "leftovers",
+        "nature": "内敛",
+        "statPoints": {
+          "hp": 32,
+          "defense": 29,
+          "specialAttack": 5
+        },
+        "moveIds": [
+          "protect",
+          "hyper-voice",
+          "moonblast",
+          "calm-mind"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vgcpastes-champions-mc-mc1025",
+    "dataKind": "external-snapshot",
+    "sourceId": "vgcpastes-champions-mc",
+    "sourceLabel": "VGCPastes Champions M-C",
+    "author": "Louis Markl",
+    "season": "reg-mc",
+    "score": 13,
+    "rank": 13,
+    "regulation": "M-C",
+    "title": "Louis' Stuttgart Regional 2027 Top 16 Team",
+    "battleType": "doubles",
+    "reportUrl": "https://x.com/Louisvgc/status/2127048382606684636?a=c4Nf8X7QuWZzwEY9cTg&s=46",
+    "tournament": "Stuttgart Regional 2027",
+    "eventRank": "13th",
+    "dateShared": "2026-11-29",
+    "replicaCode": "6YL39K7KT6",
+    "hasMoves": true,
+    "hasSpread": true,
+    "slots": [
+      {
+        "pokemonId": "basculegion-male",
+        "abilityId": "adaptability",
+        "itemId": "choice-scarf",
+        "nature": "爽朗",
+        "statPoints": {
+          "attack": 26,
+          "defense": 8,
+          "speed": 32
+        },
+        "moveIds": [
+          "flip-turn",
+          "wave-crash",
+          "last-respects",
+          "aqua-jet"
+        ]
+      },
+      {
+        "pokemonId": "rillaboom",
+        "abilityId": "grassy-surge",
+        "itemId": "life-orb",
+        "nature": "固执",
+        "statPoints": {
+          "hp": 24,
+          "attack": 32,
+          "specialDefense": 7,
+          "speed": 3
+        },
+        "moveIds": [
+          "fake-out",
+          "grassy-glide",
+          "wood-hammer",
+          "high-horsepower"
+        ]
+      },
+      {
+        "pokemonId": "raichu",
+        "abilityId": "lightning-rod",
+        "itemId": "raichunite",
+        "nature": "胆小",
+        "statPoints": {
+          "hp": 32,
+          "defense": 4,
+          "specialDefense": 7,
+          "speed": 23
+        },
+        "moveIds": [
+          "protect",
+          "focus-blast",
+          "zap-cannon",
+          "fake-out"
+        ]
+      },
+      {
+        "pokemonId": "incineroar",
+        "abilityId": "intimidate",
+        "itemId": "sitrus-berry",
+        "nature": "慎重",
+        "statPoints": {
+          "hp": 32,
+          "defense": 9,
+          "specialDefense": 20,
+          "speed": 5
+        },
+        "moveIds": [
+          "fake-out",
+          "flare-blitz",
+          "parting-shot",
+          "throat-chop"
+        ]
+      },
+      {
+        "pokemonId": "volcarona",
+        "abilityId": "flame-body",
+        "itemId": "leftovers",
+        "nature": "内敛",
+        "statPoints": {
+          "hp": 32,
+          "defense": 10,
+          "specialAttack": 5,
+          "specialDefense": 1,
+          "speed": 18
+        },
+        "moveIds": [
+          "protect",
+          "heat-wave",
+          "quiver-dance",
+          "struggle-bug"
+        ]
+      },
+      {
+        "pokemonId": "floette",
+        "abilityId": "flower-veil",
+        "itemId": "floettite",
+        "nature": "内敛",
+        "statPoints": {
+          "hp": 28,
+          "defense": 14,
+          "specialAttack": 15,
+          "speed": 9
+        },
+        "moveIds": [
+          "protect",
+          "dazzling-gleam",
+          "calm-mind",
+          "moonblast"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vgcpastes-champions-mc-mc1024",
+    "dataKind": "external-snapshot",
+    "sourceId": "vgcpastes-champions-mc",
+    "sourceLabel": "VGCPastes Champions M-C",
+    "author": "Naoya Takasago",
+    "season": "reg-mc",
+    "score": 14,
+    "rank": 14,
+    "regulation": "M-C",
+    "title": "mizmiz's Stuttgart Regional 2027 Top 16 Team",
+    "battleType": "doubles",
+    "reportUrl": "https://x.com/mizmiz_790/status/2127031684772377028?s=46",
+    "tournament": "Stuttgart Regional 2027",
+    "eventRank": "14th",
+    "dateShared": "2026-11-29",
+    "replicaCode": "P3BEQQL1DX",
+    "hasMoves": true,
+    "hasSpread": true,
+    "slots": [
+      {
+        "pokemonId": "kingambit",
+        "abilityId": "defiant",
+        "itemId": "chople-berry",
+        "nature": "固执",
+        "statPoints": {
+          "hp": 32,
+          "attack": 25,
+          "defense": 7,
+          "speed": 2
+        },
+        "moveIds": [
+          "kowtow-cleave",
+          "iron-head",
+          "sucker-punch",
+          "low-kick"
+        ]
+      },
+      {
+        "pokemonId": "whimsicott",
+        "abilityId": "prankster",
+        "itemId": "focus-sash",
+        "nature": "胆小",
+        "statPoints": {
+          "hp": 2,
+          "specialAttack": 32,
+          "speed": 32
+        },
+        "moveIds": [
+          "moonblast",
+          "tailwind",
+          "encore",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "charizard",
+        "abilityId": "blaze",
+        "itemId": "charizardite-y",
+        "nature": "内敛",
+        "statPoints": {
+          "hp": 16,
+          "defense": 18,
+          "specialAttack": 21,
+          "speed": 11
+        },
+        "moveIds": [
+          "heat-wave",
+          "weather-ball",
+          "solar-beam",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "basculegion-male",
+        "abilityId": "adaptability",
+        "itemId": "life-orb",
+        "nature": "爽朗",
+        "statPoints": {
+          "attack": 20,
+          "defense": 14,
+          "speed": 32
+        },
+        "moveIds": [
+          "wave-crash",
+          "aqua-jet",
+          "last-respects",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "sneasler",
+        "abilityId": "unburden",
+        "itemId": "white-herb",
+        "nature": "固执",
+        "statPoints": {
+          "hp": 14,
+          "attack": 20,
+          "speed": 32
+        },
+        "moveIds": [
+          "dire-claw",
+          "close-combat",
+          "rock-tomb",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "salamence",
+        "abilityId": "intimidate",
+        "itemId": "salamencite",
+        "nature": "胆小",
+        "statPoints": {
+          "hp": 1,
+          "defense": 1,
+          "specialAttack": 32,
+          "speed": 32
+        },
+        "moveIds": [
+          "hyper-voice",
+          "draco-meteor",
+          "fire-blast",
+          "protect"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vgcpastes-champions-mc-mc1023",
+    "dataKind": "external-snapshot",
+    "sourceId": "vgcpastes-champions-mc",
+    "sourceLabel": "VGCPastes Champions M-C",
+    "author": "Xamervgc",
+    "season": "reg-mc",
+    "score": 15,
+    "rank": 15,
+    "regulation": "M-C",
+    "title": "Xamervgc's Stuttgart Regional 2027 Top 16 Team",
+    "battleType": "doubles",
+    "reportUrl": "https://x.com/Xamervgc",
+    "tournament": "Stuttgart Regional 2027",
+    "eventRank": "15th",
+    "dateShared": "2026-11-29",
+    "hasMoves": true,
+    "hasSpread": false,
+    "slots": [
+      {
+        "pokemonId": "kingambit",
+        "abilityId": "defiant",
+        "itemId": "occa-berry",
+        "nature": "固执",
+        "statPoints": {},
+        "moveIds": [
+          "kowtow-cleave",
+          "sucker-punch",
+          "iron-head",
+          "low-kick"
+        ]
+      },
+      {
+        "pokemonId": "sneasler",
+        "abilityId": "unburden",
+        "itemId": "grassy-seed",
+        "nature": "固执",
+        "statPoints": {},
+        "moveIds": [
+          "close-combat",
+          "dire-claw",
+          "swords-dance",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "rillaboom",
+        "abilityId": "grassy-surge",
+        "itemId": "life-orb",
+        "nature": "固执",
+        "statPoints": {},
+        "moveIds": [
+          "wood-hammer",
+          "grassy-glide",
+          "high-horsepower",
+          "fake-out"
+        ]
+      },
+      {
+        "pokemonId": "delphox",
+        "abilityId": "blaze",
+        "itemId": "delphoxite",
+        "nature": "胆小",
+        "statPoints": {},
+        "moveIds": [
+          "heat-wave",
+          "psychic",
+          "encore",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "basculegion-male",
+        "abilityId": "adaptability",
+        "itemId": "focus-sash",
+        "nature": "固执",
+        "statPoints": {},
+        "moveIds": [
+          "liquidation",
+          "last-respects",
+          "aqua-jet",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "dragonite",
+        "abilityId": "inner-focus",
+        "itemId": "dragoninite",
+        "nature": "内敛",
+        "statPoints": {},
+        "moveIds": [
+          "dragon-pulse",
+          "heat-wave",
+          "tailwind",
+          "protect"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vgcpastes-champions-mc-mc1022",
+    "dataKind": "external-snapshot",
+    "sourceId": "vgcpastes-champions-mc",
+    "sourceLabel": "VGCPastes Champions M-C",
+    "author": "Sebastian Ernst",
+    "season": "reg-mc",
+    "score": 16,
+    "rank": 16,
+    "regulation": "M-C",
+    "title": "Sebixxl's Stuttgart Regional 2027 Top 16 Team",
+    "battleType": "doubles",
+    "reportUrl": "https://x.com/sebixxl/status/2127059687225045466?s=46",
+    "tournament": "Stuttgart Regional 2027",
+    "eventRank": "16th",
+    "dateShared": "2026-11-29",
+    "replicaCode": "6M92U4843E",
+    "hasMoves": true,
+    "hasSpread": true,
+    "slots": [
+      {
+        "pokemonId": "gardevoir",
+        "abilityId": "trace",
+        "itemId": "gardevoirite",
+        "nature": "胆小",
+        "statPoints": {
+          "hp": 1,
+          "specialAttack": 32,
+          "specialDefense": 1,
+          "speed": 32
+        },
+        "moveIds": [
+          "hyper-voice",
+          "expanding-force",
+          "calm-mind",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "indeedee-female",
+        "abilityId": "psychic-surge",
+        "itemId": "rocky-helmet",
+        "nature": "悠闲",
+        "statPoints": {
+          "hp": 32,
+          "defense": 32,
+          "specialDefense": 2
+        },
+        "moveIds": [
+          "follow-me",
+          "psyshock",
+          "helping-hand",
+          "trick-room"
+        ]
+      },
+      {
+        "pokemonId": "sneasler",
+        "abilityId": "unburden",
+        "itemId": "psychic-seed",
+        "nature": "固执",
+        "statPoints": {
+          "attack": 32,
+          "specialDefense": 2,
+          "speed": 32
+        },
+        "moveIds": [
+          "dire-claw",
+          "close-combat",
+          "rock-slide",
+          "fake-out"
+        ]
+      },
+      {
+        "pokemonId": "armarouge",
+        "abilityId": "weak-armor",
+        "itemId": "focus-sash",
+        "nature": "内敛",
+        "statPoints": {
+          "hp": 2,
+          "specialAttack": 32,
+          "speed": 32
+        },
+        "moveIds": [
+          "armor-cannon",
+          "expanding-force",
+          "wide-guard",
+          "endure"
+        ]
+      },
+      {
+        "pokemonId": "blastoise",
+        "abilityId": "rain-dish",
+        "itemId": "blastoisinite",
+        "nature": "胆小",
+        "statPoints": {
+          "hp": 2,
+          "specialAttack": 32,
+          "speed": 32
+        },
+        "moveIds": [
+          "water-spout",
+          "dark-pulse",
+          "shell-smash",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "whimsicott",
+        "abilityId": "prankster",
+        "itemId": "kings-rock",
+        "nature": "胆小",
+        "statPoints": {
+          "hp": 2,
+          "specialAttack": 32,
+          "speed": 32
+        },
+        "moveIds": [
+          "moonblast",
+          "fling",
+          "encore",
+          "tailwind"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vgcpastes-champions-mc-mc1021",
+    "dataKind": "external-snapshot",
+    "sourceId": "vgcpastes-champions-mc",
+    "sourceLabel": "VGCPastes Champions M-C",
+    "author": "MolinaLlorca",
+    "season": "reg-mc",
+    "score": 17,
+    "rank": 17,
+    "regulation": "M-C",
+    "title": "MolinaLlorca's Stuttgart Regional 2027 Top 32 Team",
+    "battleType": "doubles",
+    "reportUrl": "https://x.com/MolinaLlorca",
+    "tournament": "Stuttgart Regional 2027",
+    "eventRank": "17th",
+    "dateShared": "2026-11-29",
+    "hasMoves": true,
+    "hasSpread": false,
+    "slots": [
+      {
+        "pokemonId": "sneasler",
+        "abilityId": "unburden",
+        "itemId": "electric-seed",
+        "nature": "固执",
+        "statPoints": {},
+        "moveIds": [
+          "poison-jab",
+          "close-combat",
+          "swords-dance",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "basculegion-female",
+        "abilityId": "swift-swim",
+        "itemId": "focus-sash",
+        "nature": "内敛",
+        "statPoints": {},
+        "moveIds": [
+          "muddy-water",
+          "shadow-ball",
+          "ice-beam",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "pelipper",
+        "abilityId": "drizzle",
+        "itemId": "damp-rock",
+        "nature": "大胆",
+        "statPoints": {},
+        "moveIds": [
+          "weather-ball",
+          "hurricane",
+          "helping-hand",
+          "wide-guard"
+        ]
+      },
+      {
+        "pokemonId": "archaludon",
+        "abilityId": "stamina",
+        "itemId": "leftovers",
+        "nature": "大胆",
+        "statPoints": {},
+        "moveIds": [
+          "draco-meteor",
+          "snarl",
+          "electro-shot",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "golisopod",
+        "abilityId": "emergency-exit",
+        "itemId": "golisopite",
+        "nature": "固执",
+        "statPoints": {},
+        "moveIds": [
+          "leech-life",
+          "iron-head",
+          "sucker-punch",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "raichu",
+        "abilityId": "lightning-rod",
+        "itemId": "raichunite-x",
+        "nature": "爽朗",
+        "statPoints": {},
+        "moveIds": [
+          "fake-out",
+          "volt-tackle",
+          "volt-switch",
+          "feint"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vgcpastes-champions-mc-mc1020",
+    "dataKind": "external-snapshot",
+    "sourceId": "vgcpastes-champions-mc",
+    "sourceLabel": "VGCPastes Champions M-C",
+    "author": "Giovanni Candigliota",
+    "season": "reg-mc",
+    "score": 18,
+    "rank": 18,
+    "regulation": "M-C",
+    "title": "Giovanni Candigliota's Stuttgart Regional 2027 Top 32 Team",
+    "battleType": "doubles",
+    "reportUrl": "https://pokepast.es/a17c0e1f89946161",
+    "tournament": "Stuttgart Regional 2027",
+    "eventRank": "18th",
+    "dateShared": "2026-11-29",
+    "hasMoves": true,
+    "hasSpread": false,
+    "slots": [
+      {
+        "pokemonId": "pelipper",
+        "abilityId": "drizzle",
+        "itemId": "focus-sash",
+        "nature": "胆小",
+        "statPoints": {},
+        "moveIds": [
+          "weather-ball",
+          "hurricane",
+          "tailwind",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "swampert",
+        "abilityId": "torrent",
+        "itemId": "swampertite",
+        "nature": "固执",
+        "statPoints": {},
+        "moveIds": [
+          "wave-crash",
+          "high-horsepower",
+          "ice-punch",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "charizard",
+        "abilityId": "blaze",
+        "itemId": "charizardite-y",
+        "nature": "内敛",
+        "statPoints": {},
+        "moveIds": [
+          "weather-ball",
+          "heat-wave",
+          "hurricane",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "grimmsnarl",
+        "abilityId": "prankster",
+        "itemId": "light-clay",
+        "nature": "慎重",
+        "statPoints": {},
+        "moveIds": [
+          "spirit-break",
+          "light-screen",
+          "reflect",
+          "parting-shot"
+        ]
+      },
+      {
+        "pokemonId": "farigiraf",
+        "abilityId": "armor-tail",
+        "itemId": "sitrus-berry",
+        "nature": "大胆",
+        "statPoints": {},
+        "moveIds": [
+          "psychic",
+          "trick-room",
+          "roar",
+          "helping-hand"
+        ]
+      },
+      {
+        "pokemonId": "archaludon",
+        "abilityId": "stamina",
+        "itemId": "leftovers",
+        "nature": "温和",
+        "statPoints": {},
+        "moveIds": [
+          "dragon-pulse",
+          "electro-shot",
+          "snarl",
+          "protect"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vgcpastes-champions-mc-mc1019",
+    "dataKind": "external-snapshot",
+    "sourceId": "vgcpastes-champions-mc",
+    "sourceLabel": "VGCPastes Champions M-C",
+    "author": "RiotVGC",
+    "season": "reg-mc",
+    "score": 19,
+    "rank": 19,
+    "regulation": "M-C",
+    "title": "RiotVGC's Stuttgart Regional 2027 Top 32 Team",
+    "battleType": "doubles",
+    "reportUrl": "https://x.com/RiotVGC/status/2127059813171400994",
+    "tournament": "Stuttgart Regional 2027",
+    "eventRank": "19th",
+    "dateShared": "2026-11-29",
+    "hasMoves": true,
+    "hasSpread": false,
+    "slots": [
+      {
+        "pokemonId": "basculegion-male",
+        "abilityId": "adaptability",
+        "itemId": "focus-sash",
+        "nature": "爽朗",
+        "statPoints": {},
+        "moveIds": [
+          "liquidation",
+          "last-respects",
+          "aqua-jet",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "rillaboom",
+        "abilityId": "grassy-surge",
+        "itemId": "life-orb",
+        "nature": "固执",
+        "statPoints": {},
+        "moveIds": [
+          "wood-hammer",
+          "grassy-glide",
+          "high-horsepower",
+          "fake-out"
+        ]
+      },
+      {
+        "pokemonId": "incineroar",
+        "abilityId": "intimidate",
+        "itemId": "sitrus-berry",
+        "nature": "慎重",
+        "statPoints": {},
+        "moveIds": [
+          "flare-blitz",
+          "parting-shot",
+          "fake-out",
+          "helping-hand"
+        ]
+      },
+      {
+        "pokemonId": "floette",
+        "abilityId": "flower-veil",
+        "itemId": "floettite",
+        "nature": "内敛",
+        "statPoints": {},
+        "moveIds": [
+          "moonblast",
+          "draining-kiss",
+          "calm-mind",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "salamence",
+        "abilityId": "intimidate",
+        "itemId": "salamencite",
+        "nature": "胆小",
+        "statPoints": {},
+        "moveIds": [
+          "protect",
+          "hyper-voice",
+          "draco-meteor",
+          "tailwind"
+        ]
+      },
+      {
+        "pokemonId": "sneasler",
+        "abilityId": "unburden",
+        "itemId": "white-herb",
+        "nature": "爽朗",
+        "statPoints": {},
+        "moveIds": [
+          "gunk-shot",
+          "close-combat",
+          "fake-out",
+          "protect"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vgcpastes-champions-mc-mc1018",
+    "dataKind": "external-snapshot",
+    "sourceId": "vgcpastes-champions-mc",
+    "sourceLabel": "VGCPastes Champions M-C",
+    "author": "Mark Mullender",
+    "season": "reg-mc",
+    "score": 20,
+    "rank": 20,
+    "regulation": "M-C",
+    "title": "Mark's Stuttgart Regional 2027 Top 32 Team",
+    "battleType": "doubles",
+    "reportUrl": "https://x.com/MarK_bscrew/status/2127171057463504906?s=46",
+    "tournament": "Stuttgart Regional 2027",
+    "eventRank": "20th",
+    "dateShared": "2026-11-30",
+    "replicaCode": "TYMA75JG8U",
+    "hasMoves": true,
+    "hasSpread": true,
+    "slots": [
+      {
+        "pokemonId": "salamence",
+        "abilityId": "intimidate",
+        "itemId": "salamencite",
+        "nature": "胆小",
+        "statPoints": {
+          "hp": 7,
+          "specialAttack": 17,
+          "specialDefense": 10,
+          "speed": 32
+        },
+        "moveIds": [
+          "hyper-voice",
+          "protect",
+          "draco-meteor",
+          "tailwind"
+        ]
+      },
+      {
+        "pokemonId": "rillaboom",
+        "abilityId": "grassy-surge",
+        "itemId": "miracle-seed",
+        "nature": "固执",
+        "statPoints": {
+          "hp": 26,
+          "attack": 15,
+          "defense": 16,
+          "specialDefense": 1,
+          "speed": 8
+        },
+        "moveIds": [
+          "wood-hammer",
+          "fake-out",
+          "u-turn",
+          "grassy-glide"
+        ]
+      },
+      {
+        "pokemonId": "kingambit",
+        "abilityId": "defiant",
+        "itemId": "life-orb",
+        "nature": "固执",
+        "statPoints": {
+          "hp": 32,
+          "attack": 32,
+          "specialDefense": 1,
+          "speed": 1
+        },
+        "moveIds": [
+          "protect",
+          "kowtow-cleave",
+          "swords-dance",
+          "sucker-punch"
+        ]
+      },
+      {
+        "pokemonId": "sneasler",
+        "abilityId": "unburden",
+        "itemId": "grassy-seed",
+        "nature": "固执",
+        "statPoints": {
+          "attack": 32,
+          "defense": 2,
+          "speed": 32
+        },
+        "moveIds": [
+          "dire-claw",
+          "protect",
+          "acrobatics",
+          "close-combat"
+        ]
+      },
+      {
+        "pokemonId": "arcanine-hisui",
+        "abilityId": "rock-head",
+        "itemId": "focus-sash",
+        "nature": "爽朗",
+        "statPoints": {
+          "hp": 1,
+          "attack": 32,
+          "specialDefense": 1,
+          "speed": 32
+        },
+        "moveIds": [
+          "flare-blitz",
+          "head-smash",
+          "extreme-speed",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "raichu",
+        "abilityId": "lightning-rod",
+        "itemId": "raichunite",
+        "nature": "胆小",
+        "statPoints": {
+          "hp": 32,
+          "defense": 1,
+          "specialDefense": 5,
+          "speed": 28
+        },
+        "moveIds": [
+          "zap-cannon",
+          "fake-out",
+          "protect",
+          "focus-blast"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vgcpastes-champions-mc-mc1017",
+    "dataKind": "external-snapshot",
+    "sourceId": "vgcpastes-champions-mc",
+    "sourceLabel": "VGCPastes Champions M-C",
+    "author": "Kevin Salvetto",
+    "season": "reg-mc",
+    "score": 31,
+    "rank": 31,
+    "regulation": "M-C",
+    "title": "Wilfire70's Stuttgart Regional 2027 Top 32 Team",
+    "battleType": "doubles",
+    "reportUrl": "https://x.com/Wilfire70/status/2127017722194100254?s=46",
+    "tournament": "Stuttgart Regional 2027",
+    "eventRank": "31st",
+    "dateShared": "2026-11-29",
+    "replicaCode": "FPCHK8613P",
+    "hasMoves": true,
+    "hasSpread": true,
+    "slots": [
+      {
+        "pokemonId": "kingambit",
+        "abilityId": "defiant",
+        "itemId": "chople-berry",
+        "nature": "固执",
+        "statPoints": {
+          "hp": 32,
+          "attack": 18,
+          "defense": 11,
+          "specialDefense": 1,
+          "speed": 4
+        },
+        "moveIds": [
+          "kowtow-cleave",
+          "sucker-punch",
+          "iron-head",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "salamence",
+        "abilityId": "intimidate",
+        "itemId": "salamencite",
+        "nature": "胆小",
+        "statPoints": {
+          "hp": 21,
+          "specialAttack": 15,
+          "specialDefense": 1,
+          "speed": 29
+        },
+        "moveIds": [
+          "hyper-voice",
+          "flamethrower",
+          "tailwind",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "rillaboom",
+        "abilityId": "grassy-surge",
+        "itemId": "life-orb",
+        "nature": "固执",
+        "statPoints": {
+          "hp": 24,
+          "attack": 32,
+          "speed": 10
+        },
+        "moveIds": [
+          "wood-hammer",
+          "grassy-glide",
+          "high-horsepower",
+          "fake-out"
+        ]
+      },
+      {
+        "pokemonId": "basculegion-male",
+        "abilityId": "adaptability",
+        "itemId": "mystic-water",
+        "nature": "固执",
+        "statPoints": {
+          "hp": 13,
+          "attack": 18,
+          "defense": 4,
+          "specialDefense": 9,
+          "speed": 22
+        },
+        "moveIds": [
+          "wave-crash",
+          "aqua-jet",
+          "last-respects",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "floette",
+        "abilityId": "flower-veil",
+        "itemId": "floettite",
+        "nature": "内敛",
+        "statPoints": {
+          "hp": 28,
+          "defense": 14,
+          "specialAttack": 15,
+          "speed": 9
+        },
+        "moveIds": [
+          "moonblast",
+          "dazzling-gleam",
+          "calm-mind",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "sneasler",
+        "abilityId": "poison-touch",
+        "itemId": "focus-sash",
+        "nature": "爽朗",
+        "statPoints": {
+          "attack": 32,
+          "defense": 2,
+          "speed": 32
+        },
+        "moveIds": [
+          "close-combat",
+          "dire-claw",
+          "fake-out",
+          "protect"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vgcpastes-champions-mc-mc1016",
+    "dataKind": "external-snapshot",
+    "sourceId": "vgcpastes-champions-mc",
+    "sourceLabel": "VGCPastes Champions M-C",
+    "author": "Jannik Koch",
+    "season": "reg-mc",
+    "score": 35,
+    "rank": 35,
+    "regulation": "M-C",
+    "title": "Jannik's Stuttgart Regional 2027 Top 64 Team",
+    "battleType": "doubles",
+    "reportUrl": "https://x.com/Lightoz18/status/2127100790477365433?s=46",
+    "tournament": "Stuttgart Regional 2027",
+    "eventRank": "35th",
+    "dateShared": "2026-11-30",
+    "hasMoves": true,
+    "hasSpread": true,
+    "slots": [
+      {
+        "pokemonId": "farigiraf",
+        "abilityId": "armor-tail",
+        "itemId": "sitrus-berry",
+        "nature": "悠闲",
+        "statPoints": {
+          "hp": 29,
+          "defense": 24,
+          "specialDefense": 13
+        },
+        "moveIds": [
+          "psychic",
+          "helping-hand",
+          "trick-room",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "kingambit",
+        "abilityId": "defiant",
+        "itemId": "chople-berry",
+        "nature": "固执",
+        "statPoints": {
+          "hp": 32,
+          "attack": 25,
+          "defense": 9
+        },
+        "moveIds": [
+          "kowtow-cleave",
+          "iron-head",
+          "low-kick",
+          "sucker-punch"
+        ]
+      },
+      {
+        "pokemonId": "garchomp",
+        "abilityId": "rough-skin",
+        "itemId": "garchompite-z",
+        "nature": "内敛",
+        "statPoints": {
+          "hp": 8,
+          "defense": 1,
+          "specialAttack": 25,
+          "speed": 32
+        },
+        "moveIds": [
+          "draco-meteor",
+          "power-gem",
+          "earth-power",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "charizard",
+        "abilityId": "blaze",
+        "itemId": "charizardite-y",
+        "nature": "内敛",
+        "statPoints": {
+          "hp": 32,
+          "defense": 12,
+          "specialAttack": 1,
+          "speed": 21
+        },
+        "moveIds": [
+          "heat-wave",
+          "solar-beam",
+          "weather-ball",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "glimmora",
+        "abilityId": "toxic-debris",
+        "itemId": "life-orb",
+        "nature": "内敛",
+        "statPoints": {
+          "hp": 15,
+          "specialAttack": 30,
+          "specialDefense": 8,
+          "speed": 13
+        },
+        "moveIds": [
+          "power-gem",
+          "sludge-bomb",
+          "earth-power",
+          "spiky-shield"
+        ]
+      },
+      {
+        "pokemonId": "primarina",
+        "abilityId": "liquid-voice",
+        "itemId": "fairy-feather",
+        "nature": "内敛",
+        "statPoints": {
+          "hp": 27,
+          "defense": 14,
+          "specialAttack": 24,
+          "speed": 1
+        },
+        "moveIds": [
+          "moonblast",
+          "hyper-voice",
+          "dazzling-gleam",
+          "protect"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vgcpastes-champions-mc-mc1012",
+    "dataKind": "external-snapshot",
+    "sourceId": "vgcpastes-champions-mc",
+    "sourceLabel": "VGCPastes Champions M-C",
+    "author": "YUWUNA",
+    "season": "reg-mc",
+    "score": 39,
+    "rank": 39,
+    "regulation": "M-C",
+    "title": "YUWUNA's Stuttgart Cup Top 64 Team",
+    "battleType": "doubles",
+    "reportUrl": "https://x.com/yuwuna69/status/2127060625943921133?s=46",
+    "tournament": "Stuttgart Cup",
+    "eventRank": "39th",
+    "dateShared": "2026-11-29",
+    "replicaCode": "1PFCA3TT7R",
+    "hasMoves": true,
+    "hasSpread": true,
+    "slots": [
+      {
+        "pokemonId": "absol",
+        "abilityId": "pressure",
+        "itemId": "absolite-z",
+        "nature": "固执",
+        "statPoints": {
+          "hp": 2,
+          "attack": 32,
+          "speed": 32
+        },
+        "moveIds": [
+          "night-slash",
+          "sucker-punch",
+          "close-combat",
+          "detect"
+        ]
+      },
+      {
+        "pokemonId": "froslass",
+        "abilityId": "cursed-body",
+        "itemId": "froslassite",
+        "nature": "胆小",
+        "statPoints": {
+          "hp": 18,
+          "defense": 4,
+          "specialAttack": 20,
+          "specialDefense": 1,
+          "speed": 23
+        },
+        "moveIds": [
+          "blizzard",
+          "shadow-ball",
+          "aurora-veil",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "sneasler",
+        "abilityId": "unburden",
+        "itemId": "psychic-seed",
+        "nature": "固执",
+        "statPoints": {
+          "hp": 2,
+          "attack": 32,
+          "defense": 10,
+          "speed": 22
+        },
+        "moveIds": [
+          "close-combat",
+          "gunk-shot",
+          "rock-tomb",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "indeedee-female",
+        "abilityId": "psychic-surge",
+        "itemId": "rocky-helmet",
+        "nature": "悠闲",
+        "statPoints": {
+          "hp": 32,
+          "defense": 32,
+          "specialDefense": 2
+        },
+        "moveIds": [
+          "psychic",
+          "helping-hand",
+          "follow-me",
+          "trick-room"
+        ]
+      },
+      {
+        "pokemonId": "armarouge",
+        "abilityId": "flash-fire",
+        "itemId": "life-orb",
+        "nature": "内敛",
+        "statPoints": {
+          "hp": 9,
+          "specialAttack": 32,
+          "speed": 25
+        },
+        "moveIds": [
+          "heat-wave",
+          "expanding-force",
+          "aura-sphere",
+          "protect"
+        ]
+      },
+      {
+        "pokemonId": "garchomp",
+        "abilityId": "rough-skin",
+        "itemId": "choice-scarf",
+        "nature": "固执",
+        "statPoints": {
+          "hp": 24,
+          "attack": 10,
+          "defense": 4,
+          "speed": 28
+        },
+        "moveIds": [
+          "stomping-tantrum",
+          "dragon-claw",
+          "rock-slide",
+          "rock-tomb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vgcpastes-champions-mc-mc1011",
+    "dataKind": "external-snapshot",
+    "sourceId": "vgcpastes-champions-mc",
+    "sourceLabel": "VGCPastes Champions M-C",
+    "author": "Kaito Arii",
+    "season": "reg-mc",
+    "score": 4,
+    "rank": 4,
+    "regulation": "M-C",
+    "title": "UB_SLOW's TeraSquare Offline #4 Top 4 Team",
+    "battleType": "doubles",
+    "reportUrl": "https://x.com/UB_SLOW/status/2126976296328867928?s=46",
+    "tournament": "TeraSquare Offline #4",
+    "eventRank": "Top 4",
+    "dateShared": "2026-11-29",
+    "replicaCode": "BK5K6GYGPQ",
+    "hasMoves": true,
+    "hasSpread": true,
+    "slots": [
+      {
+        "pokemonId": "rillaboom",
+        "abilityId": "grassy-surge",
+        "itemId": "miracle-seed",
+        "nature": "固执",
+        "statPoints": {
+          "hp": 32,
+          "attack": 25,
+          "defense": 5,
+          "specialDefense": 3,
+          "speed": 1
+        },
+        "moveIds": [
+          "grassy-glide",
+          "protect",
+          "wood-hammer",
+          "fake-out"
+        ]
+      },
+      {
+        "pokemonId": "salamence",
+        "abilityId": "intimidate",
+        "itemId": "salamencite",
+        "nature": "胆小",
+        "statPoints": {
+          "hp": 13,
+          "specialAttack": 11,
+          "specialDefense": 20,
+          "speed": 21
+        },
+        "moveIds": [
+          "hyper-voice",
+          "flamethrower",
+          "protect",
+          "tailwind"
+        ]
+      },
+      {
+        "pokemonId": "sylveon",
+        "abilityId": "pixilate",
+        "itemId": "fairy-feather",
+        "nature": "内敛",
+        "statPoints": {
+          "hp": 19,
+          "defense": 30,
+          "specialAttack": 1,
+          "speed": 16
+        },
+        "moveIds": [
+          "quick-attack",
+          "detect",
+          "hyper-voice",
+          "hyper-beam"
+        ]
+      },
+      {
+        "pokemonId": "kingambit",
+        "abilityId": "defiant",
+        "itemId": "focus-sash",
+        "nature": "固执",
+        "statPoints": {
+          "attack": 32,
+          "defense": 1,
+          "specialDefense": 1,
+          "speed": 32
+        },
+        "moveIds": [
+          "kowtow-cleave",
+          "protect",
+          "iron-head",
+          "sucker-punch"
+        ]
+      },
+      {
+        "pokemonId": "raichu",
+        "abilityId": "lightning-rod",
+        "itemId": "raichunite",
+        "nature": "胆小",
+        "statPoints": {
+          "hp": 20,
+          "defense": 20,
+          "speed": 26
+        },
+        "moveIds": [
+          "zap-cannon",
+          "protect",
+          "fake-out",
+          "focus-blast"
+        ]
+      },
+      {
+        "pokemonId": "skeledirge",
+        "abilityId": "unaware",
+        "itemId": "grassy-seed",
+        "nature": "大胆",
+        "statPoints": {
+          "hp": 32,
+          "defense": 20,
+          "specialAttack": 1,
+          "specialDefense": 12,
+          "speed": 1
+        },
+        "moveIds": [
+          "torch-song",
+          "shadow-ball",
+          "slack-off",
+          "protect"
+        ]
+      }
+    ]
+  },
+  {
     "id": "vgcpastes-champions-mc-mc1006",
     "dataKind": "external-snapshot",
     "sourceId": "vgcpastes-champions-mc",
