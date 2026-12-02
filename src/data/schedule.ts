@@ -72,8 +72,8 @@ export const regulationSchedule: RegulationScheduleEntry[] = [
 export const seasonSchedule: SeasonScheduleEntry[] = [
   // M-1/M-2 start times are approximate (M-A era, historical); their regulation is exact and
   // M-2 ends at the M-A->M-B boundary. M-3 (first M-B season) starts with the M-B regulation;
-  // M-4/M-5/M-6 dates are authoritative (official Ranked Battles Season announcements; the M-4
-  // page is the UTC+8 tc mirror, M-5/M-6 are the en pages).
+  // M-4 to M-8 dates are authoritative (official Ranked Battles Season announcements; the M-4
+  // page is the UTC+8 tc mirror, M-5 to M-8 are the en pages).
   // MAINTENANCE: append each new season here at rollover (isRegulationRolloverDue signals the
   // regulation boundary). An "M-n" season missing from this table leaves its high-score teams
   // *unclassified* (sampleRegulation returns undefined): they show up only in the "all
@@ -106,6 +106,22 @@ export const seasonSchedule: SeasonScheduleEntry[] = [
     startAt: '2026-09-09T02:00:00.000Z',
     endAt: '2026-10-07T01:59:00.000Z',
     sourceUrl: 'https://news.pokemon-home.com/en/page/822.html', // Ranked Battles Season M-6
+  },
+  {
+    label: 'M-7',
+    // "Ranked Battles Season M-7 will follow Regulation Set M-C".
+    regulation: 'M-C',
+    startAt: '2026-10-07T02:00:00.000Z',
+    endAt: '2026-11-04T01:59:00.000Z',
+    sourceUrl: 'https://news.pokemon-home.com/en/page/841.html', // Ranked Battles Season M-7
+  },
+  {
+    label: 'M-8',
+    regulation: 'M-C',
+    startAt: '2026-11-04T02:00:00.000Z',
+    // Coincides with the M-C regulation end; literal from the M-8 announcement, not derived.
+    endAt: '2026-12-02T01:59:00.000Z',
+    sourceUrl: 'https://news.pokemon-home.com/en/page/867.html', // Ranked Battles Season M-8
   },
 ];
 

@@ -41,6 +41,13 @@ describe('schedule', () => {
     expect(bySeason['M-6'].startAt).toBe('2026-09-09T02:00:00.000Z');
     expect(bySeason['M-6'].endAt).toBe('2026-10-07T01:59:00.000Z');
     expect(bySeason['M-6'].sourceUrl).toBe('https://news.pokemon-home.com/en/page/822.html');
+    // Seasons M-7 and M-8, from the official Ranked Battles Season announcements (both M-C).
+    expect(bySeason['M-7'].startAt).toBe('2026-10-07T02:00:00.000Z');
+    expect(bySeason['M-7'].endAt).toBe('2026-11-04T01:59:00.000Z');
+    expect(bySeason['M-7'].sourceUrl).toBe('https://news.pokemon-home.com/en/page/841.html');
+    expect(bySeason['M-8'].startAt).toBe('2026-11-04T02:00:00.000Z');
+    expect(bySeason['M-8'].endAt).toBe('2026-12-02T01:59:00.000Z');
+    expect(bySeason['M-8'].sourceUrl).toBe('https://news.pokemon-home.com/en/page/867.html');
   });
 
   // The catalog (`currentRuleSet`) and the schedule must agree on the live regulation: a rollover
@@ -60,6 +67,8 @@ describe('schedule', () => {
     // M-5 stays on M-B after the rollover: the season axis is historical, not "current".
     expect(seasonToRegulation('M-5')).toBe('M-B');
     expect(seasonToRegulation('M-6')).toBe('M-C');
+    expect(seasonToRegulation('M-7')).toBe('M-C');
+    expect(seasonToRegulation('M-8')).toBe('M-C');
     expect(seasonToRegulation('M-9')).toBeUndefined();
   });
 
@@ -90,6 +99,10 @@ describe('schedule', () => {
     expect(currentSeasonLabel(new Date('2026-09-09T01:30:00.000Z'))).toBe('M-5');
     expect(currentSeasonLabel(new Date('2026-09-09T02:30:00.000Z'))).toBe('M-6');
     expect(currentSeasonLabel(inMC)).toBe('M-6');
+    // M-6 -> M-7 -> M-8 boundaries inside M-C.
+    expect(currentSeasonLabel(new Date('2026-10-07T01:30:00.000Z'))).toBe('M-6');
+    expect(currentSeasonLabel(new Date('2026-10-07T02:30:00.000Z'))).toBe('M-7');
+    expect(currentSeasonLabel(new Date('2026-11-04T02:30:00.000Z'))).toBe('M-8');
   });
 
   it('builds the header context label, preferring the live season', () => {
