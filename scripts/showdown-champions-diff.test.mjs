@@ -105,6 +105,15 @@ describe('compareDex', () => {
     expect(result.locks.held.map((entry) => entry.id)).toEqual(['rock-slide']);
     expect(result.locks.drifted.map((entry) => entry.id)).toEqual(['protect']);
   });
+
+  it('keeps a single locked learnable move that Showdown does not list yet', () => {
+    const withExtra = [...moves, { id: 'roost', type: 'Flying', category: 'Status', pp: 12, legalInCurrentRule: true, learnableByPokemonIds: ['garchomp'] }];
+    const showdown = fakeShowdown({ moves: { roost: { name: 'Roost', type: 'Flying', category: 'Status', basePower: 0, accuracy: true, pp: 5 } } });
+    const locks = [{ kind: 'learnset', id: 'garchomp', field: 'roost', value: true, reason: '官方补丁' }];
+    const result = compareDex({ local: fakeLocal(withExtra), showdown, locks, idAliases: {} });
+    expect(result.learnsets).toEqual([{ kind: 'learnset', id: 'garchomp', added: ['rock-slide'], removed: [] }]);
+    expect(result.locks.held.map((entry) => `${entry.id}:${entry.field}`)).toEqual(['garchomp:roost']);
+  });
 });
 
 describe('applyMovePatches', () => {

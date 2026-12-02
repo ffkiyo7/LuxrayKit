@@ -133,7 +133,7 @@ export const abilitiesBatch005: Ability[] = [
     id: 'stalwart',
     chineseName: '坚毅',
     englishName: 'Stalwart',
-    effectSummary: '能无视具有吸引对手招式效果的特性或招式的影响。',
+    effectSummary: '能无视具有吸引对手招式效果的特性或招式的影响。使出招式时，还能无视目标替身的效果。',
     pokemonIds: ['archaludon'],
     calculationImpact: 'none',
     legalInCurrentRule: true,

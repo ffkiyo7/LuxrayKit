@@ -162,6 +162,384 @@
       "reason": "已核对：改动只涉及多只同时替换时的判定，说明无需修改",
       "source": "Showdown champions mod 52ccb7aed14c",
       "lockedAt": "2026-12-01"
+    },
+    {
+      "kind": "move",
+      "id": "screech",
+      "field": "accuracy",
+      "value": 100,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "move",
+      "id": "rock-slide",
+      "field": "accuracy",
+      "value": 95,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "move",
+      "id": "steel-wing",
+      "field": "accuracy",
+      "value": 100,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "move",
+      "id": "metal-sound",
+      "field": "accuracy",
+      "value": 100,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "move",
+      "id": "frost-breath",
+      "field": "accuracy",
+      "value": 100,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "move",
+      "id": "rock-slide",
+      "field": "effectSummary",
+      "value": "将大岩石猛烈地撞向对手进行攻击。有20%的几率使对手畏缩。",
+      "reason": "改写说明：官方补丁后畏缩几率 20%",
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02"
+    },
+    {
+      "kind": "ability",
+      "id": "flash-fire",
+      "field": "effectSummary",
+      "value": "受到火属性的招式攻击时，吸收火焰并进入引火状态，自己使出的火属性招式会变强。引火状态在超级进化后仍会保留。",
+      "reason": "改写说明：官方补丁后引火状态在超级进化后保留",
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02"
+    },
+    {
+      "kind": "ability",
+      "id": "stalwart",
+      "field": "effectSummary",
+      "value": "能无视具有吸引对手招式效果的特性或招式的影响。使出招式时，还能无视目标替身的效果。",
+      "reason": "改写说明：官方补丁后可无视目标替身",
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02"
+    },
+    {
+      "kind": "learnset",
+      "id": "alakazam",
+      "field": "psych-up",
+      "value": true,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "learnset",
+      "id": "starmie",
+      "field": "psych-up",
+      "value": true,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "learnset",
+      "id": "mr-mime",
+      "field": "psych-up",
+      "value": true,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "learnset",
+      "id": "mawile",
+      "field": "psych-up",
+      "value": true,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "learnset",
+      "id": "altaria",
+      "field": "psych-up",
+      "value": true,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "learnset",
+      "id": "castform",
+      "field": "psych-up",
+      "value": true,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "learnset",
+      "id": "absol",
+      "field": "psych-up",
+      "value": true,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "learnset",
+      "id": "roserade",
+      "field": "psych-up",
+      "value": true,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "learnset",
+      "id": "weavile",
+      "field": "psych-up",
+      "value": true,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "learnset",
+      "id": "rotom",
+      "field": "psych-up",
+      "value": true,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "learnset",
+      "id": "rotom-heat",
+      "field": "psych-up",
+      "value": true,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "learnset",
+      "id": "rotom-wash",
+      "field": "psych-up",
+      "value": true,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "learnset",
+      "id": "rotom-frost",
+      "field": "psych-up",
+      "value": true,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "learnset",
+      "id": "rotom-fan",
+      "field": "psych-up",
+      "value": true,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "learnset",
+      "id": "rotom-mow",
+      "field": "psych-up",
+      "value": true,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "learnset",
+      "id": "liepard",
+      "field": "psych-up",
+      "value": true,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "learnset",
+      "id": "musharna",
+      "field": "psych-up",
+      "value": true,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "learnset",
+      "id": "audino",
+      "field": "psych-up",
+      "value": true,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "learnset",
+      "id": "cofagrigus",
+      "field": "psych-up",
+      "value": true,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "learnset",
+      "id": "slurpuff",
+      "field": "psych-up",
+      "value": true,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "learnset",
+      "id": "drampa",
+      "field": "psych-up",
+      "value": true,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "learnset",
+      "id": "annihilape",
+      "field": "psych-up",
+      "value": true,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "learnset",
+      "id": "emboar",
+      "field": "slack-off",
+      "value": true,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "learnset",
+      "id": "beedrill",
+      "field": "roost",
+      "value": true,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "learnset",
+      "id": "hydreigon",
+      "field": "roost",
+      "value": true,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "learnset",
+      "id": "emolga",
+      "field": "tailwind",
+      "value": true,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "learnset",
+      "id": "umbreon",
+      "field": "wonder-room",
+      "value": true,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "learnset",
+      "id": "vaporeon",
+      "field": "play-rough",
+      "value": true,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "learnset",
+      "id": "jolteon",
+      "field": "play-rough",
+      "value": true,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "learnset",
+      "id": "flareon",
+      "field": "play-rough",
+      "value": true,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "learnset",
+      "id": "espeon",
+      "field": "play-rough",
+      "value": true,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "learnset",
+      "id": "umbreon",
+      "field": "play-rough",
+      "value": true,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "learnset",
+      "id": "leafeon",
+      "field": "play-rough",
+      "value": true,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
+    },
+    {
+      "kind": "learnset",
+      "id": "glaceon",
+      "field": "play-rough",
+      "value": true,
+      "source": "https://news.pokemon-home.com/en/page/877.html",
+      "lockedAt": "2026-12-02",
+      "reason": "官方 2026-12-02 平衡补丁（Showdown 尚未跟进）"
     }
   ],
   "idAliases": {
