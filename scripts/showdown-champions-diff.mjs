@@ -414,7 +414,15 @@ export function compareDex({ local, showdown, locks, idAliases }) {
     // Moves Champions does not have at all are reported once under moves.notInShowdown, not per Pokémon.
     const localMoves = new Set([...(localLearners.get(localId) ?? [])].filter((moveId) => !showdown.moves[moveId]?.isNonstandard));
     const added = [...sdMoves].filter((moveId) => !localMoves.has(moveId)).sort();
-    const removed = [...localMoves].filter((moveId) => !sdMoves.has(moveId)).sort();
+    // A single learnable move can be locked as `{ kind: 'learnset', id: <pokemon>, field: <move id>,
+    // value: true }` (e.g. an official balance patch that Showdown has not caught up with yet).
+    const removed = [];
+    for (const moveId of [...localMoves].filter((id) => !sdMoves.has(id)).sort()) {
+      const localMoveId = localMovesBySd.get(moveId)?.id ?? moveId;
+      const lock = lockFor('learnset', localId, localMoveId);
+      if (lock) result.locks.held.push({ kind: 'learnset', id: localId, field: localMoveId, local: true, showdown: false, lock });
+      else removed.push(moveId);
+    }
     const addedKnown = added.filter((moveId) => localMovesBySd.has(moveId));
     for (const moveId of added.filter((id) => !localMovesBySd.has(id))) {
       if (!missingMoveLearners.has(moveId)) missingMoveLearners.set(moveId, []);

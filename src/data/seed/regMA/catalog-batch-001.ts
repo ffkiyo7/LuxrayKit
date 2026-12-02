@@ -153,7 +153,7 @@ export const abilitiesBatch001: Ability[] = [
     id: 'flash-fire',
     chineseName: '引火',
     englishName: 'Flash Fire',
-    effectSummary: '受到火属性的招式攻击时，吸收火焰，自己使出的火属性招式会变强。',
+    effectSummary: '受到火属性的招式攻击时，吸收火焰并进入引火状态，自己使出的火属性招式会变强。引火状态在超级进化后仍会保留。',
     pokemonIds: ['ninetales', 'arcanine', 'flareon', 'typhlosion'],
     calculationImpact: 'confirmed',
     legalInCurrentRule: true,

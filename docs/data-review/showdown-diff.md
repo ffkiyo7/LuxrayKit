@@ -1,8 +1,8 @@
 # 图鉴差异报告（本地 seed ↔ Showdown champions mod）
 
-- Showdown 版本：[`52ccb7aed14c`](https://github.com/smogon/pokemon-showdown/tree/52ccb7aed14c8f7c79018f4169eac9c71fcda599/data/mods/champions)
+- Showdown 版本：[`75b873fd929d`](https://github.com/smogon/pokemon-showdown/tree/75b873fd929db7ebf13288ba446ed5acde2c80d4/data/mods/champions)
 - 本地规则：Regulation Set M-C（数据版本 `v0.4.0-mc-seed`）
-- 差异指纹：`cd471ead15db950a`
+- 差异指纹：`084c11321d928460`
 - 需要处理的差异：**0** 项
 
 > 合法性以官方公告为准：「Showdown 可用但本地缺失」只是提示，不能直接加入参战名单。
@@ -77,7 +77,47 @@ _无_
 
 ### 已锁定、与主源不同（保持本地值）
 
-_无_
+| 类型 | id | 字段 | 本地 | Showdown | 锁定理由 |
+|---|---|---|---|---|---|
+| move | frost-breath | accuracy | 100 | 90 | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| move | metal-sound | accuracy | 100 | 85 | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| move | rock-slide | accuracy | 95 | 90 | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| move | screech | accuracy | 100 | 85 | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| move | steel-wing | accuracy | 100 | 90 | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| learnset | mr-mime | psych-up | true | false | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| learnset | mawile | psych-up | true | false | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| learnset | musharna | psych-up | true | false | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| learnset | annihilape | psych-up | true | false | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| learnset | drampa | psych-up | true | false | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| learnset | liepard | psych-up | true | false | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| learnset | audino | psych-up | true | false | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| learnset | cofagrigus | psych-up | true | false | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| learnset | emolga | tailwind | true | false | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| learnset | hydreigon | roost | true | false | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| learnset | slurpuff | psych-up | true | false | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| learnset | altaria | psych-up | true | false | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| learnset | castform | psych-up | true | false | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| learnset | absol | psych-up | true | false | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| learnset | roserade | psych-up | true | false | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| learnset | weavile | psych-up | true | false | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| learnset | leafeon | play-rough | true | false | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| learnset | glaceon | play-rough | true | false | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| learnset | emboar | slack-off | true | false | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| learnset | beedrill | roost | true | false | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| learnset | alakazam | psych-up | true | false | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| learnset | starmie | psych-up | true | false | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| learnset | vaporeon | play-rough | true | false | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| learnset | jolteon | play-rough | true | false | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| learnset | flareon | play-rough | true | false | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| learnset | espeon | play-rough | true | false | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| learnset | umbreon | play-rough | true | false | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| learnset | umbreon | wonder-room | true | false | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| learnset | rotom | psych-up | true | false | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| learnset | rotom-heat | psych-up | true | false | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| learnset | rotom-wash | psych-up | true | false | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| learnset | rotom-frost | psych-up | true | false | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| learnset | rotom-fan | psych-up | true | false | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
+| learnset | rotom-mow | psych-up | true | false | 官方 2026-12-02 平衡补丁（Showdown 尚未跟进） |
 
 ### Champions 效果改动：中文说明已核对
 
