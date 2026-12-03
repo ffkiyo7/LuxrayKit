@@ -128,7 +128,9 @@ describe('seed data audit', () => {
   it('keeps the current-rule allowlist traceable to catalog rows', () => {
     // 262 = the official M-C Eligible Pokemon payload row count (235 M-B rows + 28 M-C rows - the
     // retired reg-ma-0925-000 Maushold row, which M-C re-lists as 0925-001).
-    expect(regMaPokemonAllowlistExpectedCount).toBe(262);
+    // 288 = 262 + the 26 additive M-D rows (23 new species, Greninja with Battle Bond, Tatsugiri
+    // Droopy / Stretchy beside the Curly default).
+    expect(regMaPokemonAllowlistExpectedCount).toBe(288);
     expect(regMaPokemonAllowlist).toHaveLength(regMaPokemonAllowlistExpectedCount);
     expect(regMaPokemonAllowlist).toEqual(
       expect.arrayContaining([
@@ -141,7 +143,8 @@ describe('seed data audit', () => {
   });
 
   it('keeps the current Reg M-B Mega allowlist traceable', () => {
-    expect(regMaMegaAllowlistExpectedCount).toBe(81);
+    // 87 = 81 + Mega Latias, Mega Latios, Mega Heatran and one Mega Tatsugiri row per form (M-D).
+    expect(regMaMegaAllowlistExpectedCount).toBe(87);
     expect(regMaMegaAllowlist).toHaveLength(regMaMegaAllowlistExpectedCount);
     expect(regMaMegaAllowlist).toEqual(
       expect.arrayContaining([
@@ -150,6 +153,8 @@ describe('seed data audit', () => {
         expect.objectContaining({ englishName: 'Mega Starmie', basePokemonId: 'starmie', formId: 'mega-starmie' }),
         expect.objectContaining({ englishName: 'Mega Raichu X', basePokemonId: 'raichu', formId: 'mega-raichu-x' }),
         expect.objectContaining({ englishName: 'Mega Falinks', basePokemonId: 'falinks', formId: 'mega-falinks' }),
+        expect.objectContaining({ englishName: 'Mega Heatran', basePokemonId: 'heatran', formId: 'mega-heatran' }),
+        expect.objectContaining({ englishName: 'Mega Tatsugiri Droopy', basePokemonId: 'tatsugiri-droopy', formId: 'mega-tatsugiri-droopy' }),
       ]),
     );
     expect(regMaMegaAllowlist.every((entry) => entry.verificationStatus === 'manual-review')).toBe(true);
@@ -209,7 +214,7 @@ describe('seed data audit', () => {
       expect(new Set(ids).size, `${entry.id} Mega form ids`).toBe(ids.length);
     }
     // Total across the merged M-A + M-B tables. Update deliberately when a regulation adds Megas.
-    expect(pokemon.flatMap((entry) => entry.megaForms)).toHaveLength(81);
+    expect(pokemon.flatMap((entry) => entry.megaForms)).toHaveLength(87);
   });
 
   // The Champions-only Mega coverage matrix in damageAdapter.test.ts already asserts its 24
@@ -313,16 +318,17 @@ describe('seed data audit', () => {
   });
 
   it('keeps unverified or out-of-rule items out of the current selector pool', () => {
-    expect(currentRuleSelectableItemIds).toHaveLength(166);
+    // 178 = the official M-D Eligible Held Items page, row for row.
+    expect(currentRuleSelectableItemIds).toHaveLength(178);
     expect(currentRuleSelectableItemIds).toContain('sitrus-berry');
     expect(currentRuleSelectableItemIds).toContain('focus-sash');
     expect(currentRuleSelectableItemIds).toContain('choice-scarf');
     expect(currentRuleSelectableItemIds).toContain('lum-berry');
     expect(currentRuleSelectableItemIds).toContain('dragoninite');
     expect(currentRuleSelectableItemIds).toContain('garchompite');
-    expect(currentRuleSelectableItemIds).not.toContain('assault-vest');
+    expect(currentRuleSelectableItemIds).toContain('assault-vest'); // legal again from M-D
     expect(currentRuleSelectableItemIds).not.toContain('clear-amulet');
-    expect(items.find((item) => item.id === 'assault-vest')?.legalInCurrentRule).toBe(false);
+    expect(items.find((item) => item.id === 'assault-vest')?.legalInCurrentRule).toBe(true);
     expect(items.find((item) => item.id === 'clear-amulet')?.legalInCurrentRule).toBe(false);
 
     const categoryCounts = currentRuleSelectableItems().reduce<Record<string, number>>((counts, item) => {
@@ -330,9 +336,9 @@ describe('seed data audit', () => {
       return counts;
     }, {});
     expect(categoryCounts).toEqual({
-      'held-item': 57,
+      'held-item': 65,
       berry: 28,
-      'mega-evolution': 81,
+      'mega-evolution': 85,
     });
     for (const item of currentRuleSelectableItems()) {
       expect(item.isMegaStone, `${item.id} Mega category`).toBe(item.category === 'mega-evolution');
@@ -355,7 +361,7 @@ describe('seed data audit', () => {
     }
 
     const heldItems = currentRuleSelectableItems().filter((item) => item.category === 'held-item');
-    expect(heldItems).toHaveLength(57);
+    expect(heldItems).toHaveLength(65); // 57 + the 8 M-D additions
     for (const item of heldItems) {
       expect(item.sourceRefs, `${item.id} localized source`).toContain('pokeapi-item-data');
       expect(item.effectSummary, `${item.id} must not use vague effect wording`).not.toMatch(/少量|有概率|更长/);
@@ -391,7 +397,7 @@ describe('seed data audit', () => {
 
   it('keeps all current-rule items with local iconRef snapshots', () => {
     const selectable = currentRuleSelectableItems();
-    expect(selectable).toHaveLength(166);
+    expect(selectable).toHaveLength(178);
     const itemHashes = new Map<string, string[]>();
 
     for (const item of selectable) {
@@ -519,7 +525,9 @@ describe('seed data audit', () => {
     // milk-drink, peck, slam). No move was removed.
     // 567: forests-curse (Trevenant) added from the first Showdown dex diff (2026-12-01). Moves
     // Champions does not have stay as rows with legalInCurrentRule false, so the count only grows.
-    expect(moves).toHaveLength(567);
+    // 577: the 10 signature moves the M-D roster brought in (conversion, conversion-2, crush-grip,
+    // doodle, dragon-energy, luster-purge, magma-storm, mist-ball, order-up, thunder-cage).
+    expect(moves).toHaveLength(577);
 
     const garchompMoves = currentRuleMovesForPokemon('garchomp').map((move) => move.id);
     expect(garchompMoves).toEqual(expect.arrayContaining(['protect', 'dragon-claw', 'earthquake']));
@@ -568,7 +576,8 @@ describe('seed data audit', () => {
     // maushold-family-of-four, already had a catalog row). Equals the allowlist length by
     // coincidence, not by construction: the allowlist is keyed on championsFormId and the catalog on
     // pokemonId, and they only line up while every eligible form has exactly one catalog row.
-    expect(pokemon.length).toBe(262);
+    // 288 = 262 + the 26 M-D rows in catalog-batch-008.
+    expect(pokemon.length).toBe(288);
     // All Pokémon and Mega form icons must be local /assets/pokemon/thumbs/ paths
     expect(pokemon.every((entry) => entry.iconRef.startsWith('/assets/pokemon/thumbs/'))).toBe(true);
     expect(pokemon.flatMap((entry) => entry.megaForms).every((form) => form.iconRef.startsWith('/assets/pokemon/thumbs/'))).toBe(true);
@@ -605,7 +614,9 @@ describe('seed data audit', () => {
     // run-away, seed-sower, stakeout, steely-spirit, thermal-exchange) + the 4 Mega-only abilities
     // hand-written in catalog.ts because no base Pokémon carries them (aura-guard, aerilate, and
     // — added 2026-09-20, previously missing outright — shadow-tag, parental-bond).
-    expect(abilities).toHaveLength(216);
+    // 229 = 216 + the 11 M-D abilities from catalog-batch-008 + water-compaction and special-order
+    // (carried only by Mega Heatran / Mega Tatsugiri, so hand-written in catalog.ts).
+    expect(abilities).toHaveLength(229);
     expect(abilities.every((ability) => ability.effectSummary && !ability.effectSummary.includes('待确认'))).toBe(true);
 
     const expectedPokemonIdsByAbility = new Map<string, string[]>();

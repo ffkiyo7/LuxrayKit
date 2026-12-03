@@ -207,8 +207,9 @@ describe('TeamPage', () => {
 
     // The item picker only offers what the current rule allows this Pokemon to hold.
     await user.click(screen.getByRole('button', { name: '选择道具' }));
-    await user.type(await screen.findByLabelText('搜索道具名'), '突击背心');
-    expect(screen.queryByRole('button', { name: '突击背心' })).toBeNull();
+    // Clear Amulet is a seed row outside the current pool (Assault Vest, the old probe, is legal from M-D).
+    await user.type(await screen.findByLabelText('搜索道具名'), '清净坠饰');
+    expect(screen.queryByRole('button', { name: '清净坠饰' })).toBeNull();
     expect(await screen.findByText('没有匹配的道具')).toBeTruthy();
     await user.click(screen.getByRole('button', { name: '返回编辑配置' }));
 

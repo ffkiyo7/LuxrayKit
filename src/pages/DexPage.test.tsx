@@ -154,9 +154,9 @@ describe('DexPage lists and filters', () => {
     await user.click(screen.getByRole('button', { name: '类别' }));
     // 04-07 draws six categories and a row of 「效果」 chips; the catalog only carries these three.
     expect(['常规道具', '树果', 'Mega 进化石'].map((label) => screen.getByRole('button', { name: label }).textContent)).toEqual([
-      '常规道具57',
+      '常规道具65',
       '树果28',
-      'Mega 进化石81',
+      'Mega 进化石85',
     ]);
     await user.click(screen.getByRole('button', { name: '树果' }));
     expect(screen.getByText('文柚果')).toBeTruthy();

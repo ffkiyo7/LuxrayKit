@@ -55,6 +55,9 @@ const megaEnd = megaSection.indexOf('] as const');
 const megaRe = new RegExp(`\\[\\s*${str}\\s*,\\s*${str}\\s*,\\s*${str}`, 'g');
 let mm;
 while ((mm = megaRe.exec(megaSection.slice(0, megaEnd)))) {
+  // A row's optional parent list (e.g. Tatsugirinite's three Tatsugiri forms) is itself a string
+  // array; it follows the row's English name and a comma, whereas a new row follows `],`.
+  if (/['"]\s*,\s*$/.test(megaSection.slice(0, mm.index))) continue;
   megaStoneRows.push({ id: strVal(mm, 1, 2), chineseName: strVal(mm, 3, 4), englishName: strVal(mm, 5, 6), type: 'mega-stone' });
 }
 

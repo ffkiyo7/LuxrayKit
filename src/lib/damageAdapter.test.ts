@@ -284,7 +284,7 @@ describe('damageAdapter', () => {
       return gen.species.get(calcId) ? [] : [`${entry.formId} -> ${calcId}`];
     });
 
-    expect(regMaMegaAllowlist).toHaveLength(81);
+    expect(regMaMegaAllowlist).toHaveLength(87);
     expect(unresolved).toEqual([]);
   });
 

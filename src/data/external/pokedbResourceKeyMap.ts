@@ -552,6 +552,18 @@ export const pokedbMoveKeyToId: Record<number, string> = {
   916: 'supercell-slam',
   917: 'psychic-noise',
   918: 'upper-hand',
+  // Reg M-D signature moves (2026-12-02), keyed by PokeAPI id, which matches the in-game index for
+  // moves. Added ahead of the first M-9 usage pages so the Worker audit does not go degraded.
+  160: 'conversion',
+  176: 'conversion-2',
+  295: 'luster-purge',
+  296: 'mist-ball',
+  462: 'crush-grip',
+  463: 'magma-storm',
+  819: 'thunder-cage',
+  820: 'dragon-energy',
+  856: 'order-up',
+  867: 'doodle',
 };
 
 export const pokedbAbilityKeyToId: Record<number, string> = {
@@ -767,4 +779,18 @@ export const pokedbAbilityKeyToId: Record<number, string> = {
   // Usage charts list a Mega's base-form ability anyway (Lucario at 93% `lucarionite-z` charts
   // 精神力 / 不屈之心 / 正义之心), so these keys never reach the parser.
   317: 'aura-guard',
+  // Reg M-D roster abilities (2026-12-02). All are below 299, so the PokeAPI id is the in-game key.
+  // Mega Heatran's Water Compaction and Mega Tatsugiri's Special Order are left out: usage charts
+  // list a Mega's base-form ability (see above).
+  16: 'color-change',
+  41: 'water-veil',
+  88: 'download',
+  112: 'slow-start',
+  114: 'storm-drain',
+  137: 'toxic-boost',
+  210: 'battle-bond',
+  262: 'transistor',
+  263: 'dragons-maw',
+  279: 'commander',
+  294: 'costar',
 };

@@ -1,4 +1,5 @@
 import type { Ability, Item, Pokemon, PokemonForm } from '../../../types';
+import { pokemonBatch008, abilitiesBatch008 } from './catalog-batch-008';
 import { pokemonBatch007, abilitiesBatch007 } from './catalog-batch-007';
 import { pokemonBatch006, abilitiesBatch006 } from './catalog-batch-006';
 import { pokemonBatch005, abilitiesBatch005 } from './catalog-batch-005';
@@ -9,6 +10,7 @@ import { pokemonBatch001, abilitiesBatch001 } from './catalog-batch-001';
 import { megaFormsByParentId, megaStoneParentMap, megaCapableBaseIds } from './mega-catalog';
 import { mbMegaFormsByParentId, mbMegaStoneParentMap, mbMegaCapableBaseIds } from './mega-catalog-mb';
 import { mcMegaFormsByParentId, mcMegaStoneParentMap, mcMegaCapableBaseIds } from './mega-catalog-mc';
+import { mdMegaFormsByParentId, mdMegaStoneParentMap, mdMegaCapableBaseIds } from './mega-catalog-md';
 import { itemIconMapping } from './item-icon-mapping';
 import { pokemonForms032 } from './catalog-forms';
 
@@ -77,16 +79,17 @@ export const mergeMegaStoneParentMap = (
   return merged;
 };
 
-const combinedMegaFormsByParentId = mergeMegaFormsByParentId([megaFormsByParentId, mbMegaFormsByParentId, mcMegaFormsByParentId]);
-const combinedMegaStoneParentMap = mergeMegaStoneParentMap([megaStoneParentMap, mbMegaStoneParentMap, mcMegaStoneParentMap]);
+const combinedMegaFormsByParentId = mergeMegaFormsByParentId([megaFormsByParentId, mbMegaFormsByParentId, mcMegaFormsByParentId, mdMegaFormsByParentId]);
+const combinedMegaStoneParentMap = mergeMegaStoneParentMap([megaStoneParentMap, mbMegaStoneParentMap, mcMegaStoneParentMap, mdMegaStoneParentMap]);
 // Set union — membership only, so there is no override semantics to guard here (unlike the two
 // keyed tables above).
-const combinedMegaCapableBaseIds = new Set([...megaCapableBaseIds, ...mbMegaCapableBaseIds, ...mcMegaCapableBaseIds]);
+const combinedMegaCapableBaseIds = new Set([...megaCapableBaseIds, ...mbMegaCapableBaseIds, ...mcMegaCapableBaseIds, ...mdMegaCapableBaseIds]);
 
 const artwork = (nationalDexNo: number) => `/assets/pokemon/thumbs/${nationalDexNo}.png`;
 const formArtwork = (formSpriteId: number) => artwork(formSpriteId);
 
 const abilityRows: Ability[] = [
+  ...abilitiesBatch008,
   ...abilitiesBatch007,
   ...abilitiesBatch006,
   ...abilitiesBatch005,
@@ -216,6 +219,31 @@ const abilityRows: Ability[] = [
     effectSummary: '一般属性招式会变为飞行属性，威力提高 20%。',
     pokemonIds: [],
     calculationImpact: 'pending',
+    legalInCurrentRule: true,
+    sourceRefs: championsAbilityRefs,
+  },
+  // ── Reg M-D Mega abilities (2026-12-02) ──
+  // Carried only by the new Megas in mega-catalog-md.ts, so the batch generator never sees them.
+  // Effect text follows the Showdown champions implementation; re-check in game.
+  {
+    id: 'water-compaction',
+    chineseName: '遇水凝固',
+    englishName: 'Water Compaction',
+    effectSummary: '受到水属性招式攻击后，防御提高 2 级。',
+    pokemonIds: [],
+    calculationImpact: 'none',
+    legalInCurrentRule: true,
+    sourceRefs: abilityRefs,
+  },
+  {
+    id: 'special-order',
+    // No official Chinese name was found when Mega Tatsugiri was added; the English name stands in,
+    // as it does for Piercing Drill.
+    chineseName: 'Special Order',
+    englishName: 'Special Order',
+    effectSummary: '出场时特攻提高 1 级。',
+    pokemonIds: [],
+    calculationImpact: 'none',
     legalInCurrentRule: true,
     sourceRefs: championsAbilityRefs,
   },
@@ -455,6 +483,10 @@ const duplicateItemRestriction = '同队不得重复携带同名道具。';
 const megaRestriction = '每场战斗只能 Mega Evolution 一次。';
 
 const heldItemRows = [
+  // Reg M-D additions (official M-D Eligible Held Items page, 2026-12-02): adrenaline-orb,
+  // assault-vest, choice-band, choice-specs, flame-orb, mirror-herb, toxic-orb, weakness-policy.
+  ['adrenaline-orb', '胆怯球', 'Adrenaline Orb', '受到威吓时速度提高 1 级，使用后消耗。'],
+  ['assault-vest', '突击背心', 'Assault Vest', '特防提高 50%，但只能使用造成伤害的招式。'],
   ['air-balloon', '气球', 'Air Balloon', '浮在空中，不受地面属性招式以及撒菱、毒菱、黏黏网影响；受到招式伤害后本场战斗内消失。'],
   ['big-root', '大根茎', 'Big Root', '吸取类招式及其他回复 HP 效果的回复量提高 30%。'],
   ['binding-band', '紧绑束带', 'Binding Band', '处于紧束状态的目标每回合损失的 HP 由最大 HP 的 1/8 变为 1/6。'],
@@ -462,12 +494,15 @@ const heldItemRows = [
   ['black-glasses', '黑色眼镜', 'Black Glasses', '恶属性招式的威力提高 20%。'],
   ['bright-powder', '光粉', 'Bright Powder', '以携带者为目标的招式命中率降低 10%。'],
   ['charcoal', '木炭', 'Charcoal', '火属性招式的威力提高 20%。'],
+  ['choice-band', '讲究头带', 'Choice Band', '攻击提高 50%，但换下前只能使用首次选定的招式。'],
   ['choice-scarf', '讲究围巾', 'Choice Scarf', '速度提高 50%，但换下前只能使用首次选定的招式。'],
+  ['choice-specs', '讲究眼镜', 'Choice Specs', '特攻提高 50%，但换下前只能使用首次选定的招式。'],
   ['damp-rock', '潮湿岩石', 'Damp Rock', '携带者召唤的雨天气延长 3 回合（共 8 回合）。'],
   ['dragon-fang', '龙之牙', 'Dragon Fang', '龙属性招式的威力提高 20%。'],
   ['eject-button', '逃脱按键', 'Eject Button', '受到招式伤害时，携带者换下；使用后本场战斗内消失。'],
   ['electric-seed', '电气种子', 'Electric Seed', '处于电气场地时防御提高 1 级；使用后本场战斗内消失。'],
   ['expert-belt', '达人带', 'Expert Belt', '效果绝佳的招式威力提高 20%。'],
+  ['flame-orb', '火焰宝珠', 'Flame Orb', '回合结束时使携带者陷入灼伤状态。'],
   ['fairy-feather', '妖精之羽', 'Fairy Feather', '妖精属性招式的威力提高 20%。'],
   ['focus-band', '气势头带', 'Focus Band', '受到本应致命的招式伤害时，有 10% 概率保留 1 HP。'],
   ['focus-sash', '气势披带', 'Focus Sash', '满 HP 时受到本应致命的招式伤害会保留 1 HP，使用后消耗。'],
@@ -487,6 +522,7 @@ const heldItemRows = [
   ['metal-coat', '金属膜', 'Metal Coat', '钢属性招式的威力提高 20%。'],
   ['metronome', '节拍器', 'Metronome', '连续使用同一招式时，威力加成每次增加 20%，最高 100%；改用其他招式时重置。'],
   ['miracle-seed', '奇迹种子', 'Miracle Seed', '草属性招式的威力提高 20%。'],
+  ['mirror-herb', '模仿香草', 'Mirror Herb', '对手的能力提高时，携带者也复制同样的提升，使用后消耗。'],
   ['misty-seed', '薄雾种子', 'Misty Seed', '处于薄雾场地时特防提高 1 级；使用后本场战斗内消失。'],
   ['muscle-band', '力量头带', 'Muscle Band', '物理招式的威力提高 10%。'],
   ['mystic-water', '神秘水滴', 'Mystic Water', '水属性招式的威力提高 20%。'],
@@ -507,7 +543,9 @@ const heldItemRows = [
   ['soft-sand', '柔软沙子', 'Soft Sand', '地面属性招式的威力提高 20%。'],
   ['spell-tag', '诅咒之符', 'Spell Tag', '幽灵属性招式的威力提高 20%。'],
   ['terrain-extender', '大地膜', 'Terrain Extender', '携带者以招式或特性展开的场地延长 3 回合（共 8 回合）。'],
+  ['toxic-orb', '剧毒宝珠', 'Toxic Orb', '回合结束时使携带者陷入剧毒状态。'],
   ['twisted-spoon', '弯曲的汤匙', 'Twisted Spoon', '超能力属性招式的威力提高 20%。'],
+  ['weakness-policy', '弱点保险', 'Weakness Policy', '受到效果绝佳的招式攻击后，攻击和特攻各提高 2 级，使用后消耗。'],
   ['wide-lens', '广角镜', 'Wide Lens', '招式命中率提高 10%。'],
   ['white-herb', '白色香草', 'White Herb', '将被降低的能力变化复原，使用后消耗。'],
   ['wise-glasses', '博识眼镜', 'Wise Glasses', '特殊招式的威力提高 10%。'],
@@ -597,9 +635,12 @@ const megaStoneRows: ReadonlyArray<MegaStoneRow> = [
   ['greninjite', '甲贺忍蛙进化石', 'Greninjite'],
   ['gyaradosite', '暴鲤龙进化石', 'Gyaradosite'],
   ['hawluchanite', '摔角鹰人进化石', 'Hawluchanite'],
+  ['heatranite', '席多蓝恩进化石', 'Heatranite'],
   ['heracronite', '赫拉克罗斯进化石', 'Heracronite'],
   ['houndoominite', '黑鲁加进化石', 'Houndoominite'],
   ['kangaskhanite', '袋兽进化石', 'Kangaskhanite'],
+  ['latiasite', '拉帝亚斯进化石', 'Latiasite'],
+  ['latiosite', '拉帝欧斯进化石', 'Latiosite'],
   ['lopunnite', '长耳兔进化石', 'Lopunnite'],
   ['lucarionite', '路卡利欧进化石', 'Lucarionite'],
   ['lucarionite-z', '路卡利欧进化石Z', 'Lucarionite Z', ['lucario']],
@@ -629,6 +670,8 @@ const megaStoneRows: ReadonlyArray<MegaStoneRow> = [
   ['starminite', '宝石海星进化石', 'Starminite'],
   ['steelixite', '大钢蛇进化石', 'Steelixite'],
   ['swampertite', '巨沼怪进化石', 'Swampertite'],
+  // One stone, three parents: every Tatsugiri form Mega Evolves with it (mega-catalog-md.ts).
+  ['tatsugirinite', '米立龙进化石', 'Tatsugirinite', ['tatsugiri-curly', 'tatsugiri-droopy', 'tatsugiri-stretchy']],
   ['tyranitarite', '班基拉斯进化石', 'Tyranitarite'],
   ['venusaurite', '妙蛙花进化石', 'Venusaurite', ['venusaur']],
   ['victreebelite', '大食花进化石', 'Victreebelite'],
@@ -690,10 +733,10 @@ export const items: Item[] = [
   })),
   ...berryRows.map(berryItem),
   unavailableItem('clear-amulet', '清净坠饰', 'Clear Amulet', '防止能力被其他宝可梦的招式或特性降低。'),
-  unavailableItem('assault-vest', '突击背心', 'Assault Vest', '特防提高 50%，但只能使用造成伤害的招式。'),
 ];
 
 export const pokemon: Pokemon[] = [
+  ...pokemonBatch008,
   ...pokemonBatch007,
   ...pokemonBatch006,
   ...pokemonBatch005,
