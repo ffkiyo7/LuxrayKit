@@ -714,7 +714,7 @@ async function main() {
   const summary = { showdownSha: sha, fingerprint, actionable: countActionable(result), applied: applied.length };
   if (options.json) {
     await mkdir(dirname(resolve(ROOT, options.json)), { recursive: true });
-    await writeFile(resolve(ROOT, options.json), `${JSON.stringify({ ...summary, result, applied }, null, 2)}\n`);
+    await writeFile(resolve(ROOT, options.json), `${JSON.stringify({ ...summary, result, appliedChanges: applied }, null, 2)}\n`);
   }
   console.error(`[dex-diff] showdown=${sha.slice(0, 12)} fingerprint=${fingerprint} actionable=${summary.actionable} applied=${summary.applied}`);
 }
