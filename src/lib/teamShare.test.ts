@@ -83,11 +83,12 @@ describe('encodeTeamShare / decodeTeamShare', () => {
 
     // This fixture is the adversarial case, not the typical one: 24 *distinct* moves, six
     // *distinct* natures and six different species give deflate almost nothing to repeat.
-    // It currently lands at ~404. A realistic team (shared Protect/U-turn, one or two
+    // It landed at ~404 until the M-D batch moved six new species to the front of the catalog;
+    // it now lands at ~424 (the fixture takes the first six rows). A realistic team (shared Protect/U-turn, one or two
     // natures) compresses much further — see the assertion below. The ceiling is a
     // regression guard, not a target: what matters is that /#/t/<code> stays far under the
     // ~2000 char limit messengers and QR encoders respect in practice.
-    expect(code.length).toBeLessThanOrEqual(420);
+    expect(code.length).toBeLessThanOrEqual(440);
     expect(code.startsWith('z1')).toBe(true);
     expect(code).toMatch(/^[A-Za-z0-9_-]+$/);
   });

@@ -15,7 +15,8 @@ import { currentRuleSet } from './seed/regMA/metadata';
 const inMB = new Date('2026-07-09T00:00:00.000Z'); // M-B regulation, M-4 season
 const inMA = new Date('2026-05-01T00:00:00.000Z'); // M-A regulation, M-2 season
 const inMC = new Date('2026-09-10T00:00:00.000Z'); // M-C regulation, M-6 season
-const afterMC = new Date('2026-12-20T00:00:00.000Z'); // past M-C end, no next regulation yet
+const inMD = new Date('2026-12-20T00:00:00.000Z'); // M-D regulation, M-9 season
+const afterMD = new Date('2027-04-01T00:00:00.000Z'); // past M-D end, no next regulation yet
 
 describe('schedule', () => {
   // The historical time axis must not move when `currentRuleSet` is repointed at the next
@@ -26,11 +27,14 @@ describe('schedule', () => {
     expect(byId['M-B'].startAt).toBe('2026-06-17T02:00:00.000Z');
     expect(byId['M-B'].endAt).toBe('2026-09-09T01:59:00.000Z');
     expect(byId['M-B'].sourceUrl).toBe('https://champions-news.pokemon-home.com/en/page/776.html');
-    // M-C is the current regulation (currentRuleSet points at it); the window stays literal here
-    // so it will not move when M-D is appended.
+    // M-C ended at the M-D rollover; its window stays literal.
     expect(byId['M-C'].startAt).toBe('2026-09-09T02:00:00.000Z');
     expect(byId['M-C'].endAt).toBe('2026-12-02T01:59:00.000Z');
     expect(byId['M-C'].sourceUrl).toBe('https://news.pokemon-home.com/en/page/816.html');
+    // M-D is the current regulation (currentRuleSet points at it), from the official M-D announcement.
+    expect(byId['M-D'].startAt).toBe('2026-12-02T02:00:00.000Z');
+    expect(byId['M-D'].endAt).toBe('2027-03-03T01:59:00.000Z');
+    expect(byId['M-D'].sourceUrl).toBe('https://news.pokemon-home.com/en/page/878.html');
 
     const bySeason = Object.fromEntries(seasonSchedule.map((entry) => [entry.label, entry]));
     expect(bySeason['M-3'].startAt).toBe('2026-06-17T02:00:00.000Z');
@@ -53,10 +57,10 @@ describe('schedule', () => {
   // The catalog (`currentRuleSet`) and the schedule must agree on the live regulation: a rollover
   // that updates only one of the two is exactly the failure mode this file guards.
   it('keeps currentRuleSet aligned with the schedule-resolved current regulation', () => {
-    expect(currentRuleSet.id).toBe('reg-mc');
-    expect(currentRegulation(new Date(currentRuleSet.startAt)).id).toBe('M-C');
-    expect(currentRuleSet.startAt).toBe(regulationSchedule.find((entry) => entry.id === 'M-C')!.startAt);
-    expect(currentRuleSet.endAt).toBe(regulationSchedule.find((entry) => entry.id === 'M-C')!.endAt);
+    expect(currentRuleSet.id).toBe('reg-md');
+    expect(currentRegulation(new Date(currentRuleSet.startAt)).id).toBe('M-D');
+    expect(currentRuleSet.startAt).toBe(regulationSchedule.find((entry) => entry.id === 'M-D')!.startAt);
+    expect(currentRuleSet.endAt).toBe(regulationSchedule.find((entry) => entry.id === 'M-D')!.endAt);
   });
 
   it('maps PokeDB ladder seasons to their regulation', () => {
@@ -69,7 +73,8 @@ describe('schedule', () => {
     expect(seasonToRegulation('M-6')).toBe('M-C');
     expect(seasonToRegulation('M-7')).toBe('M-C');
     expect(seasonToRegulation('M-8')).toBe('M-C');
-    expect(seasonToRegulation('M-9')).toBeUndefined();
+    expect(seasonToRegulation('M-9')).toBe('M-D');
+    expect(seasonToRegulation('M-10')).toBeUndefined();
   });
 
   it('resolves the current regulation by date and clamps past the last window', () => {
@@ -80,7 +85,10 @@ describe('schedule', () => {
     // M-C opens 2026-09-09 02:00 UTC; 01:30 is still inside the extended M-B window.
     expect(currentRegulation(new Date('2026-09-09T01:30:00.000Z')).id).toBe('M-B');
     expect(currentRegulation(inMC).id).toBe('M-C');
-    expect(currentRegulation(afterMC).id).toBe('M-C'); // clamps to latest until M-D is announced
+    // M-D opens 2026-12-02 02:00 UTC; 01:30 is still inside M-C.
+    expect(currentRegulation(new Date('2026-12-02T01:30:00.000Z')).id).toBe('M-C');
+    expect(currentRegulation(inMD).id).toBe('M-D');
+    expect(currentRegulation(afterMD).id).toBe('M-D'); // clamps to latest until M-E is announced
     expect(currentRegulationLabel(inMB)).toBe('Regulation M-B');
     expect(currentRegulationLabel(inMC)).toBe('Regulation M-C');
   });
@@ -103,6 +111,10 @@ describe('schedule', () => {
     expect(currentSeasonLabel(new Date('2026-10-07T01:30:00.000Z'))).toBe('M-6');
     expect(currentSeasonLabel(new Date('2026-10-07T02:30:00.000Z'))).toBe('M-7');
     expect(currentSeasonLabel(new Date('2026-11-04T02:30:00.000Z'))).toBe('M-8');
+    // M-8 -> M-9 boundary, which coincides with the M-C -> M-D regulation boundary.
+    expect(currentSeasonLabel(new Date('2026-12-02T01:30:00.000Z'))).toBe('M-8');
+    expect(currentSeasonLabel(new Date('2026-12-02T02:30:00.000Z'))).toBe('M-9');
+    expect(currentSeasonLabel(inMD)).toBe('M-9');
   });
 
   it('builds the header context label, preferring the live season', () => {
@@ -111,6 +123,7 @@ describe('schedule', () => {
     // Non-"M-n" live labels (seed/dev fallbacks) are shown verbatim, without a "Season" prefix.
     expect(productContextLabel('开发样例', inMB)).toBe('开发样例 · Regulation M-B');
     expect(productContextLabel(undefined, inMC)).toBe('Season M-6 · Regulation M-C');
+    expect(productContextLabel(undefined, inMD)).toBe('Season M-9 · Regulation M-D');
   });
 
   it('flags a regulation rollover only once past the last defined window', () => {
@@ -120,8 +133,10 @@ describe('schedule', () => {
     // The catalog is now on M-C, so the M-B -> M-C boundary no longer reads as "overdue".
     expect(isRegulationRolloverDue(new Date('2026-09-09T02:00:00.000Z'))).toBe(false);
     expect(isRegulationRolloverDue(inMC)).toBe(false);
-    // Past the M-C window with no M-D announced, the reminder fires again.
-    expect(isRegulationRolloverDue(afterMC)).toBe(true);
+    // The catalog is now on M-D, so the M-C -> M-D boundary is not overdue either.
+    expect(isRegulationRolloverDue(inMD)).toBe(false);
+    // Past the M-D window with no M-E announced, the reminder fires again.
+    expect(isRegulationRolloverDue(afterMD)).toBe(true);
   });
 
   it('retires an ended regulation library only once a newer one has started', () => {
@@ -129,8 +144,10 @@ describe('schedule', () => {
     expect(liveTeamLibraryRegulations(files, inMB)).toEqual(['M-B', 'M-C']); // M-C not started yet
     expect(liveTeamLibraryRegulations(files, inMC)).toEqual(['M-C']);
     // Past M-C's end with no newer library: M-C stays instead of leaving the library empty.
-    expect(liveTeamLibraryRegulations(files, afterMC)).toEqual(['M-C']);
-    expect(liveTeamLibraryRegulations(['M-C'], afterMC)).toEqual(['M-C']);
+    expect(liveTeamLibraryRegulations(files, inMD)).toEqual(['M-C']);
+    expect(liveTeamLibraryRegulations(['M-C'], inMD)).toEqual(['M-C']);
+    // Once the M-D library exists and M-D has started, M-C retires.
+    expect(liveTeamLibraryRegulations(['M-C', 'M-D'], inMD)).toEqual(['M-D']);
     // An ended regulation with no successor file keeps its library too.
     expect(liveTeamLibraryRegulations(['M-B'], inMC)).toEqual(['M-B']);
   });

@@ -84,6 +84,12 @@ const knownForms: Record<string, Pick<MegaEvolutionEntry, 'basePokemonId' | 'for
   'Mega Salamence': { basePokemonId: 'salamence', formId: 'mega-salamence' },
   'Mega Golisopod': { basePokemonId: 'golisopod', formId: 'mega-golisopod' },
   'Mega Baxcalibur': { basePokemonId: 'baxcalibur', formId: 'mega-baxcalibur' },
+  'Mega Latias': { basePokemonId: 'latias', formId: 'mega-latias' },
+  'Mega Latios': { basePokemonId: 'latios', formId: 'mega-latios' },
+  'Mega Heatran': { basePokemonId: 'heatran', formId: 'mega-heatran' },
+  'Mega Tatsugiri': { basePokemonId: 'tatsugiri-curly', formId: 'mega-tatsugiri-curly' },
+  'Mega Tatsugiri Droopy': { basePokemonId: 'tatsugiri-droopy', formId: 'mega-tatsugiri-droopy' },
+  'Mega Tatsugiri Stretchy': { basePokemonId: 'tatsugiri-stretchy', formId: 'mega-tatsugiri-stretchy' },
 };
 
 const names = [
@@ -169,9 +175,17 @@ const names = [
   'Mega Salamence',
   'Mega Golisopod',
   'Mega Baxcalibur',
+  // Reg M-D additions (2026-12-02). The announcement names "Mega Tatsugiri" once; it covers all
+  // three Tatsugiri forms, so it takes three rows here (one per parent form).
+  'Mega Latias',
+  'Mega Latios',
+  'Mega Heatran',
+  'Mega Tatsugiri',
+  'Mega Tatsugiri Droopy',
+  'Mega Tatsugiri Stretchy',
 ];
 
-export const regMaMegaAllowlistExpectedCount = 81;
+export const regMaMegaAllowlistExpectedCount = 87;
 
 // Added by the M-C announcement rather than carried over from the M-B list, so they cite the M-C
 // source entry instead.
@@ -185,14 +199,24 @@ const mcNames = new Set([
 ]);
 const mcSourceRefs = ['reg-mc-official-mega-list', 'pokebase-champions-mega-data', 'manual-seed-review'];
 
+const mdNames = new Set([
+  'Mega Latias',
+  'Mega Latios',
+  'Mega Heatran',
+  'Mega Tatsugiri',
+  'Mega Tatsugiri Droopy',
+  'Mega Tatsugiri Stretchy',
+]);
+const mdSourceRefs = ['reg-md-official-mega-list', 'showdown-champions-mod', 'manual-seed-review'];
+
 export const regMaMegaAllowlist: MegaEvolutionEntry[] = names.map((englishName) => {
-  const regulation = mcNames.has(englishName) ? 'M-C' : 'M-B';
+  const regulation = mdNames.has(englishName) ? 'M-D' : mcNames.has(englishName) ? 'M-C' : 'M-B';
   return {
     id: englishName.toLowerCase().replaceAll(' ', '-'),
     englishName,
     legalInCurrentRule: true,
     verificationStatus: 'manual-review' as const,
-    sourceRefs: mcNames.has(englishName) ? mcSourceRefs : sourceRefs,
+    sourceRefs: mdNames.has(englishName) ? mdSourceRefs : mcNames.has(englishName) ? mcSourceRefs : sourceRefs,
     reviewNotes: knownForms[englishName]
       ? `Reg ${regulation} Mega list entry joined to current local catalog form data.`
       : `Reg ${regulation} Mega list entry. Battle data, sprites, item mapping, and base catalog row still need a follow-up data pass.`,

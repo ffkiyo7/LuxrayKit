@@ -183,4 +183,20 @@ export const pokedbItemNameToId: Record<string, string> = {
   ボーマンダナイト: 'salamencite',
   グソクムシャナイト: 'golisopite',
   セグレイブナイト: 'baxcalibrite',
+  // Reg M-D (2026-12-02). Names from PokeAPI `ja` item names, the source the M-C strings started
+  // from; re-check against PokeDB once season M-9 detail pages list them. ヒードランナイト is a
+  // defensive alias for ヒードラナイト, like the ジジーロンナイト / ジジーロナイト pair.
+  ラティアスナイト: 'latiasite',
+  ラティオスナイト: 'latiosite',
+  ヒードラナイト: 'heatranite',
+  ヒードランナイト: 'heatranite',
+  シャリタツナイト: 'tatsugirinite',
+  ビビリだま: 'adrenaline-orb',
+  とつげきチョッキ: 'assault-vest',
+  こだわりハチマキ: 'choice-band',
+  こだわりメガネ: 'choice-specs',
+  かえんだま: 'flame-orb',
+  ものまねハーブ: 'mirror-herb',
+  どくどくだま: 'toxic-orb',
+  じゃくてんほけん: 'weakness-policy',
 };

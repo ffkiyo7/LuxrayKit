@@ -64,9 +64,9 @@ describe('sampleRegulation', () => {
     // VGCPastes-style season strings are not PokeDB ladder seasons, so they do not map.
     expect(sampleRegulation(baseSample({ season: 'reg-mb' }))).toBeUndefined();
     // A ladder season the schedule does not know yet must not be guessed into an existing
-    // regulation. (M-6 used to stand in here; it is now an announced M-C season, so this uses a
-    // label that is still unannounced.)
-    expect(sampleRegulation(baseSample({ season: 'M-9' }))).toBeUndefined();
+    // regulation. (M-6 and then M-9 used to stand in here; both are now announced seasons, so this
+    // uses a label that is still unannounced.)
+    expect(sampleRegulation(baseSample({ season: 'M-10' }))).toBeUndefined();
   });
 
   it('returns the explicit regulation when tagged, taking precedence over the season', () => {

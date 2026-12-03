@@ -343,6 +343,13 @@ const SPECIES_ID_MAP: Record<string, string> = {
   'mega-absol-z': 'absolmegaz', 'mega-garchomp-z': 'garchompmegaz',
   'mega-lucario-z': 'lucariomegaz', 'mega-salamence': 'salamencemega',
   'mega-golisopod': 'golisopodmega', 'mega-baxcalibur': 'baxcaliburmega',
+  // Reg M-D. @smogon/calc's Gen 9 dex carries every new form and Mega under its own species, with
+  // types and base stats matching catalog-batch-008 / mega-catalog-md.ts.
+  'greninja-battle-bond': 'greninjabond',
+  'tatsugiri-curly': 'tatsugiri',
+  'mega-latias': 'latiasmega', 'mega-latios': 'latiosmega', 'mega-heatran': 'heatranmega',
+  'mega-tatsugiri-curly': 'tatsugiricurlymega', 'mega-tatsugiri-droopy': 'tatsugiridroopymega',
+  'mega-tatsugiri-stretchy': 'tatsugiristretchymega',
 };
 
 export function calcSpeciesId(projectId: string): ReturnType<typeof toID> {

@@ -320,7 +320,7 @@ npx wrangler kv key get "environment:refresh-job" --namespace-id 43aafe9bdd2c4d0
 - **`data:regma:moves`**：每只宝可梦抓一次 PokéBase Available Moves 页（首次全量必走网络）。两个形态的 slug 与 PokeAPI 不同名，直接用 catalog id 会拿到 soft-404 壳页（HTTP 200、约 349 KB、无招式行），下次刷新复查两张表：`POKEBASE_SLUG_OVERRIDES`（`basculegion-male` → `basculegion`）；`POKEBASE_LEARNSET_CARRY_FORWARD`（`tauros-paldea-combat-breed`：物种页**合并**列出斗战 / 火炽 / 水澜三种招式，不能用；learnset 沿用上一版 `move-catalog.ts`，有招式在新抓取里不存在则报错）。
 - **`data:regma:move-ids`**：只写出 id 数组，供环境审计使用（§4.4）。门禁在 `src/lib/dataAudit.test.ts`：`moveIds` 必须等于 `moves.map(m => m.id)`，改招式表没跑脚本则 `npm test` 红。
 - **`data:items:audit`**：从 PokéBase 当前规则道具列表读英文名与类别，用 PokeAPI `zh-hans` 核验普通道具与树果的中文身份（无中文名的妖精之羽按 52Poké 人工核验）；普通道具 / 进化石图片按 PokéBase、树果按 PokeAPI `item id → sprite` 对照，再核验 `catalog.ts` 与 `public/assets/items/`。`--report` 打印本地中文效果与 PokéBase 英文描述供人工语义校对。网络源不稳定时会失败，不作 CI 门禁。`data:items:refresh` 只替换确认不匹配的图片，仍须人工看 diff；不要手改 `item-icon-mapping.ts`（用 `data:items:icon-mapping` 离线重生成）或单个图片。
-- **`data:vgcpastes:champions-*`**：M-C sheet gid `2001945654`；默认 `--reg=mc`。
+- **`data:vgcpastes:champions-*`**：M-C sheet gid `2001945654`；默认 `--reg=mc`。2026-12-03 M-D 开始时 VGCPastes 工作簿还没有 M-D 标签页（只有 M-A / M-B / M-C），所以默认值暂留 `mc`；M-D 标签页出现后在 `ingest-vgcpastes-champions.mjs` 的 `REGULATIONS` 加 `md`（gid、`season: 'reg-md'`、M-D 起始日的筛选），把两个脚本的默认值改成 `md`，并在 `environment.ts` 的 `vgcPastesRegulationFiles` 登记 M-D 文件。
 
 ### 7.1 环境快照自动化 PR（冗余路径）
 

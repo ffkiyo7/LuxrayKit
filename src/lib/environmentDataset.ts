@@ -127,7 +127,7 @@ export type EnvironmentTeamSlot = {
   moveIds: string[];
 };
 
-export type RegulationId = 'M-A' | 'M-B' | 'M-C';
+export type RegulationId = 'M-A' | 'M-B' | 'M-C' | 'M-D';
 
 export type EnvironmentTeamSample = {
   id: string;

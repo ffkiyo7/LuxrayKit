@@ -1,5 +1,5 @@
 {
-  "ruleSetId": "reg-mc",
+  "ruleSetId": "reg-md",
   "source": "https://pokeapi.co/api/v2/pokemon-species",
   "selectionPolicy": "zh-hans entries scored for concise numeric, ecological, behavioral, and lore details; generic battle copy is penalized",
   "facts": [
@@ -45,19 +45,19 @@
     },
     {
       "nationalDexNo": 24,
-      "text": "根据最新的研究显示，它们腹部的花纹有着２０种以上不同的图案。",
-      "sourceLabel": "《究极之日》图鉴",
+      "text": "个性非常执着，一旦锁定了猎物，就会穷追不舍。",
+      "sourceLabel": "《紫》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/24/",
-      "sourceVersion": "ultra-sun",
-      "interestScore": 7.55
+      "sourceVersion": "violet",
+      "interestScore": 8.91
     },
     {
       "nationalDexNo": 25,
-      "text": "栖息在森林中的宝可梦。由于它脸颊上的袋子中储存了电能，触摸了之后会觉得麻麻的。",
-      "sourceLabel": "《Let’s Go！皮卡丘》图鉴",
+      "text": "两颊上有储存电力的囊袋。一旦生气就会把储存的电力一口气释放出来。",
+      "sourceLabel": "《朱》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/25/",
-      "sourceVersion": "lets-go-pikachu",
-      "interestScore": 7.18
+      "sourceVersion": "scarlet",
+      "interestScore": 10
     },
     {
       "nationalDexNo": 26,
@@ -77,11 +77,11 @@
     },
     {
       "nationalDexNo": 38,
-      "text": "每一根尾巴里都蕴含着神通力。据说它的寿命长达１０００年。",
-      "sourceLabel": "《剑》图鉴",
+      "text": "拥有金光灿灿的体毛以及９条长长的尾巴。据说它可以活上１０００年。",
+      "sourceLabel": "《紫》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/38/",
-      "sourceVersion": "sword",
-      "interestScore": 9.73
+      "sourceVersion": "violet",
+      "interestScore": 9.91
     },
     {
       "nationalDexNo": 40,
@@ -93,11 +93,11 @@
     },
     {
       "nationalDexNo": 45,
-      "text": "它有着世界上最大的花瓣。每走一步，花瓣都会跟着摇动，同时撒出大量的毒花粉。",
-      "sourceLabel": "《剑》图鉴",
+      "text": "当花苞伴随“砰”的一声绽放时，就会开始散播能引起过敏的毒花粉。",
+      "sourceLabel": "《朱》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/45/",
-      "sourceVersion": "sword",
-      "interestScore": 5.73
+      "sourceVersion": "scarlet",
+      "interestScore": 6
     },
     {
       "nationalDexNo": 53,
@@ -197,11 +197,11 @@
     },
     {
       "nationalDexNo": 130,
-      "text": "性格非常凶暴。从嘴里发出的破坏光线能够将一切燃烧殆尽。",
-      "sourceLabel": "《剑》图鉴",
+      "text": "据说暴鲤龙一旦现身，不把周围的一切都燃烧殆尽，它的怒火就不会平息。",
+      "sourceLabel": "《朱》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/130/",
-      "sourceVersion": "sword",
-      "interestScore": 7.73
+      "sourceVersion": "scarlet",
+      "interestScore": 8
     },
     {
       "nationalDexNo": 132,
@@ -229,11 +229,11 @@
     },
     {
       "nationalDexNo": 136,
-      "text": "当火焰在体内积蓄时，火伊布的体温也会随之上升到最高９００度。",
-      "sourceLabel": "《剑》图鉴",
+      "text": "囊状的内脏中燃烧着火焰。能借吸入空气强化其火力，温度甚至可达１７００度之高。",
+      "sourceLabel": "《传说 阿尔宙斯》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/136/",
-      "sourceVersion": "sword",
-      "interestScore": 5.73
+      "sourceVersion": "legends-arceus",
+      "interestScore": 9.82
     },
     {
       "nationalDexNo": 142,
@@ -245,11 +245,11 @@
     },
     {
       "nationalDexNo": 143,
-      "text": "每天不吃上４００公斤的食物心里就不畅快。吃饱了就会开始睡觉。",
-      "sourceLabel": "《剑》图鉴",
+      "text": "是个睡觉之外的时间都在吃个不停的大胃王。１天能吃光４００公斤的食物。",
+      "sourceLabel": "《朱》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/143/",
-      "sourceVersion": "sword",
-      "interestScore": 7.73
+      "sourceVersion": "scarlet",
+      "interestScore": 8
     },
     {
       "nationalDexNo": 149,
@@ -258,6 +258,22 @@
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/149/",
       "sourceVersion": "lets-go-pikachu",
       "interestScore": 7.18
+    },
+    {
+      "nationalDexNo": 154,
+      "text": "只要待在大竺葵身边，就会像享受了森林浴一样，让心情变得清新舒畅。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/154/",
+      "sourceVersion": "scarlet",
+      "interestScore": 6
+    },
+    {
+      "nationalDexNo": 157,
+      "text": "该宝可梦藏有大绝招。会摩擦熊熊燃烧着的体毛，掀起爆炸气浪进行攻击。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/157/",
+      "sourceVersion": "scarlet",
+      "interestScore": 4
     },
     {
       "nationalDexNo": 168,
@@ -277,19 +293,19 @@
     },
     {
       "nationalDexNo": 184,
-      "text": "一天大部分的时间都在水中度过。天晴时会浮到水面上晒太阳。",
-      "sourceLabel": "《剑》图鉴",
+      "text": "长长的耳朵是灵敏的感应器。通过聆听水中的声音，能分辨出是什么在动。",
+      "sourceLabel": "《朱》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/184/",
-      "sourceVersion": "sword",
-      "interestScore": 5.73
+      "sourceVersion": "scarlet",
+      "interestScore": 6
     },
     {
       "nationalDexNo": 186,
-      "text": "明明叫声有如嚎叫一般，但某位作曲家却受其影响创作了优美的叙事曲。",
-      "sourceLabel": "《究极之日》图鉴",
+      "text": "叫声响彻四周后，蚊香蝌蚪和蚊香君们就会从各地聚集过来。",
+      "sourceLabel": "《朱》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/186/",
-      "sourceVersion": "ultra-sun",
-      "interestScore": 5.55
+      "sourceVersion": "scarlet",
+      "interestScore": 6
     },
     {
       "nationalDexNo": 196,
@@ -301,27 +317,27 @@
     },
     {
       "nationalDexNo": 197,
-      "text": "夜行性宝可梦。大大的瞳孔即便在一片漆黑中也能看清猎物的样子。",
-      "sourceLabel": "《究极之日》图鉴",
+      "text": "当身体沐浴了月亮波动后，圈圈一样的花纹就会微微发光，继而使神奇的力量觉醒。",
+      "sourceLabel": "《朱》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/197/",
-      "sourceVersion": "ultra-sun",
-      "interestScore": 9.55
+      "sourceVersion": "scarlet",
+      "interestScore": 10
     },
     {
       "nationalDexNo": 199,
-      "text": "脑海中经常会涌现出一些像是改变世界的想法，但不久后会依次忘记。",
-      "sourceLabel": "《究极之日》图鉴",
+      "text": "有着非凡的智慧和灵感。不论何时都会不慌不忙，一副悠然自得的样子。",
+      "sourceLabel": "《紫》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/199/",
-      "sourceVersion": "ultra-sun",
-      "interestScore": 5.55
+      "sourceVersion": "violet",
+      "interestScore": 5.91
     },
     {
       "nationalDexNo": 205,
-      "text": "仅在吞下猎物的瞬间，壳里面的身体才会出现，但至今仍未有人或宝可梦见过其真面目。",
-      "sourceLabel": "《究极之月》图鉴",
+      "text": "会贴在粗大的树干上。一旦察觉到了什么，就会射出外壳的碎片。",
+      "sourceLabel": "《朱》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/205/",
-      "sourceVersion": "ultra-moon",
-      "interestScore": 7.45
+      "sourceVersion": "scarlet",
+      "interestScore": 8
     },
     {
       "nationalDexNo": 208,
@@ -332,12 +348,20 @@
       "interestScore": 9.73
     },
     {
+      "nationalDexNo": 211,
+      "text": "会用针散布毒素的棘手家伙，因而受到渔民们的厌恶。栖息在其他地区的千针鱼则是呈现着不同的姿态。",
+      "sourceLabel": "《传说 阿尔宙斯》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/211/",
+      "sourceVersion": "legends-arceus",
+      "interestScore": 4.82
+    },
+    {
       "nationalDexNo": 212,
-      "text": "一旦将对方认定为敌人，就会用钢铁般坚硬的钳子持续殴打对方，直到其粉身碎骨。",
-      "sourceLabel": "《究极之月》图鉴",
+      "text": "凭借奇异的道具进化而成。包覆全身的甲壳极为坚硬，据纪录其强度甚至更胜百炼精钢。",
+      "sourceLabel": "《传说 阿尔宙斯》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/212/",
-      "sourceVersion": "ultra-moon",
-      "interestScore": 7.45
+      "sourceVersion": "legends-arceus",
+      "interestScore": 7.82
     },
     {
       "nationalDexNo": 214,
@@ -349,11 +373,19 @@
     },
     {
       "nationalDexNo": 227,
-      "text": "全身披着钢甲。虽然看上去很重，但最快能以每小时３００公里的速度飞行。",
-      "sourceLabel": "《究极之月》图鉴",
+      "text": "铁的身体看上去既结实又沉重，但其实又薄又轻，所以能以时速３００公里的速度飞行。",
+      "sourceLabel": "《朱》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/227/",
-      "sourceVersion": "ultra-moon",
-      "interestScore": 7.45
+      "sourceVersion": "scarlet",
+      "interestScore": 8
+    },
+    {
+      "nationalDexNo": 229,
+      "text": "听到它恐怖的长嚎后，宝可梦会浑身发抖，一溜烟地回到自己的巢里。",
+      "sourceLabel": "《紫》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/229/",
+      "sourceVersion": "violet",
+      "interestScore": 7.91
     },
     {
       "nationalDexNo": 248,
@@ -364,20 +396,44 @@
       "interestScore": 7.45
     },
     {
+      "nationalDexNo": 254,
+      "text": "会轻快地在丛林里跑来跑去，并用手臂上长出的锋利叶子解决猎物。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/254/",
+      "sourceVersion": "scarlet",
+      "interestScore": 6
+    },
+    {
+      "nationalDexNo": 257,
+      "text": "遇到强敌时会从手腕喷出火焰。有着能够跃过大楼的脚力。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/257/",
+      "sourceVersion": "scarlet",
+      "interestScore": 6
+    },
+    {
+      "nationalDexNo": 260,
+      "text": "只要挥一挥如岩石般坚硬的手臂，就能将巨大的岩石打得粉碎。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/260/",
+      "sourceVersion": "scarlet",
+      "interestScore": 6
+    },
+    {
       "nationalDexNo": 279,
-      "text": "把小型宝可梦和蛋放进嘴里，并运送到安全地方的空中运送员。",
-      "sourceLabel": "《剑》图鉴",
+      "text": "把小型宝可梦放进鸟嘴里飞翔的空中快递员。会浮在海上让翅膀休息。",
+      "sourceLabel": "《朱》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/279/",
-      "sourceVersion": "sword",
-      "interestScore": 5.73
+      "sourceVersion": "scarlet",
+      "interestScore": 6
     },
     {
       "nationalDexNo": 282,
       "text": "如果是为了保护训练家，它就会用尽自己的精神力量制造出小型黑洞。",
-      "sourceLabel": "《盾》图鉴",
+      "sourceLabel": "《朱》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/282/",
-      "sourceVersion": "shield",
-      "interestScore": 5.64
+      "sourceVersion": "scarlet",
+      "interestScore": 6
     },
     {
       "nationalDexNo": 302,
@@ -404,12 +460,28 @@
       "interestScore": 7.64
     },
     {
+      "nationalDexNo": 308,
+      "text": "能够使用通过瑜伽修行锻炼出来的精神力量来预测对手的行动。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/308/",
+      "sourceVersion": "scarlet",
+      "interestScore": 4
+    },
+    {
       "nationalDexNo": 310,
       "text": "极少出现在人前。据说它的住所就在雷电落下的地方。",
       "sourceLabel": "《盾》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/310/",
       "sourceVersion": "shield",
       "interestScore": 5.64
+    },
+    {
+      "nationalDexNo": 317,
+      "text": "只要是大小可以放进嘴里的东西，不管是什么都会整个吞下。能靠特殊的胃液消化任何东西。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/317/",
+      "sourceVersion": "scarlet",
+      "interestScore": 6
     },
     {
       "nationalDexNo": 319,
@@ -420,12 +492,36 @@
       "interestScore": 7.73
     },
     {
+      "nationalDexNo": 323,
+      "text": "平时生活在火山口。它背上的驼峰每１０年都会大爆发一次，便因而闻名。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/323/",
+      "sourceVersion": "scarlet",
+      "interestScore": 8
+    },
+    {
       "nationalDexNo": 324,
       "text": "煤炭是其能量的来源。在煤炭龟栖息着的山里，沉睡着大量的煤炭。",
-      "sourceLabel": "《太阳》图鉴",
+      "sourceLabel": "《紫》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/324/",
-      "sourceVersion": "sun",
-      "interestScore": 5.36
+      "sourceVersion": "violet",
+      "interestScore": 5.91
+    },
+    {
+      "nationalDexNo": 326,
+      "text": "它在操纵对手时所跳的奇异舞步，过去曾在外国掀起一阵风潮。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/326/",
+      "sourceVersion": "scarlet",
+      "interestScore": 4
+    },
+    {
+      "nationalDexNo": 330,
+      "text": "挥动翅膀卷起沙暴，让流氓鳄潜伏在那里。捉到的猎物会一起分享。",
+      "sourceLabel": "《究极之日》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/330/",
+      "sourceVersion": "ultra-sun",
+      "interestScore": 7.55
     },
     {
       "nationalDexNo": 334,
@@ -436,12 +532,44 @@
       "interestScore": 5.73
     },
     {
+      "nationalDexNo": 335,
+      "text": "与饭匙蛇是死对头。一旦遇到，就会立刻张开前脚的爪子来威吓对方。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/335/",
+      "sourceVersion": "scarlet",
+      "interestScore": 8
+    },
+    {
+      "nationalDexNo": 336,
+      "text": "会用坚硬的岩石来打磨刀刃般的尾巴。会躲在草丛里，趁猎物靠近时用毒牙袭击。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/336/",
+      "sourceVersion": "scarlet",
+      "interestScore": 6
+    },
+    {
       "nationalDexNo": 350,
       "text": "据说目睹了美纳斯美丽身姿的人，心中一切的愤恨都能得到抚慰。",
       "sourceLabel": "《盾》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/350/",
       "sourceVersion": "shield",
       "interestScore": 7.64
+    },
+    {
+      "nationalDexNo": 354,
+      "text": "怨念积存在被丢弃的布偶里，从而变为了宝可梦。可以在昏暗的巷子里发现它。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/354/",
+      "sourceVersion": "scarlet",
+      "interestScore": 8
+    },
+    {
+      "nationalDexNo": 358,
+      "text": "用头部的吸盘悬挂在树枝或是房子的屋檐下。会灵活运用７种音色。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/358/",
+      "sourceVersion": "scarlet",
+      "interestScore": 6
     },
     {
       "nationalDexNo": 359,
@@ -461,19 +589,67 @@
     },
     {
       "nationalDexNo": 373,
-      "text": "一直渴望能飞上天空，进化后身体上终于长出了翅膀的珍奇宝可梦。",
-      "sourceLabel": "《剑》图鉴",
+      "text": "用最后终于长出来的翅膀在浩瀚的天空翱翔。兴奋地喷出火焰，将大地变成一片燃烧的原野。",
+      "sourceLabel": "《朱》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/373/",
-      "sourceVersion": "sword",
-      "interestScore": 7.73
+      "sourceVersion": "scarlet",
+      "interestScore": 8
     },
     {
       "nationalDexNo": 376,
-      "text": "不只是精神力量，还以怪力而自豪。能用４只脚抓住猎物，用爪子封住对方的行动。",
-      "sourceLabel": "《究极之日》图鉴",
+      "text": "能收起４条腿飞行。它的４个头脑据说比超级计算机还优秀。",
+      "sourceLabel": "《朱》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/376/",
-      "sourceVersion": "ultra-sun",
-      "interestScore": 7.55
+      "sourceVersion": "scarlet",
+      "interestScore": 8
+    },
+    {
+      "nationalDexNo": 377,
+      "text": "身上任何一个部分都由岩石构成。即使身体磨损了也会自己用岩石去修补。",
+      "sourceLabel": "《剑》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/377/",
+      "sourceVersion": "sword",
+      "interestScore": 5.73
+    },
+    {
+      "nationalDexNo": 378,
+      "text": "拥有一副由冰构成的身体。据说是诞生于冰河时期冻得厚厚实实的冰块之下。",
+      "sourceLabel": "《盾》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/378/",
+      "sourceVersion": "shield",
+      "interestScore": 7.64
+    },
+    {
+      "nationalDexNo": 379,
+      "text": "据说诞生于地幔之中，在距今约１万年前现身于地面之上。",
+      "sourceLabel": "《盾》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/379/",
+      "sourceVersion": "shield",
+      "interestScore": 9.64
+    },
+    {
+      "nationalDexNo": 389,
+      "text": "有的宝可梦会在土台龟背上出生，并在此度过一生。",
+      "sourceLabel": "《紫》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/389/",
+      "sourceVersion": "violet",
+      "interestScore": 6.91
+    },
+    {
+      "nationalDexNo": 395,
+      "text": "伤害到它自尊心的家伙，会被它用能切断浮冰的翅膀一分为二。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/395/",
+      "sourceVersion": "scarlet",
+      "interestScore": 6
+    },
+    {
+      "nationalDexNo": 398,
+      "text": "获得了离开群体独立生存的能力。就连壮汉也能一把抓起带走的飞行能力是一大威胁。",
+      "sourceLabel": "《传说 阿尔宙斯》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/398/",
+      "sourceVersion": "legends-arceus",
+      "interestScore": 5.82
     },
     {
       "nationalDexNo": 405,
@@ -482,6 +658,22 @@
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/405/",
       "sourceVersion": "sword",
       "interestScore": 11.73
+    },
+    {
+      "nationalDexNo": 407,
+      "text": "双手的花束中藏着淬有剧毒的荆棘鞭。会以华丽的身法将猎物逼入绝境，毫不留情地用鞭子给予制裁。",
+      "sourceLabel": "《传说 阿尔宙斯》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/407/",
+      "sourceVersion": "legends-arceus",
+      "interestScore": 4.82
+    },
+    {
+      "nationalDexNo": 409,
+      "text": "被能够经受任何冲击的极其厚实的头盖骨压着，因此大脑没能长大。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/409/",
+      "sourceVersion": "scarlet",
+      "interestScore": 6
     },
     {
       "nationalDexNo": 411,
@@ -510,42 +702,42 @@
     {
       "nationalDexNo": 445,
       "text": "头上长着的２个突起物是起感应器作用的。前方很远处猎物的样子也能知道。",
-      "sourceLabel": "《月亮》图鉴",
+      "sourceLabel": "《紫》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/445/",
-      "sourceVersion": "moon",
-      "interestScore": 7.27
+      "sourceVersion": "violet",
+      "interestScore": 7.91
     },
     {
       "nationalDexNo": 448,
-      "text": "能侦测到１公里开外生物的种类和心情。操纵波导以群体形式狩猎。",
-      "sourceLabel": "《月亮》图鉴",
+      "text": "经过锻炼的路卡利欧能使用波导来探测出１公里之外有谁在，还能知道对方的心情。",
+      "sourceLabel": "《紫》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/448/",
-      "sourceVersion": "moon",
-      "interestScore": 7.27
+      "sourceVersion": "violet",
+      "interestScore": 7.91
     },
     {
       "nationalDexNo": 450,
-      "text": "生气的时候非常凶暴。会喷出储存在体内的沙子来引发沙尘暴。",
-      "sourceLabel": "《盾》图鉴",
+      "text": "这种宝可梦出乎意料地易怒。会通过张大嘴巴的行为来向周围展示自己的强大。",
+      "sourceLabel": "《朱》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/450/",
-      "sourceVersion": "shield",
-      "interestScore": 5.64
+      "sourceVersion": "scarlet",
+      "interestScore": 6
     },
     {
       "nationalDexNo": 454,
-      "text": "制服了猎物之后，便会呱呱地发出胜利的欢呼。与蟾蜍王是相近的物种。",
-      "sourceLabel": "《盾》图鉴",
+      "text": "喉咙里带有毒囊。如果从喉咙发出声响，储存的毒素会被炼制得更强劲。",
+      "sourceLabel": "《紫》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/454/",
-      "sourceVersion": "shield",
-      "interestScore": 5.64
+      "sourceVersion": "violet",
+      "interestScore": 5.91
     },
     {
       "nationalDexNo": 460,
-      "text": "会引发暴风雪的宝可梦。只要它摇动巨大的身体，周围立刻会变得一片雪白。",
-      "sourceLabel": "《盾》图鉴",
+      "text": "静静地生活在万年积雪的山脉。会引发暴风雪来隐藏自己。",
+      "sourceLabel": "《朱》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/460/",
-      "sourceVersion": "shield",
-      "interestScore": 7.64
+      "sourceVersion": "scarlet",
+      "interestScore": 8
     },
     {
       "nationalDexNo": 461,
@@ -580,12 +772,28 @@
       "interestScore": 7.73
     },
     {
+      "nationalDexNo": 472,
+      "text": "可以不发出振翅声而在空中飞行。用长长的尾巴捕捉猎物，再用牙齿一击刺中要害。",
+      "sourceLabel": "《紫》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/472/",
+      "sourceVersion": "violet",
+      "interestScore": 9.91
+    },
+    {
       "nationalDexNo": 473,
-      "text": "在1万年前的壁画上也能见到它的身影。曾有一段时期，人们认为它已经灭绝了。",
-      "sourceLabel": "《剑》图鉴",
+      "text": "从遥远的过去就存在的宝可梦，甚至在１万年前的冰层中也发现过它。",
+      "sourceLabel": "《朱》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/473/",
-      "sourceVersion": "sword",
-      "interestScore": 7.73
+      "sourceVersion": "scarlet",
+      "interestScore": 12
+    },
+    {
+      "nationalDexNo": 474,
+      "text": "以更优秀的宝可梦为目标，好像新追加的程序状况不佳，动作很奇怪。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/474/",
+      "sourceVersion": "scarlet",
+      "interestScore": 6
     },
     {
       "nationalDexNo": 475,
@@ -597,19 +805,59 @@
     },
     {
       "nationalDexNo": 478,
-      "text": "会吐出零下５０度的冷气冻住猎物，并把它们带回自己的巢穴，整齐地摆成一排。",
-      "sourceLabel": "《盾》图鉴",
+      "text": "据说它会吐出零下５０度的气息冻结猎物，然后将其带到秘密的地方装饰起来。",
+      "sourceLabel": "《紫》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/478/",
-      "sourceVersion": "shield",
-      "interestScore": 7.64
+      "sourceVersion": "violet",
+      "interestScore": 9.91
     },
     {
       "nationalDexNo": 479,
-      "text": "某位少年的发明促使人们开始制造各种活用洛托姆的机器。",
-      "sourceLabel": "《剑》图鉴",
+      "text": "如同电一般的身体能够进入到一部分机器里，并将其作为躯体来恶作剧。",
+      "sourceLabel": "《朱》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/479/",
+      "sourceVersion": "scarlet",
+      "interestScore": 8
+    },
+    {
+      "nationalDexNo": 485,
+      "text": "传说中诞生自天冠山内部滚烫熔岩之中。由熔化的钢铁构成的身体充满未解之谜。",
+      "sourceLabel": "《传说 阿尔宙斯》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/485/",
+      "sourceVersion": "legends-arceus",
+      "interestScore": 5.82
+    },
+    {
+      "nationalDexNo": 486,
+      "text": "在世上流传着的传说中，它曾模仿自己的样子创造出过宝可梦。",
+      "sourceLabel": "《剑》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/486/",
       "sourceVersion": "sword",
-      "interestScore": 5.73
+      "interestScore": 7.73
+    },
+    {
+      "nationalDexNo": 497,
+      "text": "能将由阳光制造出的能量在长长的身体内增强至原本的数十倍。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/497/",
+      "sourceVersion": "scarlet",
+      "interestScore": 6
+    },
+    {
+      "nationalDexNo": 500,
+      "text": "据说越是陷入危机就越高兴，而且脖子上的火会烧得很旺，力量和速度都会得到提升。",
+      "sourceLabel": "《紫》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/500/",
+      "sourceVersion": "violet",
+      "interestScore": 5.91
+    },
+    {
+      "nationalDexNo": 503,
+      "text": "拔刀术的高手。会用收在前腿铠甲里的大刀一剑定胜负。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/503/",
+      "sourceVersion": "scarlet",
+      "interestScore": 6
     },
     {
       "nationalDexNo": 510,
@@ -644,6 +892,14 @@
       "interestScore": 7.73
     },
     {
+      "nationalDexNo": 534,
+      "text": "制作混凝土的技术，被认为是２０００年前从修建老匠那儿学来的。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/534/",
+      "sourceVersion": "scarlet",
+      "interestScore": 8
+    },
+    {
       "nationalDexNo": 545,
       "text": "会和焚焰蚣激烈地争夺领地。输掉的那一方会成为另一方的猎物。",
       "sourceLabel": "《盾》图鉴",
@@ -652,12 +908,20 @@
       "interestScore": 7.64
     },
     {
+      "nationalDexNo": 547,
+      "text": "像风一样无孔不入，无论多细小的缝隙都能穿过。会留下白色的毛球。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/547/",
+      "sourceVersion": "scarlet",
+      "interestScore": 6
+    },
+    {
       "nationalDexNo": 553,
-      "text": "虽然凶暴，但也有擅长忍耐的一面。为了捕获猎物，可以在沙子里静静等上好几天。",
-      "sourceLabel": "《盾》图鉴",
+      "text": "拥有特殊的双眼，即使在沙暴中也能发现前方５０公里处的小猎物。",
+      "sourceLabel": "《紫》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/553/",
-      "sourceVersion": "shield",
-      "interestScore": 7.64
+      "sourceVersion": "violet",
+      "interestScore": 7.91
     },
     {
       "nationalDexNo": 560,
@@ -692,6 +956,14 @@
       "interestScore": 7.73
     },
     {
+      "nationalDexNo": 579,
+      "text": "如果人造细胞卵互相握住手，大脑就像通过网络连接一样，精神力量得以增强。",
+      "sourceLabel": "《紫》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/579/",
+      "sourceVersion": "violet",
+      "interestScore": 5.91
+    },
+    {
       "nationalDexNo": 584,
       "text": "体温在零下６度左右。据说是由２只多多冰贴在一起而诞生的。",
       "sourceLabel": "《盾》图鉴",
@@ -708,28 +980,44 @@
       "interestScore": 9.45
     },
     {
+      "nationalDexNo": 604,
+      "text": "用手臂的力量从海里爬出，袭击水边的猎物。在一瞬间将对方拖入海中。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/604/",
+      "sourceVersion": "scarlet",
+      "interestScore": 8
+    },
+    {
       "nationalDexNo": 609,
-      "text": "据说在用水晶灯火灵来充当照明设备的房子里，丧事会接连不断。",
-      "sourceLabel": "《盾》图鉴",
+      "text": "被怪异的火焰燃烧过的灵魂无处可去，只能永远游荡在这个世界上。",
+      "sourceLabel": "《朱》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/609/",
-      "sourceVersion": "shield",
-      "interestScore": 5.64
+      "sourceVersion": "scarlet",
+      "interestScore": 6
     },
     {
       "nationalDexNo": 614,
-      "text": "吐出的气息冻结而成的冰牙比钢铁还硬。为了寻找食物，会在寒冷的海里游动徘徊。",
-      "sourceLabel": "《剑》图鉴",
+      "text": "性情凶猛的肉食性宝可梦。一旦捕到猎物就会吐出寒气来把猎物冻结起来保存。",
+      "sourceLabel": "《朱》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/614/",
-      "sourceVersion": "sword",
-      "interestScore": 5.73
+      "sourceVersion": "scarlet",
+      "interestScore": 12
+    },
+    {
+      "nationalDexNo": 615,
+      "text": "会出现在寒冷的季节。据说它是由在雪山死去的宝可梦或人类转生而来的。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/615/",
+      "sourceVersion": "scarlet",
+      "interestScore": 8
     },
     {
       "nationalDexNo": 623,
-      "text": "古代人城堡的墙壁里那像炮台一样的底座是为了让泥偶巨人发射光束而建的。",
-      "sourceLabel": "《剑》图鉴",
+      "text": "古代人为了保护宝可梦和人类而创造了它。利用神秘的能量来活动。",
+      "sourceLabel": "《紫》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/623/",
-      "sourceVersion": "sword",
-      "interestScore": 7.73
+      "sourceVersion": "violet",
+      "interestScore": 7.91
     },
     {
       "nationalDexNo": 635,
@@ -748,6 +1036,54 @@
       "interestScore": 5.73
     },
     {
+      "nationalDexNo": 638,
+      "text": "传说它曾经与代拉基翁和毕力吉翁一起，为了保护合众地区的宝可梦而与人类作战。",
+      "sourceLabel": "《剑》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/638/",
+      "sourceVersion": "sword",
+      "interestScore": 9.73
+    },
+    {
+      "nationalDexNo": 639,
+      "text": "代拉基翁为保护宝可梦而与人类作战的传说在合众地区广为流传。",
+      "sourceLabel": "《盾》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/639/",
+      "sourceVersion": "shield",
+      "interestScore": 5.64
+    },
+    {
+      "nationalDexNo": 640,
+      "text": "与勾帕路翁和代拉基翁并肩保护合众地区宝可梦的传说一直流传至今。",
+      "sourceLabel": "《剑》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/640/",
+      "sourceVersion": "sword",
+      "interestScore": 7.73
+    },
+    {
+      "nationalDexNo": 652,
+      "text": "当伙伴遇到危机时，就会展开手臂上的盾牌，把自身当成护盾来抵挡攻击。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/652/",
+      "sourceVersion": "scarlet",
+      "interestScore": 4
+    },
+    {
+      "nationalDexNo": 655,
+      "text": "会用木杖前端的火焰在地上留下烧焦的痕迹。以前的人会通过该痕迹的形状来占卜。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/655/",
+      "sourceVersion": "scarlet",
+      "interestScore": 4
+    },
+    {
+      "nationalDexNo": 658,
+      "text": "能通过卷在脖子上的长～舌头所接触到的空气流动来察觉看不见身影的敌人的动静。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/658/",
+      "sourceVersion": "scarlet",
+      "interestScore": 4
+    },
+    {
       "nationalDexNo": 660,
       "text": "力量不亚于挖掘机，连坚硬的岩盘也能挖掘。在隧道建设工程中十分活跃。",
       "sourceLabel": "《剑》图鉴",
@@ -757,11 +1093,19 @@
     },
     {
       "nationalDexNo": 663,
-      "text": "会以５００公里的时速进行突击。不给猎物留下逃跑的机会，直接以猛烈的踢击将其解决。",
-      "sourceLabel": "《盾》图鉴",
+      "text": "它的飞行能力数一数二。能够抓着１００公斤以上的猎物轻轻松松地飞来飞去。",
+      "sourceLabel": "《朱》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/663/",
-      "sourceVersion": "shield",
-      "interestScore": 7.64
+      "sourceVersion": "scarlet",
+      "interestScore": 10
+    },
+    {
+      "nationalDexNo": 666,
+      "text": "身上的花纹会受到诞生地的气候和风土影响而改变。这是它在极为寒冷的地方的样子。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/666/",
+      "sourceVersion": "scarlet",
+      "interestScore": 4
     },
     {
       "nationalDexNo": 668,
@@ -772,12 +1116,28 @@
       "interestScore": 7.45
     },
     {
+      "nationalDexNo": 670,
+      "text": "抱着红花的花叶蒂。会将枯萎的花里剩余的能量激发出来，从而使其恢复生机。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/670/",
+      "sourceVersion": "scarlet",
+      "interestScore": 4
+    },
+    {
       "nationalDexNo": 671,
       "text": "拥有几百年的寿命。据说会终其一生不断地守护着庭园。",
       "sourceLabel": "《究极之月》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/671/",
       "sourceVersion": "ultra-moon",
       "interestScore": 9.45
+    },
+    {
+      "nationalDexNo": 673,
+      "text": "用角一碰就可以感受到对方的心情。从５０００年前起就一直协助着人类工作至今。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/673/",
+      "sourceVersion": "scarlet",
+      "interestScore": 10
     },
     {
       "nationalDexNo": 675,
@@ -845,11 +1205,11 @@
     },
     {
       "nationalDexNo": 693,
-      "text": "通过巨大钳子的触角感知猎物的位置，然后对其发射水炮弹。",
-      "sourceLabel": "《剑》图鉴",
+      "text": "会利用体内气体的力量从钳子后部喷出水，使它能够以６０节的速度游泳。",
+      "sourceLabel": "《朱》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/693/",
-      "sourceVersion": "sword",
-      "interestScore": 5.73
+      "sourceVersion": "scarlet",
+      "interestScore": 8
     },
     {
       "nationalDexNo": 695,
@@ -893,27 +1253,27 @@
     },
     {
       "nationalDexNo": 702,
-      "text": "用胡子来感知伙伴发出的电波。它们通过这种方式告诉彼此哪里有食物和电。",
-      "sourceLabel": "《剑》图鉴",
+      "text": "会从脸颊上的胡须发出电波来与伙伴互相联络。电力变少时会蜷缩起来睡觉。",
+      "sourceLabel": "《紫》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/702/",
-      "sourceVersion": "sword",
-      "interestScore": 5.73
+      "sourceVersion": "violet",
+      "interestScore": 5.91
     },
     {
       "nationalDexNo": 706,
-      "text": "和人非常亲近的宝可梦。不管它的话，就会很寂寞，流着黏糊糊的眼泪鸣叫。",
-      "sourceLabel": "《太阳》图鉴",
+      "text": "能自在操纵可刚可柔的金属外壳。性情执着且厌恶孤独，一旦喜爱的对象离开自己便会怒不可遏。",
+      "sourceLabel": "《传说 阿尔宙斯》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/706/",
-      "sourceVersion": "sun",
-      "interestScore": 5.36
+      "sourceVersion": "legends-arceus",
+      "interestScore": 6.82
     },
     {
       "nationalDexNo": 707,
-      "text": "一直在收集钥匙的宝可梦。如果把重要的钥匙托付给它，无论发生什么它都会全力守护。",
-      "sourceLabel": "《剑》图鉴",
+      "text": "会轻易丢掉吸取金属离子的钥匙，而自己中意的钥匙则会带在身边好几十年。",
+      "sourceLabel": "《朱》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/707/",
-      "sourceVersion": "sword",
-      "interestScore": 7.73
+      "sourceVersion": "scarlet",
+      "interestScore": 8
     },
     {
       "nationalDexNo": 709,
@@ -933,19 +1293,19 @@
     },
     {
       "nationalDexNo": 713,
-      "text": "虽然身体的裂缝会因白天的活动而变大，但只要一晚就能全部长好。",
-      "sourceLabel": "《盾》图鉴",
+      "text": "把冰宝驮在背上走动时，即使碰上浩大鲸的群体也会为了避免争斗而让它们先通过。",
+      "sourceLabel": "《朱》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/713/",
-      "sourceVersion": "shield",
-      "interestScore": 5.64
+      "sourceVersion": "scarlet",
+      "interestScore": 6
     },
     {
       "nationalDexNo": 715,
-      "text": "在黑暗中一边飞行一边发出能粉碎岩石的超音波痛击敌人，然后用利齿给予致命的一击。",
-      "sourceLabel": "《盾》图鉴",
+      "text": "发出的超音波连巨大的岩石都能碎成粉末。是性情残忍的宝可梦。",
+      "sourceLabel": "《朱》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/715/",
-      "sourceVersion": "shield",
-      "interestScore": 5.64
+      "sourceVersion": "scarlet",
+      "interestScore": 6
     },
     {
       "nationalDexNo": 724,
@@ -973,19 +1333,19 @@
     },
     {
       "nationalDexNo": 733,
-      "text": "与伙伴互相敲击鸟嘴进行交流。通过敲击的强度和次数来互相传达心情。",
-      "sourceLabel": "《究极之日》图鉴",
+      "text": "利用在鸟嘴中压缩的气体喷射出的树的种子，威力甚至能击碎巨大的岩石。",
+      "sourceLabel": "《朱》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/733/",
-      "sourceVersion": "ultra-sun",
-      "interestScore": 5.55
+      "sourceVersion": "scarlet",
+      "interestScore": 6
     },
     {
       "nationalDexNo": 740,
-      "text": "不管不顾地打架。遇到危机时刻，就会自断钳子，像发射火箭一样砸出去。",
-      "sourceLabel": "《月亮》图鉴",
+      "text": "掉落的钳子十分美味。还有训练家会特意带着爱吃豚到山里找它。",
+      "sourceLabel": "《朱》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/740/",
-      "sourceVersion": "moon",
-      "interestScore": 5.27
+      "sourceVersion": "scarlet",
+      "interestScore": 6
     },
     {
       "nationalDexNo": 745,
@@ -1021,11 +1381,11 @@
     },
     {
       "nationalDexNo": 758,
-      "text": "焰后蜥只有雌性。会释放出费洛蒙气体，让雄性的夜盗火蜥为之着迷。",
-      "sourceLabel": "《剑》图鉴",
+      "text": "焰后蜥的群体之间一旦碰上彼此，就会利用费洛蒙气体来展开雄性争夺战。",
+      "sourceLabel": "《紫》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/758/",
-      "sourceVersion": "sword",
-      "interestScore": 5.73
+      "sourceVersion": "violet",
+      "interestScore": 7.91
     },
     {
       "nationalDexNo": 763,
@@ -1037,19 +1397,19 @@
     },
     {
       "nationalDexNo": 765,
-      "text": "智挥猩能够通过挥动由树叶和体毛所制成的扇子，随心所欲地指挥宝可梦。",
-      "sourceLabel": "《剑》图鉴",
+      "text": "它那对着森林的宝可梦们接二连三下达指示的样子，使其曾经被认为是人类。",
+      "sourceLabel": "《朱》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/765/",
-      "sourceVersion": "sword",
-      "interestScore": 7.73
+      "sourceVersion": "scarlet",
+      "interestScore": 8
     },
     {
       "nationalDexNo": 766,
-      "text": "会形成２０只左右的团队。这样团结在一起，会非常坚固，绝对不会舍弃伙伴。",
-      "sourceLabel": "《太阳》图鉴",
+      "text": "老大会选出１０只外出狩猎，并把它们带回来的食物平均分配给群体中的伙伴。",
+      "sourceLabel": "《紫》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/766/",
-      "sourceVersion": "sun",
-      "interestScore": 7.36
+      "sourceVersion": "violet",
+      "interestScore": 7.91
     },
     {
       "nationalDexNo": 768,
@@ -1108,6 +1468,14 @@
       "interestScore": 5.64
     },
     {
+      "nationalDexNo": 823,
+      "text": "羽毛的一部分变成了钢铁。即使翅膀沉重也能悠然地飞在空中。",
+      "sourceLabel": "《紫》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/823/",
+      "sourceVersion": "violet",
+      "interestScore": 7.91
+    },
+    {
       "nationalDexNo": 828,
       "text": "会偷偷在看中的猎物身上留下标记，追踪目标的气味，在对方放松警戒时偷盗。",
       "sourceLabel": "《剑》图鉴",
@@ -1125,19 +1493,19 @@
     },
     {
       "nationalDexNo": 842,
-      "text": "啃果虫吃了甜苹果后进化而成。以虫宝可梦为食，会从体内发出甜甜的香味引诱它们上钩。",
-      "sourceLabel": "《剑》图鉴",
+      "text": "主食是甜苹果。也会食用被它甜甜的蜜汁吸引而来的小型虫宝可梦。",
+      "sourceLabel": "《朱》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/842/",
-      "sourceVersion": "sword",
-      "interestScore": 5.73
+      "sourceVersion": "scarlet",
+      "interestScore": 6
     },
     {
       "nationalDexNo": 844,
-      "text": "蜷缩身体后从鼻孔里喷射出１００公斤的沙子。没有了沙子就会变得很懦弱。",
-      "sourceLabel": "《剑》图鉴",
+      "text": "喷出的沙子里混着尖锐的沙砾，那是它用唾液凝固了沙子而成的，形状千奇百怪。",
+      "sourceLabel": "《紫》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/844/",
-      "sourceVersion": "sword",
-      "interestScore": 5.73
+      "sourceVersion": "violet",
+      "interestScore": 5.91
     },
     {
       "nationalDexNo": 849,
@@ -1149,11 +1517,11 @@
     },
     {
       "nationalDexNo": 855,
-      "text": "每当发现喝剩的红茶，它就会把自己的身体倒进去，让那壶红茶变成怖思壶。",
-      "sourceLabel": "《盾》图鉴",
+      "text": "会潜入茶壶里，然后把自己倒进喝到一半的红茶里来增加份量。",
+      "sourceLabel": "《紫》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/855/",
-      "sourceVersion": "shield",
-      "interestScore": 5.64
+      "sourceVersion": "violet",
+      "interestScore": 5.91
     },
     {
       "nationalDexNo": 858,
@@ -1164,6 +1532,14 @@
       "interestScore": 5.73
     },
     {
+      "nationalDexNo": 861,
+      "text": "能够自由自在地操作头发。平时会用头发裹住全身，借此来辅助自己的肌肉。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/861/",
+      "sourceVersion": "scarlet",
+      "interestScore": 6
+    },
+    {
       "nationalDexNo": 863,
       "text": "有着十分好战的性格。头上像铁头盔一样的东西其实是它硬化后的体毛。",
       "sourceLabel": "《剑》图鉴",
@@ -1172,12 +1548,20 @@
       "interestScore": 5.73
     },
     {
+      "nationalDexNo": 869,
+      "text": "霜奶仙装饰过的甜点甜味浓郁，不论是谁吃了之后都能变得幸福。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/869/",
+      "sourceVersion": "scarlet",
+      "interestScore": 4
+    },
+    {
       "nationalDexNo": 870,
-      "text": "列阵兵由１个头头和５个跟班组成。头头的命令不可违抗。",
-      "sourceLabel": "《剑》图鉴",
+      "text": "站在最前方下达指令的头头是６只里边最强最聪明的。",
+      "sourceLabel": "《朱》图鉴",
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/870/",
-      "sourceVersion": "sword",
-      "interestScore": 5.73
+      "sourceVersion": "scarlet",
+      "interestScore": 6
     },
     {
       "nationalDexNo": 871,
@@ -1202,6 +1586,294 @@
       "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/877/",
       "sourceVersion": "sword",
       "interestScore": 5.73
+    },
+    {
+      "nationalDexNo": 887,
+      "text": "磨炼意志，就能让全身变透明。就连角里的多龙梅西亚也变得看不到。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/887/",
+      "sourceVersion": "scarlet",
+      "interestScore": 4
+    },
+    {
+      "nationalDexNo": 894,
+      "text": "由电能聚集而成。据说在解开身上的圆环后会释放出隐藏的力量。",
+      "sourceLabel": "《剑》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/894/",
+      "sourceVersion": "sword",
+      "interestScore": 5.73
+    },
+    {
+      "nationalDexNo": 895,
+      "text": "整个身体是龙之能量的结晶。据说它拥有所有龙宝可梦的能力。",
+      "sourceLabel": "《盾》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/895/",
+      "sourceVersion": "shield",
+      "interestScore": 9.64
+    },
+    {
+      "nationalDexNo": 900,
+      "text": "野蛮、粗鲁又狂暴的家伙。通过挥舞巨大沉重的岩石斧头来干掉猎物。",
+      "sourceLabel": "《紫》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/900/",
+      "sourceVersion": "violet",
+      "interestScore": 5.91
+    },
+    {
+      "nationalDexNo": 902,
+      "text": "在前往出生的河川的艰苦旅程中丧命的伙伴的灵魂时刻缠绕在它的身上。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/902/",
+      "sourceVersion": "scarlet",
+      "interestScore": 6
+    },
+    {
+      "nationalDexNo": 904,
+      "text": "即使在睡着的时候，只要有会动的东西接近，毒针就会无意识地作出反应刺过去。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/904/",
+      "sourceVersion": "scarlet",
+      "interestScore": 6
+    },
+    {
+      "nationalDexNo": 908,
+      "text": "花看似浮在空中，其实它是通过斗篷内的毛的反射来隐藏住了茎。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/908/",
+      "sourceVersion": "scarlet",
+      "interestScore": 4
+    },
+    {
+      "nationalDexNo": 911,
+      "text": "能以歌声改变外形的火鸟，据说是由灵魂寄宿在头上的火球所形成的。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/911/",
+      "sourceVersion": "scarlet",
+      "interestScore": 6
+    },
+    {
+      "nationalDexNo": 914,
+      "text": "活用只要一脚就能踢翻卡车的强韧脚力，展现充满异国风情的舞蹈。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/914/",
+      "sourceVersion": "scarlet",
+      "interestScore": 6
+    },
+    {
+      "nationalDexNo": 923,
+      "text": "蓬松的体毛是蓄电池。可以储存与电动汽车等量的电力。",
+      "sourceLabel": "《紫》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/923/",
+      "sourceVersion": "violet",
+      "interestScore": 7.91
+    },
+    {
+      "nationalDexNo": 925,
+      "text": "不知不觉之间多了个小孩。虽然像一家子一样生活，但３只的关系仍是个迷。",
+      "sourceLabel": "《紫》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/925/",
+      "sourceVersion": "violet",
+      "interestScore": 5.91
+    },
+    {
+      "nationalDexNo": 930,
+      "text": "性情温和，慈悲为怀。会把营养丰富且美味可口的油分享给虚弱的宝可梦。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/930/",
+      "sourceVersion": "scarlet",
+      "interestScore": 6
+    },
+    {
+      "nationalDexNo": 931,
+      "text": "喜欢栖息在街道上。会以羽毛的颜色来组队，然后展开领地之争。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/931/",
+      "sourceVersion": "scarlet",
+      "interestScore": 4
+    },
+    {
+      "nationalDexNo": 934,
+      "text": "盐石巨灵的周围总会有大量的宝可梦聚集而来，为了一舔它那富含矿物质的盐。",
+      "sourceLabel": "《紫》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/934/",
+      "sourceVersion": "violet",
+      "interestScore": 9.91
+    },
+    {
+      "nationalDexNo": 936,
+      "text": "借助立下诸多功勋的战士所穿的铠甲进化而来的样子。是忠心耿耿的宝可梦。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/936/",
+      "sourceVersion": "scarlet",
+      "interestScore": 6
+    },
+    {
+      "nationalDexNo": 937,
+      "text": "双臂的火焰之剑是靠着得志前就亡命的剑士的怨念而燃烧。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/937/",
+      "sourceVersion": "scarlet",
+      "interestScore": 4
+    },
+    {
+      "nationalDexNo": 939,
+      "text": "看似眼球的部位其实是放电器官，能够用来发射腹部的发电脐所制造的电力。",
+      "sourceLabel": "《紫》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/939/",
+      "sourceVersion": "violet",
+      "interestScore": 5.91
+    },
+    {
+      "nationalDexNo": 943,
+      "text": "大大的喉囊里可以储存能量。会一口气释放能量将敌人轰飞。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/943/",
+      "sourceVersion": "scarlet",
+      "interestScore": 10
+    },
+    {
+      "nationalDexNo": 945,
+      "text": "涂标客画出的图案会随个体而有所不同。一生都持续画着相同的图案。",
+      "sourceLabel": "《紫》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/945/",
+      "sourceVersion": "violet",
+      "interestScore": 5.91
+    },
+    {
+      "nationalDexNo": 952,
+      "text": "绿色的头会变得凶暴，是因为脑部受到了辣味成分的刺激。一旦暴怒起来就会一发不可收拾。",
+      "sourceLabel": "《紫》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/952/",
+      "sourceVersion": "violet",
+      "interestScore": 7.91
+    },
+    {
+      "nationalDexNo": 956,
+      "text": "会从彩色的褶边的缝隙间释放出精神力量，借此以时速２００公里的速度狂奔。",
+      "sourceLabel": "《紫》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/956/",
+      "sourceVersion": "violet",
+      "interestScore": 7.91
+    },
+    {
+      "nationalDexNo": 959,
+      "text": "会轻松地挥舞超过１００公斤的锤子来夺取想要的东西，然后带回自己的住处。",
+      "sourceLabel": "《紫》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/959/",
+      "sourceVersion": "violet",
+      "interestScore": 5.91
+    },
+    {
+      "nationalDexNo": 964,
+      "text": "体能与波普海豚差不多，可一旦伙伴陷入了危机，就会变身来提高自己的力量。",
+      "sourceLabel": "《紫》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/964/",
+      "sourceVersion": "violet",
+      "interestScore": 9.91
+    },
+    {
+      "nationalDexNo": 970,
+      "text": "只要感应到危险，就会张开结晶的花瓣，从圆锥形的身体发射光束。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/970/",
+      "sourceVersion": "scarlet",
+      "interestScore": 6
+    },
+    {
+      "nationalDexNo": 972,
+      "text": "平时都在墓地里睡觉。在为数众多的犬宝可梦中，它是对主人最为忠诚的。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/972/",
+      "sourceVersion": "scarlet",
+      "interestScore": 8
+    },
+    {
+      "nationalDexNo": 973,
+      "text": "为了避免积蓄在肚子里的能量流出，它似乎会把自己的脖子系在颈根部上。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/973/",
+      "sourceVersion": "scarlet",
+      "interestScore": 6
+    },
+    {
+      "nationalDexNo": 977,
+      "text": "虽然是个大胃王，却不怎么擅长捕食。会和米立龙联手捕捉猎物。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/977/",
+      "sourceVersion": "scarlet",
+      "interestScore": 4
+    },
+    {
+      "nationalDexNo": 978,
+      "text": "小型的龙宝可梦。会住在吃吼霸嘴里，保护自己免于外敌袭击。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/978/",
+      "sourceVersion": "scarlet",
+      "interestScore": 6
+    },
+    {
+      "nationalDexNo": 979,
+      "text": "当怒气突破临界点时，它获得了能够摆脱肉体束缚的力量。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/979/",
+      "sourceVersion": "scarlet",
+      "interestScore": 6
+    },
+    {
+      "nationalDexNo": 981,
+      "text": "通过同步头部和尾巴的脑波，来让自己的超能力提升到了麒麟奇的１０倍之高。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/981/",
+      "sourceVersion": "scarlet",
+      "interestScore": 6
+    },
+    {
+      "nationalDexNo": 983,
+      "text": "在气势磅礴的军团中，只有站上顶点的那只劈斩司令才能进化成仆刀将军。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/983/",
+      "sourceVersion": "scarlet",
+      "interestScore": 6
+    },
+    {
+      "nationalDexNo": 998,
+      "text": "从嘴里喷射极低温的冷气。即使是灼热的熔岩，也能使其在一瞬间变成冰块。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/998/",
+      "sourceVersion": "scarlet",
+      "interestScore": 8
+    },
+    {
+      "nationalDexNo": 1000,
+      "text": "据说它的身体是由１０００枚硬币组成的。喜欢与人亲近，不管与谁都能立刻处好关系。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/1000/",
+      "sourceVersion": "scarlet",
+      "interestScore": 8
+    },
+    {
+      "nationalDexNo": 1013,
+      "text": "喜欢待在民宅的地板下和架子深处等阴凉的地方。日落后会四处徘徊寻找猎物。",
+      "sourceLabel": "《紫》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/1013/",
+      "sourceVersion": "violet",
+      "interestScore": 7.91
+    },
+    {
+      "nationalDexNo": 1018,
+      "text": "从周围收集静电。以四肢着地的姿势射出的光束威力极强。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/1018/",
+      "sourceVersion": "scarlet",
+      "interestScore": 6
+    },
+    {
+      "nationalDexNo": 1019,
+      "text": "７只蛇虫虫生活在由蜜糖制成的苹果中。由正中间的蛇虫虫负责发号施令。",
+      "sourceLabel": "《朱》图鉴",
+      "sourceUrl": "https://pokeapi.co/api/v2/pokemon-species/1019/",
+      "sourceVersion": "scarlet",
+      "interestScore": 6
     }
   ]
 }

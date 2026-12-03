@@ -105,7 +105,8 @@ describe('legality evaluation', () => {
   it('rejects items that are present in seed data but not in the current rule item pool', () => {
     const result = evaluateMemberLegality({
       ...baseMember,
-      itemId: 'assault-vest',
+      // Assault Vest became legal in M-D; Clear Amulet is still a seed row outside the pool.
+      itemId: 'clear-amulet',
     });
 
     expect(result.status).toBe('illegal');

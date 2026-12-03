@@ -47,6 +47,7 @@ const ruleSetRegulationIds: Record<string, RegulationId> = {
   'reg-ma': 'M-A',
   'reg-mb': 'M-B',
   'reg-mc': 'M-C',
+  'reg-md': 'M-D',
 };
 
 const resolveCurrentRegulation = (ruleSetId: string): RegulationId => {
