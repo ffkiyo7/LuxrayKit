@@ -1,9 +1,9 @@
 # 图鉴差异报告（本地 seed ↔ Showdown champions mod）
 
-- Showdown 版本：[`0eeb6f92bc5a`](https://github.com/smogon/pokemon-showdown/tree/0eeb6f92bc5af3cfec261ebe3303834e3e509a8e/data/mods/champions)
+- Showdown 版本：[`7aa073fb2e46`](https://github.com/smogon/pokemon-showdown/tree/7aa073fb2e466ad984fa24619312f87e42543a46/data/mods/champions)
 - 本地规则：Regulation Set M-D（数据版本 `v0.5.0-md-seed`）
-- 差异指纹：`e9a294b837a8ff75`
-- 需要处理的差异：**0** 项
+- 差异指纹：`2c5e5bf86903a6d7`
+- 需要处理的差异：**1** 项
 
 > 合法性以官方公告为准：「Showdown 可用但本地缺失」只是提示，不能直接加入参战名单。
 > 复核后确定保留本地值的，把它写进 `scripts/dex-manual-locks.json`，下次不再提示、也不会被 `--apply` 改写。
@@ -16,7 +16,9 @@ _无_
 
 ### 效果在 Champions 有改动、中文说明尚未核对的招式（核对后把 effectSummary 写进锁定清单）
 
-_无_
+| 招式 | Showdown 说明 |
+|---|---|
+| order-up | （代码改动） |
 
 ## 2. 可学招式
 
